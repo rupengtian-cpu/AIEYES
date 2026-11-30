@@ -1,0 +1,510 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:37:27.335372+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "title_zh": "MultiVerse：用于真实世界任务委派的值得信赖的工具使用基准",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses…",
+      "summary_zh": "随着代理的改进，用户委派越来越复杂的任务，涉及跨多个服务的工具调用序列。这些请求通常不完整或受到限制，要求代理要求澄清或遵循改变他们通常使用工具和沟通方式的指示。此外，用户经常通过最终用户工具（例如 Hermes 和 OpenClaw）提出请求，这会改变模型的行为方式。因此，此类任务的工具使用基准必须使用现实的服务接口，支持多轮用户交互，评估基于指令的行为指导，并跨线束比较模型。可信评估还需要将代理故障与基础设施、工具集成、用户模拟器或验证器引入的错误区分开来。我们推出了 MultiVerse，这是跨服务委托的基准，它在独立的沙箱中使用 809 种工具模拟 35 个现实世界的服务。它的任务包括行为指令和多轮设置，测试代理是否从沉默寡言的用户模拟器中寻找丢失的信息。我们比较了在一个裸线束（一个简单的环）和四个最终用户线束下执行相同任务的九个专有模型和…",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
+        "Rafael Mosquera-Gómez",
+        "Minsuk Chang",
+        "Yennie Jun"
+      ],
+      "published": "2026-11-27T18:59:57Z",
+      "category": "cs.AI",
+      "arxiv_id": "2611.37957v1",
+      "abs_url": "https://arxiv.org/abs/2611.37957v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37957v1"
+    },
+    {
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "title_zh": "4EVER：使用 4D 椭球体高效准确地渲染体积视频",
+      "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the fra…",
+      "summary_zh": "基于 4D 高斯的动态场景重建方法会遭受爆裂、锯齿和闪烁的困扰，因为它们继承了 3D 高斯分布 (3DGS) 的光栅器近似。他们投影图元，而不是沿着光线集成它们，以每个视图的全局顺序混合它们，并对它们进行采样，而不考虑像素占用或帧速率。精确体积椭球体渲染 (EVER) 消除了静态场景的前两个近似值，但它需要光线追踪器，并且其硬边图元无法很好地表现火焰和烟雾。我们提出 4EVER，它建立在这样的观察之上：如果仅限于重要的地方，则在光栅化器中精确渲染是可以承受的。首先，为了精确渲染每一帧，我们用 4D 椭球体表示场景，其时间切片是 3D 椭球体，并赋予它们柔和的 Epanechnikov 边缘以及空间和时间上的抗锯齿功能。其次，为了实时渲染，我们的光栅化器精确地集成了每个像素的最近图元（包括它们的重叠），并按每个图块的深度顺序混合剩余部分，并且我们对模…",
+      "authors": [
+        "Florian Hahlbohm",
+        "Linus Franke",
+        "Vladislav Golyanik",
+        "Martin Eisemann",
+        "Marcus Magnor"
+      ],
+      "published": "2026-11-27T18:59:54Z",
+      "category": "cs.CV",
+      "arxiv_id": "2611.37956v1",
+      "abs_url": "https://arxiv.org/abs/2611.37956v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37956v1"
+    },
+    {
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "title_zh": "植根于想象力：不确定、动态环境中信念引导的具体任务规划",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: ide…",
+      "summary_zh": "家庭中的机器人面临着各种不确定性：未知的物体位置、未说明的排列偏好以及可能以不明确的习惯移动物品的室友。这种设置需要基于想象力的规划：不仅由观察到的状态驱动，而且还由对任务相关未知因素的信念驱动。这带来了两个挑战：在开放世界的无限可能性中识别和表示与任务相关的未知数，并根据新的观察结果对其进行修改。为了应对这些挑战，我们提出了 BeliefAct，这是一个基于法学硕士的规划框架，它将与任务相关的信念识别并表示为带有概率加权答案的自由形式问题，这种表示可以超越固定集。为了促进信念更新，它将每个假设与一个测试行动配对，该测试行动将解决该假设以及假设成立时的预期结果，并通过将这些预测与后续观察结果进行比较来更新假设权重。为了系统地测试异构不确定性下的计划，我们引入了 DUET-Bench，这是一个基于 BEHAVIOR-1K 构建的基准，具有八个家庭任务…",
+      "authors": [
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
+        "Yining Hong",
+        "Leonidas Guibas"
+      ],
+      "published": "2026-11-27T18:59:52Z",
+      "category": "cs.AI",
+      "arxiv_id": "2611.37955v1",
+      "abs_url": "https://arxiv.org/abs/2611.37955v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37955v1"
+    },
+    {
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "title_zh": "TrackCast：将对象运动预测为全表面 3D 点轨迹",
+      "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an…",
+      "summary_zh": "预测物体如何移动是视觉智能的一项基本能力。点轨迹独立于外观来描述这种运动，但大多数点轨迹预测器要么预测视图内像素的 2D 轨迹，要么通过每像素深度将这些像素提升到 3D。它们跟踪像素，而不是物体，因此仅预测物体表面的可见部分。我们介绍了全表面 3D 点轨迹预测的任务：根据帧的简短历史记录来预测物体表面上每个点（无论是可见的还是不可见的）的未来 3D 轨迹。这些轨迹覆盖了整个对象，因此它们可以在以对象为中心的规范空间中表达。为了利用这一点，我们提出了 TrackCast，这是一种流匹配扩散转换器，它采用从上下文帧重建的轨迹，并在捕获对象变形的规范空间和捕获其全局运动的世界空间中联合预测每个轨迹。它可以取决于对象在世界空间中移动的程度以及在规范空间中变形的程度。由于现实世界中没有数据集提供此类训练轨迹，因此我们构建了一个自动管道，从野外视频中提取它们，…",
+      "authors": [
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "published": "2026-11-27T18:59:48Z",
+      "category": "cs.CV",
+      "arxiv_id": "2611.37954v1",
+      "abs_url": "https://arxiv.org/abs/2611.37954v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37954v1"
+    },
+    {
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "title_zh": "本地事务：在线共形预报中的校准要求",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, wh…",
+      "summary_zh": "本文强调了本地校准要求（LCR）对于实时、风险意识决策支持中使用的概率预测模型的重要性。我们首先形式化概率预测模型的不同粒度的校准要求，并通过这些要求的角度分析现有模型。我们表明，虽然自适应共形推理（ACI）满足全局校准要求，但它仅在有限程度上满足 LCR，特别是在突然分布变化的情况下。然而，操作决策是在短时间的本地操作窗口内做出的，在此期间，即使长期覆盖范围达到目标，预测间隔 (PI) 也可能会反复失败。它需要采用本地评估指标来量化 PI 在操作窗口内失败的频率和严重程度。受此分析的启发，我们提出了局部自适应共形推理（LACI），这是对 ACI 递归的简单修改，将局部覆盖误差​​纳入其加权机制中，以改进局部校准。我们得出的理论结果表明，在数据分布突然变化的情况下，LACI 应用比 ACI 更强的校正更新，因此可以改善操作局部窗口内的校准。对九个真…",
+      "authors": [
+        "Manush Sanchela",
+        "Pritam Anand"
+      ],
+      "published": "2026-11-27T18:59:45Z",
+      "category": "stat.ML",
+      "arxiv_id": "2611.37953v1",
+      "abs_url": "https://arxiv.org/abs/2611.37953v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37953v1"
+    },
+    {
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "title_zh": "CogACT2：预训练简单的视觉-语言-动作模型以实现强大且通用的机器人操作",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective…",
+      "summary_zh": "自从视觉-语言-动作（VLA）模型出现以来，通用机器人操作的研究越来越集中在更复杂的模型上，结合了不同的先验和更广泛的建模框架。虽然他们提供了越来越强大的结果，但我们研究了简单的通用 VLA 架构能够在多大程度上进行有效的监督和预训练。我们推出了 CogACT2，这是一个特意简单的 VLA 模型，用于通用机器人操作。我们的模型将视觉语言模型与动作转换器相结合，总共仅包含 2.4B 个参数。我们策划异构机器人演示，并通过稳健的校准统一它们在相机空间中的动作。为了扩展监督，我们引入了 ImageAct，它使用场景几何将静态图像转换为机器人运动目标。尽管其简单且尺寸紧凑，但我们的模型在不同的模拟基准上优于各种最先进的模型，并在三个真实机器人的双手操作和灵巧手任务上实现了强大的性能。综合分析证明了 ImageAct 的有效性，并确定了有助于增强 VLA 性…",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "Zhenhua Liu",
+        "Xi Chen",
+        "Sicheng Xu"
+      ],
+      "published": "2026-11-27T18:59:03Z",
+      "category": "cs.RO",
+      "arxiv_id": "2611.37948v1",
+      "abs_url": "https://arxiv.org/abs/2611.37948v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37948v1"
+    },
+    {
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "title_zh": "Jojo4D：捆绑调整在动态场景中反击",
+      "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models mak…",
+      "summary_zh": "几个摄像头的精确 4D 重建提供了一种灵活的方法来重建动态场景，以进行空间测量和机器人交互。相机可能是静止的、移动的或混合的，具有未知的校准，使得相机参数的联合恢复和共享坐标系中不断变化的场景几何形状至关重要。最近的前馈模型使得动态多摄像头视频的密集重建变得越来越容易，但仅靠合理的预测并不能确保几何一致性。基于优化的方法进一步细化了动态多相机重建，但相机估计和场景几何中仍然存在很大的错误。我们引入了 Jojo4D，这是一个强大的框架，用于从最少两个同步的、未校准的相机重建动态场景。从前馈估计开始，Jojo4D 通过在密集匹配构建的轨道上进行稳健的束调整，共同细化相机内在特征、姿势和稀疏几何形状。这些轨迹利用了互补的约束：同步视图同样约束静态和移动表面，而静止点连接不同时间的观察结果。固定精致的相机后，我们对可靠的锚点进行三角测量，并将前馈点图与它们…",
+      "authors": [
+        "Johannes Weidenfeller",
+        "Frano Rajič",
+        "Dante Boeri",
+        "Sergey Prokudin",
+        "Siyu Tang"
+      ],
+      "published": "2026-11-27T18:59:01Z",
+      "category": "cs.CV",
+      "arxiv_id": "2611.37946v1",
+      "abs_url": "https://arxiv.org/abs/2611.37946v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37946v1"
+    },
+    {
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "title_zh": "Bowerbird：长期视觉编码的行为策略的演变和内化",
+      "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful traj…",
+      "summary_zh": "多模式代理现在可以通过感知、编码和验证的长期工作流程，从参考屏幕截图开发网站。现有方法通常通过对最终任务结果选择的轨迹进行监督微调（SFT）或具有轨迹级奖励的强化学习（RL）来训练智能体。然而，即使是成功的轨迹也可能包含冗余的动作、回归或不充分的验证。结果层面的监督提供了有限的反馈，说明哪些中间步骤需要加强，哪些需要纠正。在本文中，我们提出了 Bowerbird，一个结合了阶梯评估、反馈引导的策略演化和策略内化的框架。具体来说，步骤级评估通过奖励新通过的功能和视觉检查、惩罚回归以及考虑回合和令牌成本来提供密集的进度反馈。利用这种反馈，策略演化开发了一个自我演化的行为手册，无需更新模型参数，仅保留提高验证性能的修订。策略内化在 SFT 期间提供进化的剧本作为特权输入，然后是具有密集步骤奖励且没有剧本的强化学习。据推断，智能体不需要额外的策略指导。在具…",
+      "authors": [
+        "Hai-Long Sun",
+        "Chenglei Wang",
+        "Jingdong Chen",
+        "Han Peng"
+      ],
+      "published": "2026-11-27T18:58:37Z",
+      "category": "cs.CV",
+      "arxiv_id": "2611.37943v1",
+      "abs_url": "https://arxiv.org/abs/2611.37943v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37943v1"
+    },
+    {
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "title_zh": "COMPASS：通过编译任务字段桥接代理推理和灵巧策略",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for rea…",
+      "summary_zh": "日常操作既需要推理又需要灵巧。机器人必须解释模糊的指令，区分目标和类似的干扰物，跟踪进度，规划空间安排，同时执行精确、协调的动作。视觉语言模型（VLM）智能体可以很好地处理推理，但它们对于实时控制来说太慢且粗糙，而视觉运动策略则表现出相反的优势。我们提出了 COMPASS（行动选择和指导的编译潜力），它通过编译的任务字段将代理推理和灵巧控制联系起来。在执行之前，代理对指令和场景进行推理，将其决策编译成策略动作空间上的状态势场。在运行时，该领域评估冻结视觉运动策略提出的每个动作块。它保留取得进展的块，纠正那些偏离代理决策的块，并使策略完全控制在每个目标附近。由于控制循环中没有代理查询，执行保持平稳，同时在接触丰富的操作期间保持策略的反应性和稳健性。在四项现实世界的双手任务中，COMPASS 将平均成功率从 6.7% 提高到 76.7%。进一步的实验强…",
+      "authors": [
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
+        "Tao Kong",
+        "Hang Lai",
+        "Weinan Zhang"
+      ],
+      "published": "2026-11-27T18:58:09Z",
+      "category": "cs.RO",
+      "arxiv_id": "2611.37941v1",
+      "abs_url": "https://arxiv.org/abs/2611.37941v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37941v1"
+    },
+    {
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "title_zh": "衡量权重：人工智能代理可以调试神经网络吗？",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 2…",
+      "summary_zh": "权重空间编程，即读取网络权重并在没有梯度的情况下直接编辑它们的能力，是编码代理的一项新兴功能。我们引入了 Bench the Weights，这是一个测试 AI 代理是否可以在权重空间中调试神经网络的基准。它的 42 个问题中的每一个都是一个公共预训练网络，来自七个域，拥有多达 2.3 亿个参数，错误注入代理在其中放置了两到三个目标错误。这些错误最多触及 3% 的权重，很难发现，无法通过简单的解决方法解决，并且可以准确地逆转。求解器代理在 25 分钟内接收修改后的网络，并在 CPU 上进行 50 次前向传递，没有梯度，也没有任何迹象表明任何内容发生了变化，我们对它在隐藏测试分割中恢复的性能损失份额进行了评分。在提供商的工具中运行的 19 个前沿模型中，最好的代理（Codex 中的 GPT-6.2 Astra）平均恢复率为 80%，并解决了 42 个…",
+      "authors": [
+        "Robin Faro",
+        "Antonio Lopardo",
+        "Andrea Miele",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "published": "2026-11-27T18:57:10Z",
+      "category": "cs.LG",
+      "arxiv_id": "2611.37936v1",
+      "abs_url": "https://arxiv.org/abs/2611.37936v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37936v1"
+    },
+    {
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "title_zh": "Sat3D-Bench：对单个卫星图像生成大规模 3D 场景进行基准测试",
+      "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references. We introduce Sat3D-Bench, a benchmark comprising 550 high…",
+      "summary_zh": "从单个卫星图像生成大规模 3D 城市场景需要保留场景范围的布局、表面外观和相对垂直结构。仅靠视觉合理性并不能建立对相应环境的保真度，因此需要根据配对 3D 参考进行评估。我们推出了 Sat3D-Bench，这是一个基准，包含 550 对高质量卫星图像和从大约 56K 候选 3D 场景中精选的纹理 3D 城市场景。所选场景横跨五大洲29个城市，场景范围从100到1,000 m。使用固定视图渲染、完整网格表面和相对高程图独立标准化和评估预测和参考。十一个指标分为外观质量和几何保真度，涵盖视觉质量、参考外观一致性、表面距离、匹配和覆盖、输入形状对齐和相对高程。我们系统地评估了 22 代方法，以表征它们在外观、表面完整性和相对垂直结构方面恢复大规模城市场景的能力。 Sat3D-Bench 为方法比较和能力诊断奠定了共同基础，支持复杂城市环境的单图像 3D…",
+      "authors": [
+        "Congyi Fan",
+        "Dezhi Zhu",
+        "Youtian Lin",
+        "Xuanjia Zhao",
+        "Pengming Feng",
+        "Guangjun He"
+      ],
+      "published": "2026-11-27T18:56:01Z",
+      "category": "cs.CV",
+      "arxiv_id": "2611.37929v1",
+      "abs_url": "https://arxiv.org/abs/2611.37929v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37929v1"
+    },
+    {
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "title_zh": "蜜罐训练：重塑法学硕士在对抗性攻击下的失败方式",
+      "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. I…",
+      "summary_zh": "大型语言模型 (LLM) 的自动红队通常依赖攻击成功率 (ASR) 作为现实世界危害的代理，隐含地假设法官检测到的违规行为对应于可操作的风险。在实践中，安全法官是不完美的，满足自动化伤害标准的输出在其操作实用性方面可能存在很大差异。在这项工作中，我们研究是否可以重塑模型故障模式，以便当防御失败时，它们优先产生可操作性降低的输出，而不是高度可操作的损害。受到计算机安全中蜜罐的启发，我们构建了经常被自动法官标记为有害但提供有限的现实操作价值的响应，并将它们视为安全培训管道中的硬负面因素。我们的研究结果表明，塑造模型在攻击下失败的方式可以通过减少现实世界的影响和有害故障的频率来提高整体安全性，并且可以作为基于 ASR 的评估的实际补充。我们的代码可在 https://github.com/samuelsimko/training_with_honeypo…",
+      "authors": [
+        "Samuel Simko",
+        "Punya Syon Pandey",
+        "Zhijing Jin",
+        "Bernhard Schölkopf"
+      ],
+      "published": "2026-11-27T18:52:43Z",
+      "category": "cs.CL",
+      "arxiv_id": "2611.37917v1",
+      "abs_url": "https://arxiv.org/abs/2611.37917v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37917v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "清华大学新闻与传播学院联合阿里巴巴发布报告：智能体经济重塑就业图景AI价值不应止于降本增效 - 中国科技网",
+      "summary": "清华大学新闻与传播学院联合阿里巴巴发布报告：智能体经济重塑就业图景AI价值不应止于降本增效 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 11:54:51 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SzBZcFdFQlAyVDBsa3pkVE1CQndYcVBGZEoxQkhudWUyVGxpZm1MelIyUDFVSjVLRlhjTGhPSGtYZEo3SzZvRHVhWUtlcGJNbjc0VGlJMjZETGM2Z1RXbVpaa2xfUm9fRk5TQUNselI?oc=5"
+    },
+    {
+      "title": "从辰光一号到G瓦级太空数据中心，“算力上天”有张时间表—— - 北京市科学技术委员会",
+      "summary": "从辰光一号到G瓦级太空数据中心，“算力上天”有张时间表—— 北京市科学技术委员会",
+      "source": "北京市科学技术委员会",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 08:08:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRi0tVWlUVUJ6cU51T3VmMzFiSkF2NENVQVowOGJCTDZZNlE5Yml3Ql91eGdSMXkyVDNDRFdlbHdZZElwel8tT3g4TktMZHgwS0tKaTRjSnpRQ28yd2xpTDBSMExNWTg2OVJ2bUUzc3RKMkk?oc=5"
+    },
+    {
+      "title": "AI赋能育种 “智远蔬菜大模型”在京发布 - 光明网",
+      "summary": "AI赋能育种 “智远蔬菜大模型”在京发布 光明网",
+      "source": "光明网",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 08:48:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSUWFhcExnT1VMWmEzX3VtLWpnNHFGbDVZak5rT0FsTmRNVER4MENoV3ZJMVg5aHJueUUyZ2hkcGdVMUFHTnVvT0Y0NjZkekNBNmw4Y0puNXlvSTBnanpGSA?oc=5"
+    },
+    {
+      "title": "把算力搬上天，北京为什么先建“朋友圈”？ - 国际科技创新中心",
+      "summary": "把算力搬上天，北京为什么先建“朋友圈”？ 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 02:50:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wY2EyVThiMTdoUUlqRy0yUHAteUxmZXdncndwQ3Q5bGs3QklNNEUwVzk3Y0ZkR0tGdGxxajQ1c3llbkJ5RTZxcG01d3pvV3dQYnhtajY4TW5qR0k3MjJQWkdyaWtvaW5rdVM0bDJ6bEQ?oc=5"
+    },
+    {
+      "title": "中信银行“芯向未来·走进嘉兴”算力网产融协同发展会议在浙江嘉兴举办 - 新华网浙江",
+      "summary": "中信银行“芯向未来·走进嘉兴”算力网产融协同发展会议在浙江嘉兴举办 新华网浙江",
+      "source": "新华网浙江",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 09:02:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmVpZmF3Q3pENkUtM09mLU95T1NjT0wxRS05QTFEdE9MQVAxUk1TVkg4QTFadUw5REotQUY5SnlsMjRTU1VxTk41MXUyMDNHdkZ1SHRoUFIxaEdQeGtsT21Ea2wwNURkRzZwVTlyM0diZW9MYTU3UUFQNUJUT0tFc0xR?oc=5"
+    },
+    {
+      "title": "19:16:37【算力卫星成功发射，太空算力持续进阶，卫星ETF易方达（563530）标的指数涨近6%】 - 财联社",
+      "summary": "19:16:37【算力卫星成功发射，太空算力持续进阶，卫星ETF易方达（563530）标的指数涨近6%】 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 11:16:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nUTVYSFE4N0JjMm1uXzQ1VmVSSDdVNVQ4TVhWa2ZBV2M1SEF0bUNZOGtxXzZ2S1lMaXdvSXRqamhKaGw2OElaMw?oc=5"
+    },
+    {
+      "title": "华为：算电共生启新局 双向赋能绘新卷 - 中国能源新闻网",
+      "summary": "华为：算电共生启新局 双向赋能绘新卷 中国能源新闻网",
+      "source": "中国能源新闻网",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 11:58:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oN20zdVVKQklBLXVkeDlsSGtXWk44bDJmWmJOcV9SaGhkYjFjeDFlNk9YRmFxUFpwMTh3V3IwblZRMGR4V1NuMEJBS0syQzNtRzRiS1ZKMUJ0OHdHTExHRDVWZVh1Z3otWkVoWmZGUnJOYkxERGs4?oc=5"
+    },
+    {
+      "title": "海外AI融资最值得警惕的，不是钱太多 - 21财经",
+      "summary": "海外AI融资最值得警惕的，不是钱太多 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 08:47:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnBxSEVPZFgxLWxlUThsekMxeWJCMndiZDlFWHJTX0NxLXk1OUUtNHV5VDNoblQtdk1fUUpXaG45bzliOVR1dTJtNWUtUlVOeDEwaDB2NmdCVmp6cUFDSnBEbmxXY1pibUoxZWpmVlJIQVFyekpoYU51aVM0NzVqaldkeWh4U052RGlqMHo1QQ?oc=5"
+    },
+    {
+      "title": "等不来合适的边缘算力，图像传感器巨头思特威决定孵化子公司威云创达自己造 - 雷峰网",
+      "summary": "等不来合适的边缘算力，图像传感器巨头思特威决定孵化子公司威云创达自己造 雷峰网",
+      "source": "雷峰网",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 08:54:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWnFVcTNXLW9tSUp0M2pKMUpLVnRPSVhYeEFHSC1pTTVrSm1QODhGbHpnSG9aQ2RKOWluR1RSMmxXY3hhMjR6aHR6dlB1YUszeWc0TkhJX2k3b1VGbjZOMktsS0cycTR0ZXN0WTJ3?oc=5"
+    },
+    {
+      "title": "批量两连板！华为算力链再度爆发 融资客提前埋伏这些票(附股) - 东方财富",
+      "summary": "批量两连板！华为算力链再度爆发 融资客提前埋伏这些票(附股) 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 03:11:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ocG9kLVh6ekpzb3FhQ0lYZlJjUS1IR2xkVWRxa09KeUQ5UHFHVUJvMGNwWC1Fa3dMNFBDbVktcHZvR1FBUW1QNlIyRFZWVHdiQzdQOUF1RXRueWdXZGN6QQ?oc=5"
+    },
+    {
+      "title": "国内首款蔬菜专业大模型正式启用，AI赋能蔬菜育种 - ThePaper.cn",
+      "summary": "国内首款蔬菜专业大模型正式启用，AI赋能蔬菜育种 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 03:39:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82OXBzZWxrSzlta2xEREtqUTdzVHFmLTU2VGdiTFdIV0dLMy05ZXFaUkpIV2tSY1hqN2Z5RlRLb3pFUktfdWVvYWhQSjNCajRPU1k4NG5qNlpEaFdYNXF4MQ?oc=5"
+    },
+    {
+      "title": "超10亿元！无锡端侧AI芯片公司获新融资 - 智东西",
+      "summary": "超10亿元！无锡端侧AI芯片公司获新融资 智东西",
+      "source": "智东西",
+      "lang": "zh",
+      "published": "Mon, 30 Nov 2026 04:29:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GWDVTU05vdDdTUExWNTlyZVFiN0RXR0JKWDBMbjlBRTBvWC1sdkg0T3lnWC0tSUxuZ1c1OGN6ZjVCdTRKUkkteQ?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 98662,
+      "language": ""
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81186,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57671,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40339,
+      "language": "TypeScript"
+    },
+    {
+      "title": "next-ai-draw-io",
+      "type": "GitHub",
+      "summary_en": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "summary": "通过与人工智能聊天来绘制和编辑draw.io图表。 Web 应用程序、桌面应用程序以及用于 Claude Code、Cursor、Codex 和 VS Code 的 MCP 服务器。",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "author": "DayuanJiang",
+      "stars": 37258,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summary": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 484167,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 395457,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 330339,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
