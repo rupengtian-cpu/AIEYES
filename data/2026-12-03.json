@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:18:41.042822+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "title_zh": "",
+      "summary": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these promp…",
+      "summary_zh": "",
+      "authors": [
+        "Yufei Deng",
+        "Youmin Zhang",
+        "Junchao Yuan",
+        "Chenyang Fu",
+        "Yuchen Wan",
+        "Rong Xiao"
+      ],
+      "published": "2026-12-01T18:59:58Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02457v1",
+      "abs_url": "https://arxiv.org/abs/2612.02457v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02457v1"
+    },
+    {
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "title_zh": "",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a start…",
+      "summary_zh": "",
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun"
+      ],
+      "published": "2026-12-01T18:59:57Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.02456v1",
+      "abs_url": "https://arxiv.org/abs/2612.02456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02456v1"
+    },
+    {
+      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "title_zh": "",
+      "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible…",
+      "summary_zh": "",
+      "authors": [
+        "Junyuan Xiao",
+        "Yawen Shao",
+        "Siyu Ren",
+        "Xin Zhou",
+        "Jingqi Tian",
+        "Cheng Chen"
+      ],
+      "published": "2026-12-01T18:59:41Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02452v1",
+      "abs_url": "https://arxiv.org/abs/2612.02452v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02452v1"
+    },
+    {
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "title_zh": "",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded impor…",
+      "summary_zh": "",
+      "authors": [
+        "Ruixiang Zhang"
+      ],
+      "published": "2026-12-01T18:59:31Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.02448v1",
+      "abs_url": "https://arxiv.org/abs/2612.02448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02448v1"
+    },
+    {
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "title_zh": "",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We p…",
+      "summary_zh": "",
+      "authors": [
+        "Minkyeong Jeon",
+        "Seokju Cho",
+        "Eunju Yang",
+        "Donghwan Shin",
+        "Honggyu An",
+        "Seojeong Park"
+      ],
+      "published": "2026-12-01T18:59:27Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02447v1",
+      "abs_url": "https://arxiv.org/abs/2612.02447v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02447v1"
+    },
+    {
+      "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
+      "title_zh": "",
+      "summary": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave ongoing momentum ambiguous, while physics-based pipelines rely on test-time 3D reconstruction or external simulators. We study physical scene resimulation fro…",
+      "summary_zh": "",
+      "authors": [
+        "Rui Zhang",
+        "Yuming Li",
+        "Yingbang Zang",
+        "Runwu Shi",
+        "Jiahang Cao",
+        "Mu Nan"
+      ],
+      "published": "2026-12-01T18:59:17Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02444v1",
+      "abs_url": "https://arxiv.org/abs/2612.02444v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02444v1"
+    },
+    {
+      "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+      "title_zh": "",
+      "summary": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forwar…",
+      "summary_zh": "",
+      "authors": [
+        "Nathalie Claire Chang",
+        "Yehonathan Litman",
+        "Xiaoxuan Ma",
+        "Nicolás Ugrinovic",
+        "Fernando De la Torre",
+        "Kris Kitani"
+      ],
+      "published": "2026-12-01T18:59:13Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02443v1",
+      "abs_url": "https://arxiv.org/abs/2612.02443v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02443v1"
+    },
+    {
+      "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
+      "title_zh": "",
+      "summary": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view generation models similarly require calibrated multi-view data, restricting their ability to lear…",
+      "summary_zh": "",
+      "authors": [
+        "Hanzhe Hu",
+        "Shubham Tulsiani"
+      ],
+      "published": "2026-12-01T18:59:07Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02440v1",
+      "abs_url": "https://arxiv.org/abs/2612.02440v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02440v1"
+    },
+    {
+      "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+      "title_zh": "",
+      "summary": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce SniffQA, to our knowledge the first bench…",
+      "summary_zh": "",
+      "authors": [
+        "Like Liu",
+        "Shriram Damodaran",
+        "Soumyaratna Debnath",
+        "Jiayi Sun",
+        "Lin Wang"
+      ],
+      "published": "2026-12-01T18:59:02Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02438v1",
+      "abs_url": "https://arxiv.org/abs/2612.02438v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02438v1"
+    },
+    {
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "title_zh": "",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either ha…",
+      "summary_zh": "",
+      "authors": [
+        "Caroline Choi",
+        "Neil Band",
+        "Nick Rui",
+        "Sandra Yang",
+        "Zeyneb Kaya",
+        "Ludwig Schmidt"
+      ],
+      "published": "2026-12-01T18:58:55Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.02437v1",
+      "abs_url": "https://arxiv.org/abs/2612.02437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02437v1"
+    },
+    {
+      "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+      "title_zh": "",
+      "summary": "Recent improvements in the coding ability of language models have made code an emerging paradigm for image generation: the model writes a program, and a renderer turns it into an image. We benchmark frontier and open-weight LLMs on code-based image generation (CIG) and ask two further questions: 1) can open-source LLMs learn this capability from stronger mo…",
+      "summary_zh": "",
+      "authors": [
+        "Nicole Wang",
+        "Zhanhao Liang",
+        "Xingjian Leng",
+        "Liang Zheng"
+      ],
+      "published": "2026-12-01T18:58:35Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.02434v1",
+      "abs_url": "https://arxiv.org/abs/2612.02434v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02434v1"
+    },
+    {
+      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
+      "title_zh": "",
+      "summary": "Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progress and reground the relevant objects as their roles change across stages. We introduce Relate2Act, a relationship-conditioned policy that explicitly predicts t…",
+      "summary_zh": "",
+      "authors": [
+        "Daniel Ekpo",
+        "Pranav Puranik",
+        "Prateksha Udhayanan",
+        "Anubhav Gupta",
+        "Pulkit Kumar",
+        "Abhinav Shrivastava"
+      ],
+      "published": "2026-12-01T18:58:24Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.02433v1",
+      "abs_url": "https://arxiv.org/abs/2612.02433v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02433v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "AI算力需求持续火爆！Meta据称接近达成两笔大单 价值均达数百亿美元 - 财联社",
+      "summary": "AI算力需求持续火爆！Meta据称接近达成两笔大单 价值均达数百亿美元 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 18:35:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRZmp3VmdMRkxFcXdzVFQ1a1Biel9UQU5LZkZKOHZsX3o0UGpjQW8tRnpNM3h6STB4TXJfVXQ4M0JJd0Izb1ZFOA?oc=5"
+    },
+    {
+      "title": "DeepSeek再开源 国产算力再提速 - ThePaper.cn",
+      "summary": "DeepSeek再开源 国产算力再提速 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 23:53:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxS0dpMFNIZURNdGhvYkxibGxSSnd6TW1xRkozQ0lDUGhBTUd2NHFhQU1TY19rOEcyUWFzS2ZuRXBrNk5sM0NyZng4MUlmMHJaa0lkM2tGTTBxTFlSX0dLTA?oc=5"
+    },
+    {
+      "title": "黄仁勋首次缺席GTC，英伟达照样放大招！旗舰开源模型更新，吞吐量最高达5倍 - 智源社区",
+      "summary": "黄仁勋首次缺席GTC，英伟达照样放大招！旗舰开源模型更新，吞吐量最高达5倍 智源社区",
+      "source": "智源社区",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 00:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51ZnY0cG92VDhRWEtjS3pyZjNfQkh4SUJyX1dhT05BYWNVZ3p2TjA5QjFZRWdjLXI4bm9IYUszUUE3LWt2aDAtYQ?oc=5"
+    },
+    {
+      "title": "区域平均车速提升10.6%，上海推动智能体治拥堵｜政法之力护航城市之力 - 上观新闻",
+      "summary": "区域平均车速提升10.6%，上海推动智能体治拥堵｜政法之力护航城市之力 上观新闻",
+      "source": "上观新闻",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 23:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SEo3VUZBZk9rMGtDR1pGdVVWVmdVYkt3ci1Gdll5LWRBNUREcUNyS1NZWDZQcVVwb19UVEhaaWF2Rk5ENU9tLVNZa2J3MVoySnlHMmhYWUtxQQ?oc=5"
+    },
+    {
+      "title": "华菱钢铁12月2日回应人工智能大模型话题：已累计实现60余个大模型应用场景上线_公司新闻 - 证券之星",
+      "summary": "华菱钢铁12月2日回应人工智能大模型话题：已累计实现60余个大模型应用场景上线_公司新闻 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 23:07:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VcXhrTTU0dmZhZ3ZsUGtWU1NIMjRIWWJ1dEhmSkctRGlLTU4tR1ZHMmpET1pNY1ZfTGVjVE5VZWNPY3VrLXg4X280cElKcVhHMzZ0Vm10VGpJbzBqTy1qV01n?oc=5"
+    },
+    {
+      "title": "0.39秒就能开口！谷歌发布Gemini 4系列两款音频模型 响应速度超OpenAI - 驱动之家",
+      "summary": "0.39秒就能开口！谷歌发布Gemini 4系列两款音频模型 响应速度超OpenAI 驱动之家",
+      "source": "驱动之家",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 23:26:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xLXJzaDZINnNPdWR4VFlFRlEtNy1sMjFkWC04My1KWms1YnlwbVZad3NkXy1hSi15SzF4eUduUjk1aVAtTWdYNEstbmhTZ01Bc0U2dVFCQXQ?oc=5"
+    },
+    {
+      "title": "路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算 - 美国之音",
+      "summary": "路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算 美国之音",
+      "source": "美国之音",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 17:58:10 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3hEV2NHdWpDQU5TbHhzT2I1cy0tbUVSUEVjeGJhVDZOWnpST1RjUnBpTHE2OENiNFVjcWNKOU9WY3BjSm1XR1M3eE9nemdQZjQwSjQxWk9vYlgzX3RrTWxBM1I5WFV6WEs2eW4tWDhkRkpTdDQwZjhFUWFFNGFrMjJvNzFjV0dvdDhRd0FXdUJrcTRBOFpRRGNGaHFVSy15RWhhUTZuWWJFN0dpT05hOXJtTHVTNFE3S2tr0gG-AUFVX3lxTE12cE9RVy1TUUsyQWd4ZW9MbVJCUFU2Q0FKQzZwT3dOaE80OVYzME5VRHhjSXp4VnNxVm1kdllFTmVFdFU4V0dFSnhUM2VxZkQzOGpFTkthNEU1NW9VM054bTlqV3RkbUhwejZLSjRwZWdEZ1FvbmZEZXRseUY3b0lRVE1vQlRSY1lfXzNKVGVUeDNjQnFTYmh1cXg3OTJPdnhCTWFjb2xvUjF0THU5T3NhZ0F2MkNVbjR2Z2NRZWc?oc=5"
+    },
+    {
+      "title": "495万个智能体“上岗” AI开始自己干活了 - 上海热线",
+      "summary": "495万个智能体“上岗” AI开始自己干活了 上海热线",
+      "source": "上海热线",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 22:06:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1idUNHdWVaTExIZUdEU3N1N2xxRHBNdkxrNnlWazhieDBxeV93UDd1UUIzei1ZTDhMQmhEUmZXaDNYa0VkUGJXQ0ExUVZZd1BXQ2tFV2c4VG10Q2xTVFFERmtoT2Q1VGNwLXVXd2FZNjlRY2g5ci05Z1NldTRxdw?oc=5"
+    },
+    {
+      "title": "腾讯、阿里、字节，集体加码国产AI芯片！ - Sohu",
+      "summary": "腾讯、阿里、字节，集体加码国产AI芯片！ Sohu",
+      "source": "Sohu",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 01:01:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0ZQWDY4cFR6bXJ3VVdUWDBlOUVjOFA5Q0ZhQlg5UnFMWm1nT184VkpCTk1QWGpIeGlJaDdDZGhUZGQ3ZldMSy14aWRSWFo3bTFnR01BRTFXWUJ4aVlmN3dYY2hQOHdtOFJSTVI2VERGYWFvN1pYbU9ZLXNZOUdzY2MxbXFoT3FU?oc=5"
+    },
+    {
+      "title": "谷歌正式推出Gemini 4 Live语音模型：速度更快，可抢先发声 - www.icloudnews.net",
+      "summary": "谷歌正式推出Gemini 4 Live语音模型：速度更快，可抢先发声 www.icloudnews.net",
+      "source": "www.icloudnews.net",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 00:37:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kckxqN0stUEJqZ2VlZ3hma05GM3dHaDhLdldYb3Q5Wlozd0F5WlZvY0tLbFVENzZSMHUxcWNGZUxjZ1VkZjFuNk1TX2g2azZZVkE?oc=5"
+    },
+    {
+      "title": "DeepSeek再开源，国产算力加速突围 - 京报网",
+      "summary": "DeepSeek再开源，国产算力加速突围 京报网",
+      "source": "京报网",
+      "lang": "zh",
+      "published": "Wed, 02 Dec 2026 15:12:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1VnBBaFVaMUpUQ29WV2J6Vk5wSHBFenlZRzJnWEc3MTZ6bUZ5bTJjbXJ1RW4wLVlZLUZ0UHppeDFmS3FEU0pINEhiNExjbF9BdEQ4UWFLbl8tdnZ6NzdzMTJsWWlocGE3Z25oVV9ESTVyUQ?oc=5"
+    },
+    {
+      "title": "亚马逊AWS CEO：AI需求远未见顶 算力供给持续紧缺 - 财联社",
+      "summary": "亚马逊AWS CEO：AI需求远未见顶 算力供给持续紧缺 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 00:12:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55MHhSSnp2WTlTYmhmbVRCbjBOd2FpcUZOMGtua29JQV8xZ29Td3FGcU5LcWsxZER1NHRjYi1qRjdIazJKVW54Yw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 98751,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 91420,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81393,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57669,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40443,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 487354,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 395583,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 331459,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
