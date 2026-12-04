@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:43:13.275410+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses",
+      "title_zh": "具有成本效益的视频理解工具的受限搜索空间",
+      "summary": "Under a fixed visual budget, video harnesses have to decide what to observe, retain, and revisit. We introduce VideoHarness-SPACE, a search space of executable skill graphs around a frozen vision-language model (VLM). Human-specified skill implementations, input categories, and resource limits define the space; a proposer edits graph connections, activation…",
+      "summary_zh": "在固定的视觉预算下，视频工具必须决定观察、保留和重新访问什么。我们引入了 VideoHarness-SPACE，这是一个围绕冻结视觉语言模型 (VLM) 的可执行技能图的搜索空间。人类指定的技能实现、输入类别和资源限制定义了空间；提议者编辑图连接、激活条件和技能参数。类型化输出支持重用，而静态和运行时检查则强制每个输入的预算。使用 Qwen3.6-27B 和相当于 64 个标准分辨率帧的视觉预算，所选工具在四个基准测试中的 15,072 个问题上实现了 76.14%，在几乎不变的估计基本模型计算下超出 Uniform-64 0.96 个点。同一张图无需进一步搜索，Qwen3-VL-8B-Instruct 就比 Uniform-64 提高了 1.52 个点。受限程序搜索可以提高视频理解，同时执行固定的视觉预算，而无需更新模型权重。",
+      "authors": [
+        "Donghyeon Choi",
+        "Hyunmin Cho",
+        "Byeonghun Lee",
+        "Jee Eun Kim",
+        "Kyong Hwan Jin"
+      ],
+      "published": "2026-12-03T11:59:13Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.05546v1",
+      "abs_url": "https://arxiv.org/abs/2612.05546v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05546v1"
+    },
+    {
+      "title": "Beyond Character Accuracy: Rewarding Complete Text in Infographic Image Generation",
+      "title_zh": "超越字符准确性：奖励信息图表图像生成中的完整文本",
+      "summary": "Reliable infographic generation requires each requested text item to be rendered exactly as specified, with the correct number of occurrences and no extra text. Yet high character-level scores can conceal failures to meet these requirements in individual images. We propose TextFulfill, a post-training reward that combines character-level accuracy, exact tex…",
+      "summary_zh": "可靠的信息图生成要求每个请求的文本项完全按照指定呈现，具有正确的出现次数并且没有额外的文本。然而，高字符级分数可能会掩盖单个图像无法满足这些要求的情况。我们提出了 TextFulfill，这是一种训练后奖励，它结合了字符级准确性、每个项目权重相等的精确文本项完成以及图像级文本合规性。它优先考虑完全合规的输出，同时为部分进度提供分级反馈。我们还引入了 InfoGraphBench，它包含 200 个配对的中英文功能页面场景。其评估协议分别测量字符级匹配 (NCM-F1)、精确文本项完成 (NSEM) 和图像级文本合规性 (NIEC)。我们将 TextFulfill 与样式和调色板奖励相结合，对 SenseNova-U1.5 进行后训练，产生 InfoNet，将 InfoGraphBench 上中文提示的图像级文本合规率从 31.25% 提高到 37.…",
+      "authors": [
+        "Zhaoran Zhao",
+        "Bing Ma",
+        "Yingjie Yin",
+        "Shihao Wang",
+        "Chenguang Ma"
+      ],
+      "published": "2026-12-03T11:52:18Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.05535v1",
+      "abs_url": "https://arxiv.org/abs/2612.05535v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05535v1"
+    },
+    {
+      "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "title_zh": "SteelYourHeart：发现法学硕士在漏洞检测中走捷径",
+      "summary": "Large language models (LLMs) are used to detect vulnerabilities and review security patches. In both tasks, a model may judge code safe because it contains a security check, or guard, without examining whether the check can be bypassed. Many vulnerability detection benchmarks primarily evaluate the correctness of model verdicts, without assessing whether th…",
+      "summary_zh": "大型语言模型 (LLM) 用于检测漏洞和审查安全补丁。在这两个任务中，模型可以判断代码安全，因为它包含安全检查或防护，而不检查检查是否可以被绕过。许多漏洞检测基准主要评估模型判决的正确性，而不评估它们的解释是否正确地表征了防护的有效性。为了弥补这一差距，我们引入了 SteelYourHeart，这是来自 136 个存储库的 195 个不完整安全修复的基准。每个案例都在初始修复后提供代码，并使用后续补丁关闭的记录旁路作为对模型解释进行评分的参考。我们在两种环境下对相同案例的四个法学硕士进行评估。两者都提供漏洞类别和相关代码，而补丁审查还提供了初始补丁所做的更改作为建议的修复。我们的评估表明，当前的法学硕士无法可靠地验证防护措施是否完整。在检测中，36.4-71.3% 的响应正确地将代码识别为可利用的，并解释了参考绕过。仅判决评分将这些比率提高了 7.…",
+      "authors": [
+        "Run Hao",
+        "Zhuoran Tan"
+      ],
+      "published": "2026-12-03T11:49:34Z",
+      "category": "cs.CR",
+      "arxiv_id": "2612.05531v1",
+      "abs_url": "https://arxiv.org/abs/2612.05531v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05531v1"
+    },
+    {
+      "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+      "title_zh": "超越能力：关于将专家工作委托给人工智能代理的临床研究研究",
+      "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated to an agent. Our hypothesis is that competence alone does not decide it: a task can also leave open decisions that its information does not settle. We treat c…",
+      "summary_zh": "人工智能代理现在可以执行许多曾经需要领域专业知识的工作，但能够执行任务并不意味着它可以被委托。我们询问是什么决定了专家工作是否可以委托给代理人。我们的假设是，能力本身并不能决定它：一项任务也可能留下其信息无法解决的开放决策。我们将能力视为代理配置的一个属性，它具有三个杠杆：模型的权重、给定的上下文以及必须遵循的程序。我们将缺乏能力障碍的配置和任务留下的决策（其中每个替代方案都符合其规定）称为自由裁量权障碍。我们在专家工作的基准上对此进行了测试，并得出了可测量的结果：代理根据原始电子健康记录数据库重建已发表的临床研究的患者队列，确定性评分器根据他们提交的行重新计算研究的基线特征表。三个基本模型各自作为通用代理运行，具有从业者编写的上下文，并在顶部有一个强制程序。通用代理已经具有相当的能力，更好的模型和工程降低了仍然存在的能力障碍，尽管上下文和程序是帮…",
+      "authors": [
+        "Yao Wang",
+        "Bingkun Zhao",
+        "Jun Yan"
+      ],
+      "published": "2026-12-03T11:48:00Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.05529v1",
+      "abs_url": "https://arxiv.org/abs/2612.05529v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05529v1"
+    },
+    {
+      "title": "SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design",
+      "title_zh": "SpikeRSI：尖峰神经网络设计的递归自我改进",
+      "summary": "In recursive self-improvement (RSI), AI systems design better AI systems and improve how they design them. Spiking neural networks (SNNs) are ideal targets for RSI, because they respond quickly, serve diverse scenarios, offer a large design space, and train at low cost. Architecture, neuron dynamics, and temporal processing jointly define a spiking model, w…",
+      "summary_zh": "在递归自我改进（RSI）中，人工智能系统设计出更好的人工智能系统并改进其设计方式。尖峰神经网络 (SNN) 是 RSI 的理想目标，因为它们响应速度快、服务于不同的场景、提供较大的设计空间并且训练成本较低。体系结构、神经元动力学和时间处理共同定义了一个尖峰模型，该模型通过准确性和突触操作 (SynOps) 来判断。当前 SNN 的神经架构搜索探索预定义的空间，而大型语言模型 (LLM) 的程序搜索则使用 LLM 作为固定进化过程中的变异算子。我们推出 SpikeRSI，它将 RSI 引入 SNN 设计。代理改进了完整的尖峰模型以及生成模型的过程。在视觉搜索中，代理从关于训练模型的尖峰级推理中得出每个变化，例如关于每层的输入尖峰率和 SynOps。该过程包括筛选运行、设计规则和计划，随后的迭代继承并完善它。资源感知目标权衡 SynOps 的准确性。软…",
+      "authors": [
+        "Wangcheng Tao",
+        "Zhanglu Yan",
+        "Kaiwen Tang",
+        "Weng-Fai Wong"
+      ],
+      "published": "2026-12-03T11:40:01Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.05516v1",
+      "abs_url": "https://arxiv.org/abs/2612.05516v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05516v1"
+    },
+    {
+      "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+      "title_zh": "PharmkGPT KG 增强型 RAG 框架，用于针对阿尔茨海默氏症和谵妄症提供可靠的生物医学问答",
+      "summary": "Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented generation (RAG) framework for complex disease research. We validate PharmkGPT using Alzhe…",
+      "summary_zh": "大语言模型（LLM）显示出生物医学发现的希望，但可能产生看似合理但实际上不正确的输出，限制了它们在证据密集型生物医学研究中的使用。在这里，我们开发了 PharmkGPT，这是一种用于复杂疾病研究的知识图 (KG) 增强检索增强生成 (RAG) 框架。我们使用阿尔茨海默病和谵妄来验证 PharmkGPT，这些疾病具有重叠的临床表现，但病理机制不同，需要综合零散的生物医学文献。我们根据 284,698 个 PubMed 摘要构建了特定领域的 KG，其中包括 61,356 个实体和 1,424,760 个关系，以及跨越五个生物领域的 1,045 个问题的专家评审基准。在包含 5,059 篇摘要的精选检索语料库中，PharmkGPT 的准确率达到 95.62%，超过评估最强的 RAG 基线 HippoRAG2 (88.38%) 7.23 个百分点，超过本地…",
+      "authors": [
+        "Zhangming Niu",
+        "Li Fu",
+        "Xianglu Xiao",
+        "Wenfan Wu",
+        "Shenglong Deng",
+        "Ruixue Ai"
+      ],
+      "published": "2026-12-03T11:30:53Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.05509v1",
+      "abs_url": "https://arxiv.org/abs/2612.05509v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05509v1"
+    },
+    {
+      "title": "StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs",
+      "title_zh": "StreamViT-Prune：视觉变压器内部因果令牌减少，以实现高效的流媒体视频法学硕士",
+      "summary": "Streaming video large language models (Video-LLMs) encode every arriving frame through all ViT layers, making visual encoding a bottleneck in online inference. Recent methods reduce this cost inside the ViT by reusing features from earlier frames, but a reused feature may no longer match the current frame. We introduce StreamViT-Prune (SVP), a training-free…",
+      "summary_zh": "流视频大语言模型 (Video-LLM) 通过所有 ViT 层对每个到达的帧进行编码，使视觉编码成为在线推理的瓶颈。最近的方法通过重用早期帧的特征来降低 ViT 内部的成本，但重用的特征可能不再与当前帧匹配。我们引入了 StreamViT-Prune (SVP)，这是一个无需训练的框架，可以在 ViT 内部执行因果标记修剪。由于来自先前帧的视觉信息已经保存在流上下文中，因此只有当前帧中重要的标记或相对于最近帧新颖的标记才需要进一步编码。因此，在选定的 ViT 层，SVP 根据注意力重要性和时间新颖性对标记进行评分，保留得分最高的标记并逐渐缩短后面层处理的序列。在多模式投影仪之后，空间感知加权池将保留的候选者减少到最终的 LLM 代币预算，同时保留空间覆盖范围。在五个基准测试和两个 Video-LLM 主干中，SVP 在每个测试预算的免训练令牌压缩方…",
+      "authors": [
+        "Jialong Xue",
+        "Junhao Du",
+        "Xuan Huang",
+        "Guo Lu"
+      ],
+      "published": "2026-12-03T11:28:05Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.05508v1",
+      "abs_url": "https://arxiv.org/abs/2612.05508v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05508v1"
+    },
+    {
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "title_zh": "VAI-1.3：通过前沿规模的后期培训获得越南主权法学硕士",
+      "summary": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than ad…",
+      "summary_zh": "为低资源语言开发主权大语言模型需要加强特定于语言的知识，同时又不削弱前沿规模预训练模型的推理、编码、多语言和代理能力。我们展示了 VAI-1.3，这是一个基于预训练 Nemotron 3 Super 120B-A12B 基础模型构建的越南主权法学硕士。 VAI-1.3 没有采用已经对齐的模型，而是重建了端到端的适应和训练后管道：持续预训练（CPT）、两阶段监督微调（SFT-8K 和 SFT-128K）、具有可验证奖励的多环境强化学习（RLVR）以及基于 GRPO 对齐的策略蒸馏（OPD），利用越南数据生态系统提供超过 80B 个越南代币敞口训练阶段。 CPT 建立越南语知识，同时限制灾难性遗忘； SFT 培养遵循指令、长上下文和工具使用技能； RLVR 提高推理能力和任务完成度； OPD 迁移了实力更强的教师的行为，同时使模型与越南的部署保持一致。…",
+      "authors": [
+        "Manh Quy Nguyen",
+        "Ngoc Dung Nguyen",
+        "Dinh Hoan Trinh",
+        "Manh Quan Tran",
+        "Hoang Hung Nguyen",
+        "Xuan Duy Ta"
+      ],
+      "published": "2026-12-03T11:28:02Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.05507v1",
+      "abs_url": "https://arxiv.org/abs/2612.05507v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05507v1"
+    },
+    {
+      "title": "Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions",
+      "title_zh": "农作物价格预测和市场干预的深度和基础模型基准测试",
+      "summary": "Worldwide, prices of agricultural crops display varying levels of volatility. Especially crops like tomato and onion exhibit high levels of volatility. The prices often change sharply, making it difficult for farmers to decide when to sell and for governments to plan market interventions. We look at this global problem from an Indian perspective. We compare…",
+      "summary_zh": "在世界范围内，农作物价格呈现出不同程度的波动。尤其是番茄和洋葱等作物表现出高度的波动性。价格经常急剧变化，使农民难以决定何时出售，也使政府难以计划市场干预。我们从印度的角度来看待这个全球问题。我们比较了三组价格预测方法：传统模型、深度学习模型和时间序列基础模型。这些模型使用历史价格作为输入，在 7 至 120 天的 5 个预测范围内进行评估。总体而言，我们发现零样本基础模型表现最好，其中 Toto 2.0 显示出特别强劲的结果。两个说明性案例研究 (a) 2024 年科拉尔市场的番茄价格和 (b) 2025 年卡纳塔克邦的玉米价格清楚地表明，预测如何提供重大价格变动的早期预警，并为政策情报和市场干预提供宝贵的投入。然而，我们观察到，仅考虑价格的模型并不能可靠地捕捉突然变化的全部规模和时间。本文的另一个关键贡献是开发了印度农产品市场委员会 (APMC…",
+      "authors": [
+        "Geetha Charan",
+        "Kodur Sai Vinay Sathvik",
+        "Manojkumar Patil",
+        "V. Priyanka",
+        "Rohit P Suresh",
+        "Samip Poudel"
+      ],
+      "published": "2026-12-03T11:24:12Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.05503v1",
+      "abs_url": "https://arxiv.org/abs/2612.05503v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05503v1"
+    },
+    {
+      "title": "Understanding the Role of Dropout in Deep Echo State Networks",
+      "title_zh": "了解 Dropout 在深回波状态网络中的作用",
+      "summary": "Deep Echo State Networks (Deep ESNs) leverage hierarchical representations to capture multiple temporal scales efficiently. However, we show that the sequential application of randomized nonlinear mappings accumulates collinear features, deteriorates the condition number of the readout, and amplifies estimator variance. The standard closed form solution of…",
+      "summary_zh": "深度回波状态网络（深度 ESN）利用分层表示来有效捕获多个时间尺度。然而，我们表明，随机非线性映射的顺序应用会积累共线特征，恶化读出的条件数，并放大估计方差。基于岭回归的深度 ESN 的标准封闭式解决方案无法解决这些深度引起的相关性。为了解决这个问题，我们正式制定了第一个 Deep ESN 的 dropout 框架。我们推导出一个封闭形式的读出解决方案，它既充当特征预处理器又充当自适应方差惩罚。我们探索了各种丢失策略，从传统的固定速率到基于层内和层间级别的线性和互信息冗余度量的动态校准速率。对受控基准的广泛评估表明，增加更深层的丢失率可以作为一种强大的结构偏差，主导噪声下泛化的改进。此外，现实世界的能源预测实验证实了所提出的 Deep ESN Dropout 框架的准确性和计算效率。",
+      "authors": [
+        "Mario Mallea",
+        "Àngela Nebot",
+        "Francisco Mugica"
+      ],
+      "published": "2026-12-03T11:22:31Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.05500v1",
+      "abs_url": "https://arxiv.org/abs/2612.05500v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05500v1"
+    },
+    {
+      "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+      "title_zh": "使用神经网络解决随机扰动下的优化和最优控制问题的贡献",
+      "summary": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary diff…",
+      "summary_zh": "本论文开发了解决不确定性下的优化和最优控制问题的方法。它比较了机会约束最优控制的直接方法和间接方法，使用联结函数捕获不确定参数之间的依赖性。它还使用 Karush-Kuhn-Tucker 条件导出基于常微分方程 (ODE) 的优化问题的求解器。循环神经网络的神经动力学双工解决了分布稳健的联合机会约束几何优化问题，并从理论上保证了全局收敛到最优解。物理信息神经网络用于解决初始值和两点边值问题。它们的计算效率在通过空间离散偏微分方程获得的高维 ODE 系统上进行数值评估。",
+      "authors": [
+        "Ange Valli"
+      ],
+      "published": "2026-12-03T11:16:54Z",
+      "category": "math.OC",
+      "arxiv_id": "2612.05493v1",
+      "abs_url": "https://arxiv.org/abs/2612.05493v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05493v1"
+    },
+    {
+      "title": "Learning to Understand In-Group Language through Simulation",
+      "title_zh": "通过模拟学习理解群体语言",
+      "summary": "Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language. This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication. I…",
+      "summary_zh": "对于大型语言模型 (LLM) 来说，理解特定社区（或群体内）的语言仍然具有挑战性，因为注释数据稀缺，并且此类表达在模型的训练数据和更广泛的语言群体中代表性不足。这缩小了法学硕士的效用，特别是在分散且动态的在线交流世界中。在这项工作中，我们探讨了模拟词汇创新训练是否可以提高法学硕士对群体内语言的理解。我们研究了两种模拟方法，即基于指令的模拟和基于语言游戏的模拟，以将社区特定的词汇创新与法学硕士综合起来，并使用模拟数据进行微调。使用来自现实世界组内语言词汇表的数据，我们在两个意义推理任务中评估模型：解释生成和词义消歧。实验结果表明，对模拟数据进行微调 LLM 可以提高这些任务中的模型性能。我们的研究结果表明，基于模拟的学习在数据稀缺且昂贵的领域是一种有前途的方法。",
+      "authors": [
+        "Ne Luo",
+        "Lea Frermann",
+        "Feng Liu",
+        "Christine de Kock"
+      ],
+      "published": "2026-12-03T11:16:26Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.05492v1",
+      "abs_url": "https://arxiv.org/abs/2612.05492v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05492v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "以物理AI双智能体激活新质生产力：友机技术亮相2026“品牌中国行”浙江站 - 中国日报网",
+      "summary": "以物理AI双智能体激活新质生产力：友机技术亮相2026“品牌中国行”浙江站 中国日报网",
+      "source": "中国日报网",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 01:56:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yM1RoM29oeEVUSzVKVEJreVlQTXNyZmFVTkhNUWNOTVVVOU9IeGR4TkRTeTZDeEN0LUhrVGpTNksxVDNfQUowWE9BeHhzcFExNGJ5aDdEdnJrUklUVHBMZ09NUGllNmtQc2FucnNiY1lQSWxPekx4UGpJTzA?oc=5"
+    },
+    {
+      "title": "“国产大模型双雄”，大涨 - 同花顺",
+      "summary": "“国产大模型双雄”，大涨 同花顺",
+      "source": "同花顺",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 02:27:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40V3dKV1AwMVhucDNJV3hNYXZ6MnpzUFZvN0Z5UFprMmdYMHV0MkNlbU9rc0NXVk9kSEtXakxKcnE1YW5pWm1hRTNsR2VEZ2V4UGdrQnhzS3pNMEZ2RUFhcA?oc=5"
+    },
+    {
+      "title": "DeepSeek跑上昇腾，国产算力替代还要闯几关？ - 财联社",
+      "summary": "DeepSeek跑上昇腾，国产算力替代还要闯几关？ 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 12:28:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lQjFiQlBjaEQwd2VmUlo0Qk9qRmtuTUhZNmdJM2t4MjUzejJVMkw1MDRwWmZSUUNOZTdURjB6RW5GLU83R0sxRA?oc=5"
+    },
+    {
+      "title": "重视算力网投资效益 - 华龙网",
+      "summary": "重视算力网投资效益 华龙网",
+      "source": "华龙网",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 22:55:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WN2dXLWFqY0V1OFNyRnRLcXRDYlg2U0VfRG5lbUZSWktyYkU1TGJUdmRmelNPWVdyS2NBR2N5V0tSZi02MS1NY3JBOFhiVHNTbnkxR0dET2xXTXFUWUVoaGdKYlotdl9WeHhv?oc=5"
+    },
+    {
+      "title": "高校向师生每周免费提供1亿Token “算力福利”为何成学习新标配 - 广西新闻网",
+      "summary": "高校向师生每周免费提供1亿Token “算力福利”为何成学习新标配 广西新闻网",
+      "source": "广西新闻网",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 00:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZ3lISW9nd3VKcElfejVUMER1c01fc3RfNk5COVBPNERLY2RLWnVVcE9kYm9KeTdWZGJ0M25mbTBhVURaSVJjNHNlR1lfeEp2aVducUc0WEw1X04taFBwTUlHYklqRlVxblM1aEZtX19lcnoxQ00xQkJwRTZxTzg?oc=5"
+    },
+    {
+      "title": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座 - 智东西",
+      "summary": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座 智东西",
+      "source": "智东西",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 02:35:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGT0xsRUkyR2c1MWxfVUhlUWxoOHlacTNXSmN0V3RFQUx5RHMyNlRJQXZDWUpoc0ZLVWhKb2ZYaTQwV0w0d3lKMA?oc=5"
+    },
+    {
+      "title": "谷歌全新Gemini 4来了！0.39秒反杀OpenAI - 智源社区",
+      "summary": "谷歌全新Gemini 4来了！0.39秒反杀OpenAI 智源社区",
+      "source": "智源社区",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 03:20:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpaG1IUTN3M0NnaUFGMW43T05CWUUwZWlBY2FhLXNONHFXZjNEZjVoVkdCT3Bjbm5CdEZ1Sm8yZkh5WTJzNFViSg?oc=5"
+    },
+    {
+      "title": "涉及中国国产算力，DeepSeek再开源 - 世界互联网大会",
+      "summary": "涉及中国国产算力，DeepSeek再开源 世界互联网大会",
+      "source": "世界互联网大会",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 10:58:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vVElvbURpZDdkdjJlbFZSNmRCcDZVUFpJdmFEOWJiU1o1ZzNEUGxwYzFRRVhNZlVsZzMwd1ozeldKUGVjRTBBMzdLTG8tOFdXNTFmenotR3ExR21vdDdVMEI4NmdYNmozZEE?oc=5"
+    },
+    {
+      "title": "港股大模型“双雄”走高 MINIMAX-W一度涨超40% - 东方财富",
+      "summary": "港股大模型“双雄”走高 MINIMAX-W一度涨超40% 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 01:46:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PZ29mTEVNUzFMU2xTckZsOTFXMWlrUmJLMFpMUDBlZ1lkSlNEd1J6YktPNjJCQ2FFYmJlanVVd01uQ1ZFdldwcGh2VF9iYnBZa3hJSzQ3WHFsQVR1eG53WjdOcw?oc=5"
+    },
+    {
+      "title": "京算公司倪新：从“算力租赁”到“词元运营”是商业模式的迭代 - 中国经营网",
+      "summary": "京算公司倪新：从“算力租赁”到“词元运营”是商业模式的迭代 中国经营网",
+      "source": "中国经营网",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 12:15:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84Tmo3bkFVZV9IVUtxeks5YzIza18tbUxsTEpyM0JDeEo5OWdFNWFuU1RyWTBUYi04eWd3TlBGZmE5c0ZqemF3NnMzeTFITGpENjJ2UmhPRmEzd0FtclNCWGlB?oc=5"
+    },
+    {
+      "title": "多智能体协同架构的安全设计：从通信契约到执行沙盒 - CSDN",
+      "summary": "多智能体协同架构的安全设计：从通信契约到执行沙盒 CSDN",
+      "source": "CSDN",
+      "lang": "zh",
+      "published": "Fri, 04 Dec 2026 02:31:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTVpSemdPeUczcW9IaGlyNXN1QzFCSzMya2hXVXRNTGxYRWdWWWZmUmNNUVg5V0FyYTU3YWZ2RTU2Z0RXZ25HNFFlbTJpRVdPVEE2LXNveFpOdU53Q2ZN?oc=5"
+    },
+    {
+      "title": "垂域大模型看山东丨将电力行业经验“装”进 AI！颐语大模型30秒输出电力故障转供方案_山东新闻 - 大众网",
+      "summary": "垂域大模型看山东丨将电力行业经验“装”进 AI！颐语大模型30秒输出电力故障转供方案_山东新闻 大众网",
+      "source": "大众网",
+      "lang": "zh",
+      "published": "Thu, 03 Dec 2026 22:51:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbUxxWUNMYV9rNEZTM19lQzlCWFZCZFRyTVJseU9lVXFUNzZkenFfX3AwTEw1WGktZ3Boc25IcElzaTNFWHdGaUZOTXljbzFmdkwyRmN6TUdxeEs1blVMZWtoWFhxZ0tu?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 98782,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 91461,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81462,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57667,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40489,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summary": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 488696,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 395631,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 332346,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
