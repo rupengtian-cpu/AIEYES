@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:21:37.952043+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "title_zh": "StereoViT：用于稳健机器人操作的立体视觉变压器",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry e…",
+      "summary_zh": "立体相机通过无源、廉价的传感器为机器人提供公制几何形状，并且立体输入已被证明可以改善单眼 RGB 的操纵策略。然而，与单目视觉不同，立体视觉缺乏机器人学习广泛采用的特征骨干：领先的立体模型依赖于成本量、特征扭曲和迭代细化，因此它们的几何形状经过许多细化步骤而出现，使得中间特征不太适合直接重用。最近的证据表明，这些归纳偏差对于准确性来说并不是严格必要的，受此启发，我们推出了 StereoViT，这是一种简化的立体视觉转换器，可为机器人操作提供准确的视差和可转移的立体特征。 StereoViT 首先使用深度预训练的 ViT 对每个视图进行编码，然后使用转换器解码器将立体对与注意力相关联，从而预测单个前馈通道中的视差。通过一个检查点，StereoViT 在 KITTI 2012 和 2015（所有指标）、ETH3D (BP-0.5)、Middlebury…",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "published": "2026-12-04T18:59:58Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07985v1",
+      "abs_url": "https://arxiv.org/abs/2612.07985v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07985v1"
+    },
+    {
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "title_zh": "使用函数坐标预测最终模型行为是可行的",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint for…",
+      "summary_zh": "从部分训练轨迹预测模型的最终性能可以降低大规模预训练的成本。现有的方法通常预测总体指标，例如准确性或损失，但这些指标无法完整地描述模型在单个示例上的表现。我们引入函数空间端点预测问题：根据模型的部分训练轨迹估计模型的最终预测行为。我们通过函数坐标、固定评估集上的预测类分布来表示模型，并使用来自模拟预测的简单非参数估计器，该估计器从类似的已完成运行中传输函数空间的变化来预测未见过的运行的终点。我们研究了 1,061 个 CLIP 视觉编码器预训练运行，其中包括 13 个 Vision Transformer 配置和三个预训练数据集的 15,500 多个检查点。我们发现，只要观察新运行的 20%，就可以对其最终预测进行强有力的估计，无论是对于与先前完成的模型共享架构的运行，还是对于通过较小模型进行预测的较大架构。在匹配架构设置中，估计器与最终分布的 K…",
+      "authors": [
+        "George Stoica",
+        "Yashas Samaga",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Judy Hoffman"
+      ],
+      "published": "2026-12-04T18:59:56Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.07984v1",
+      "abs_url": "https://arxiv.org/abs/2612.07984v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07984v1"
+    },
+    {
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "title_zh": "ReGIC：具有图像层耦合的倒数几何指导，用于物理稳定的单图像非模态场景重建",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occl…",
+      "summary_zh": "单图像非模态场景重建需要完整的物体形状，保持忠实于观察并与周围环境兼容。独立生成的形状可能会表现出几何不兼容，而单靠姿势和比例对齐无法解决，而单目估计可能会歪曲部分遮挡物体的相对结构。我们引入了 ReGIC，这是一种免训练框架，结合了预训练 3D 对象生成和单目几何估计模型的互补先验。相互几何指导 (RGG) 使用对象相对深度来优化冻结场景细化器的图像特征，并且细化的几何形状指导其场景上下文中的对象重新生成。图像层耦合的令牌路由 (TRIC) 减少了具有不同遮挡配置的同一视图图像之间的几何不一致。它根据表面持久性在冻结编码器内路由相应的标记，然后对每个图像进行一个标量对齐。具有自适应取景的基于单应性的校正将场景作物与像素对齐生成器的以对象为中心的相机对齐，并在其生成体积内容纳观察到的几何形状。在 80 个 3D-FRONT 场景中，ReGIC 提高…",
+      "authors": [
+        "Jaehyeok Kim",
+        "Dan Xu"
+      ],
+      "published": "2026-12-04T18:59:52Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07983v1",
+      "abs_url": "https://arxiv.org/abs/2612.07983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07983v1"
+    },
+    {
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "title_zh": "PIVOT：用于流式长视频理解的统一代理框架",
+      "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present,…",
+      "summary_zh": "流式长视频理解对于始终在线的视频助手来说是一个现实的设置，其中视觉输入持续到达，用户可以在任意时间提出问题。我们在统一的时间公式下研究流式长视频问题理解（QA），其中多个问题随着时间的推移而揭示，并且可能涉及相对于查询时间的过去、现在或未来。该模型没有接收任何任务类型标签，并且必须在严格的顺序访问和有限共享内存下运行，决定每个活动问题是否已经可以回答或应该为未来的证据保持开放。为了评估这个公式，我们提出了 Ref2Stream（Reference-to-Stream），这是一种通用基准转换协议，可将基于时间的离线视频 QA 基准转换为流式 QA 基准。在 LVBench 上实例化后，Ref2Stream 生成 LVBench-Ref2Stream，它在严格的顺序访问下混合过去、现在和未来的问题，并评估答案准确性和答案延迟。现有的流视频方法通常通过预…",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev"
+      ],
+      "published": "2026-12-04T18:59:46Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07981v1",
+      "abs_url": "https://arxiv.org/abs/2612.07981v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07981v1"
+    },
+    {
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "title_zh": "AOPSI：协助世界行动模式的政策自我完善",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the tra…",
+      "summary_zh": "机器人学习在很大程度上依赖于专家演示，而专家演示的收集成本很高，而且多样性往往有限。因此，在这些演示上训练的世界动作模型（WAM）会遭受动作暴露偏差：在闭环执行期间，预测动作与专家动作的偏差使访问的状态分布偏离训练数据，从而降低后续预测并导致任务失败。为了在训练过程中使策略暴露于频繁的状态变化和不同的故障模式，我们在 RoboCasa 模拟框架中构建了一个复合任务数据集，具有更密集的对象布局和更丰富的接触动态；然而，这些复合任务缺乏专家轨迹。为了能够对这个未注释的数据集进行训练，我们提出了辅助策略自我改进（AOPSI），这是一种迭代管道，可以收集成功的部署，而无需查询人类专家或教师模型。在每一轮中，我们都会推出有关复合训练任务的最新政策。对于失败的尝试，我们使用谓词语言场景图（SG）来编码空间关系和对象状态来诊断语义失败并触发辅助操作，之后策略重新…",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "published": "2026-12-04T18:59:39Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.07980v1",
+      "abs_url": "https://arxiv.org/abs/2612.07980v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07980v1"
+    },
+    {
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "title_zh": "重新瞄准：纠正冻结视频世界模型中的轨迹漂移",
+      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop co…",
+      "summary_zh": "摄像机控制的视频世界模型可以实现长视野场景探索，但它们实现的摄像机轨迹可能会与命令的轨迹有很大偏差。标准轨迹对齐可以掩盖这种漂移，掩盖 6 个已发布模型中 75% 至 95% 的位置误差。我们推出了 Re-Aim，这是一种免训练、即插即用的闭环控制器，可纠正冻结世界模型中的相机漂移。在每个生成的块之后，重新瞄准根据生成的帧估计实现的相机姿势，并将后续命令重新瞄准计划的轨迹。在线运动响应增益进一步补偿了移动距离超出指令的发电机。通过独立的姿态估计器和记录的参考视图进行评估，Re-Aim 减少了所有 8 个测试模型的位置误差，其中 5 个模型的位置误差减少了 3 到 18 倍，同时总体上提高了视点一致性。这些结果将闭环摄像机反馈确立为一种有效且广泛适用的方法，以提高视频世界模型的可控性。",
+      "authors": [
+        "Alican Karaomer",
+        "Yordanka Velikova",
+        "Liming Kuang",
+        "Luca Collorone",
+        "Sarah Parisot",
+        "Mert Kiray"
+      ],
+      "published": "2026-12-04T18:59:07Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07976v1",
+      "abs_url": "https://arxiv.org/abs/2612.07976v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07976v1"
+    },
+    {
+      "title": "A Simple World Action Model",
+      "title_zh": "简单的世界行动模型",
+      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these…",
+      "summary_zh": "世界动作模型 (WAM) 使用视觉世界建模来指导根据当前观察进行动作预测。在对训练过程中看到的任务进行下一步动作块预测时，现有的 WAM 通常使用下游视觉微调、未来想象和迭代动作去噪，将预训练的视觉模型转变为机器人策略。但这些机制有必要吗？我们证明良好的预训练视觉特征就足够了。我们引入了 FAR（特征到动作回归），这是一种简单快速的 WAM 配方，仅使用 $L_1$ 损失直接从冻结的视觉特征中回归动作。它在一次前向传递中生成动作块，无需未来的想象力，并在训练期间保持视觉骨干固定。我们使用七个预训练的视觉编码器实施 FAR，并在 LIBERO、RoboTwin 2.0 和现实世界的传送带抓取任务上对其进行评估。我们的最佳配置在 LIBERO 上实现了 98.50% 的成功率，在 RoboTwin 2.0 上实现了 93.00% 的成功率，与领先的 W…",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang"
+      ],
+      "published": "2026-12-04T18:55:57Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.07966v1",
+      "abs_url": "https://arxiv.org/abs/2612.07966v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07966v1"
+    },
+    {
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "title_zh": "PANAME：用于评估人工智能模型隐私的开源库",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership in…",
+      "summary_zh": "我们引入 PANAME（AI Models 的隐私审核），这是一个用于评估 AI 模型隐私的开源 Python 库。 PANAME 提供基于模型包装器的统一模块化框架，支持跨不同框架和任务通过 API 本地或远程访问模型。目前，它实现了成员推理和数据重建等提取方法，涵盖了广泛的威胁模型和对抗能力。该库还提供标准化的审计工作流程：模型集成、数据集规范、攻击执行、风险测量和报告生成。通过促进可重复使用的实施和可重复的评估，PANAME 旨在支持隐私攻击的研究和组织对人工智能模型的实际评估，包括在遵守数据保护法规的背景下。我们还寻求培养一个活跃的贡献者社区，以使用新的提取方法扩展库并确保其保持最新状态。",
+      "authors": [
+        "Raphaël Couronné",
+        "Nicolas Berkouk",
+        "Benoît Marion",
+        "Javier Rojas Balderrama",
+        "Aurélien Bellet",
+        "Antoine Boutet"
+      ],
+      "published": "2026-12-04T18:41:24Z",
+      "category": "cs.CR",
+      "arxiv_id": "2612.07943v1",
+      "abs_url": "https://arxiv.org/abs/2612.07943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07943v1"
+    },
+    {
+      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "title_zh": "本体引导的大规模放射报告监督胸部CT基础模型",
+      "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at…",
+      "summary_zh": "常规放射学报告为医学基础模型 (FM) 提供充分的监督。然而，自由文本报告的措辞和结构各不相同，而图像和完整报告之间的对齐则隐含了更精细的临床细节。我们提出了一种组合临床本体论，它将不同的报告描述组织成多个粒度级别的结构化临床知识。该本体定义了共享的临床类别，为视觉语言预训练提供一致的目标。我们引入了一个本体代理，它根据自下而上的报告观察和自上而下的临床知识和指南构建该本体。报告观察确定了报告所涵盖的临床特性的范围，而临床知识指导了它们的定义和类别边界。然后，本体指导图像特征与报告、解剖、发现和属性的联合对齐，以学习统一的图像表示。我们提出了一个在大约 250K CT 图像上进行预训练的胸部 CT FM，并由 170 万个发现、180 万个属性和 1270 万个解剖结构进行监督。我们根据三个内部基准评估该模型，其中包括来自多个机构的肺癌筛查和诊断队…",
+      "authors": [
+        "Han Liu",
+        "Bogdan Georgescu",
+        "Pranjal Sahu",
+        "Michael Baumgartner",
+        "Ramona Muecke",
+        "Ankith Guruprasad"
+      ],
+      "published": "2026-12-04T18:34:30Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07933v1",
+      "abs_url": "https://arxiv.org/abs/2612.07933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07933v1"
+    },
+    {
+      "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+      "title_zh": "FruitPoseFormer：具有支持条件空间读数的多实例水果姿势估计",
+      "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry. This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit i…",
+      "summary_zh": "机器人水果采摘需要准确的水果姿态估计以支持目标选择和分离。现有的基于检测器的方法依赖于预定义的水果区域，而通用的多实例姿态估计器并不适合水果的几何形状。本文介绍了 FruitPoseFormer，这是一种无检测器框架，用于联合检测水果实例并直接从 RGB 图像估计其关键点。几何感知实例查询预测指导支持条件空间关键点估计模块的水果区域。关键点坐标是从空间概率分布中解码的，而分布通知的姿势质量模块可以在不修改预测坐标的情况下改进姿势选择。根据五个多实例姿态估计基线对草莓、苹果和番茄数据集进行评估，FruitPoseFormer 的 F1 分数分别为 94.42%、82.35% 和 88.22%，比最强基线高出 0.56、14.66 和 19.61 个百分点。与原生客观性相比，基于分布的评分进一步将 F1 提高了 8.42 个百分点。这些结果证明了将实例…",
+      "authors": [
+        "Al Bashir",
+        "Razia Sultana Rimi",
+        "Partho Ghose",
+        "Robert G. Hardin",
+        "Joshua Peeples",
+        "Azlan Zahid"
+      ],
+      "published": "2026-12-04T18:32:41Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07931v1",
+      "abs_url": "https://arxiv.org/abs/2612.07931v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07931v1"
+    },
+    {
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "title_zh": "恶劣航空感知领域中的光谱感知多目标跟踪",
+      "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only…",
+      "summary_zh": "严酷的机器人领域（包括低空空中、水下和太空）的感知越来越依赖于多波段传感器，但光谱信号通常在跟踪阶段被丢弃。我们认为这是一个错失的机会：即使目标仅对向 10--20 像素，在 RGB 图像中不可见的与材料相关的反射率差异仍然存在，这使得它们成为这些机制中最可靠的身份线索。我们提出了 SAT，一种无需训练的跟踪器，它将 8 波段光谱描述符直接注入数据关联成本中，并且光谱路径中的学习参数为零。在多光谱多目标跟踪 (MMOT) 基准（8 个频段，395-950nm）上，SAT 的高阶跟踪精度 (HOTA) 在线达到 55.8（超过 BoT-SORT 2.2），离线达到 56.5（+2.9），优于我们测试的每个训练时间修改。正式分析得出了光谱采样噪声的 O(1/\\sqrt{N}) 界限，预测了急剧的灵敏度悬崖，而描述符扫描表明，即使是 8 维每频带平均值也…",
+      "authors": [
+        "Leandro Di Bella",
+        "Joseph Mimassi",
+        "Leon Denis",
+        "Adrian Munteanu"
+      ],
+      "published": "2026-12-04T18:32:26Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07930v1",
+      "abs_url": "https://arxiv.org/abs/2612.07930v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07930v1"
+    },
+    {
+      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "title_zh": "BioGait：用于帕金森步态评估的生物力学信息时空表示",
+      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these mea…",
+      "summary_zh": "自动帕金森步态评分必须适应患者群体和记录条件的差异，以支持跨机构的评估。预训练的运动编码器提供可重复使用的表示，而生物力学测量明确描述与严重性评估相关的步态属性。我们提出了 BioGait，它使用这些测量值来指导预训练运动特征的适应，以进行统一帕金森病评定量表（UPDRS）步态分数预测。 BioGait 从重建的身体序列中提取骨盆、足部、手臂和姿势运动的 13 个随时间变化的测量值。这些测量生成用于残差适应的特征尺度和偏移，并且对齐与每个编码器的输出匹配。在训练自适应模块和分类器时，编码器参数保持固定。我们在队列内、单一来源转移和留一队列协议下回顾性地评估了四个独立收集的机构队列和七个编码器的 BioGait。跨编码器和协议进行平均，BioGait 将三类和四类宏 F1 比匹配的基线提高了 8.02 和 6.51 个百分点。最大的增益出现在单源传输…",
+      "authors": [
+        "Jinrui Fang",
+        "Mingke Tian",
+        "Zijie Liu",
+        "Zihao Zhu",
+        "Zhiwen Fan",
+        "Ying Ding"
+      ],
+      "published": "2026-12-04T18:32:25Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.07929v1",
+      "abs_url": "https://arxiv.org/abs/2612.07929v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07929v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "立芯破界，智领未来：后摩尔时代算力突围的“腾冲路径” - 中国科技网",
+      "summary": "立芯破界，智领未来：后摩尔时代算力突围的“腾冲路径” 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 11:13:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jaER5QTJQSkdHOFZYaHNuQjhtcWlBZFVJLVFzYW0zb3hPdWplV1hIeVBRRzVsSXFvdWpIb2hXY1ZVMnFJWVk2cmFMMTZ5ajNlTXBWc3Jabm50NVFRYjRHcmFEUGZNQnNhZVFYVmRTRHo?oc=5"
+    },
+    {
+      "title": "国内首个开源智能体操作系统在北京发布 - 北京市人民政府门户网站",
+      "summary": "国内首个开源智能体操作系统在北京发布 北京市人民政府门户网站",
+      "source": "北京市人民政府门户网站",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 00:42:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MjkxQTczUVRqczB1S3h5VmdtcDBHd1cxd2l0YXpWRjduU204b2F1TDdIQzhDSW9iVzN3Qmo5ODk2SkxfeHhGWVJfS1EtZE9ZNXhyblFkTGtGeUtRRFJLZVA5dmM1azJkUHZLVS1SZ0hPSVdyRTh4SHR6bw?oc=5"
+    },
+    {
+      "title": "全球最受欢迎的开源模型，为什么都来自中国？ - 世界互联网大会",
+      "summary": "全球最受欢迎的开源模型，为什么都来自中国？ 世界互联网大会",
+      "source": "世界互联网大会",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 09:22:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1laC1acFdqVDlWQm01b0l1UDU2T09pSGtudEViNkxWYUdyMWMwckZEbTVSdVVFRjJVOElLMW1SUVhWVE1lVzVGZ1JPem40RlJITWNUNEViVGtfZklsUHdxcDZBU3dXaTVkb2c?oc=5"
+    },
+    {
+      "title": "2026AI+大会｜人工智能与算力基础设施价值共创论坛在京举办 - 通信世界网",
+      "summary": "2026AI+大会｜人工智能与算力基础设施价值共创论坛在京举办 通信世界网",
+      "source": "通信世界网",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 09:33:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZ1FMLW9lRS1TTmtzd2pObHdSNnRmTV9KSHNjR1RSV1o3WFJZOGdSQTk2MUlHbE11MjdKdWxRMEY2NENRM0VYdnVUd3JYV2o4TGc?oc=5"
+    },
+    {
+      "title": "算力之后看互联？RBC：带宽将成AI新瓶颈，拆解“三层机会蛋糕”！ - 财联社",
+      "summary": "算力之后看互联？RBC：带宽将成AI新瓶颈，拆解“三层机会蛋糕”！ 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 06:34:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2OVhVdkhBX2owQmk2SEFCN3otY2N1UkdPcmVoOE5LR0hqWWFmVmRqcXQ4Qkd3Y0UwenYtN1NDaXJVcDVwcllwRw?oc=5"
+    },
+    {
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证 - InfoQ.cn",
+      "summary": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证 InfoQ.cn",
+      "source": "InfoQ.cn",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 11:03:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mQWdycDU5YmIydTkxUzFxR0s2ZS1aZlVpeXNDZE1ianFFTTh0QlRncmlkZzFXNGMtYmtZZS1QV2ZrdlJMUVRLaFllcDNJaWRGa0R6ekRWN1BDbjh1aWc?oc=5"
+    },
+    {
+      "title": "香港再添AI智算中心打造算力与海缆新枢纽--大湾区频道 - 人民网",
+      "summary": "香港再添AI智算中心打造算力与海缆新枢纽--大湾区频道 人民网",
+      "source": "人民网",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 08:35:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQUtrTTRwbDV2aDQxNkY4eGF5eXVxYnFTOUVPVW1PcjAyMWx1dm5GdkNuaW1ZZDZFdEdaMFZtUFJwOHVEREtrT0VzX1hrUEg4Rjdkal9JZm1oNW9zM3dXSW94cnNFdUpn?oc=5"
+    },
+    {
+      "title": "硅基生命？研究显示大模型能自发形成“情绪地图” - 国际科技创新中心",
+      "summary": "硅基生命？研究显示大模型能自发形成“情绪地图” 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 06:53:26 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xcmZYRkNtLW13amlnaWo0cE9iUWJPeDJUZ3Z5SFJFWUd4dEdiXzRsRktndkFGSzNyeWdDbHJUU0pBWFU3Si1DdVNJZGJhRFZnOWh1OVRlQnZybElLLUdrTjI1Qk5TTGVtOTRkQ1RNaE0?oc=5"
+    },
+    {
+      "title": "平台95%的Token由智能体消耗！算力的下一站，是让AI自己优化AI - 上观新闻",
+      "summary": "平台95%的Token由智能体消耗！算力的下一站，是让AI自己优化AI 上观新闻",
+      "source": "上观新闻",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 08:36:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VmhXMFptOGk5QXg3dWMtSUFveFJFaW1ObEhRWnRmc3VlY2NMeFhRcnpNYU0tQ0g3U0VWNV81NVRnYmJrdmdSeDh5WVFxU0ZsNTRiWGo0MmszY2RTY3c?oc=5"
+    },
+    {
+      "title": "安擎为清华脑启发大模型项目提供EG8621A4服务器 - 观点网",
+      "summary": "安擎为清华脑启发大模型项目提供EG8621A4服务器 观点网",
+      "source": "观点网",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 09:55:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NeHJoclFTYzUzNWhHNHFZMVR1Z1IyakFreDhTTDVTNnFwUjZ4UzNOVmlrY3U1dkZKSUdOeERkS0VrLWNhVllscEVGNi1PbDk3Z1pHb0JTSXNkNTdDY09UV1pR?oc=5"
+    },
+    {
+      "title": "泰州拿出千万元为AI创新减负 - 泰州市人民政府",
+      "summary": "泰州拿出千万元为AI创新减负 泰州市人民政府",
+      "source": "泰州市人民政府",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 06:44:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1JnUE9nUkVFV0NxYjNqWTBFQW9QSEFoYmVBQk1CSEZhU2YtOXFDbmxrOWQwcWJ5SHIxZGtiWUZMYkdVU1pPaEE3NmxjcDBTYlpKTGhEVGVDUXFWOGdCNEhRUmE3aVYxekRCdDZ1eW5PQzRyeEl5SGVSNWVFaE8zRDRlUTRaakI5dGxMdjhuUQ?oc=5"
+    },
+    {
+      "title": "荆楚网“一点灵犀”评论语料库智能体正式上线 - 荆楚网",
+      "summary": "荆楚网“一点灵犀”评论语料库智能体正式上线 荆楚网",
+      "source": "荆楚网",
+      "lang": "zh",
+      "published": "Mon, 07 Dec 2026 11:13:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyajFvb3ZJeTUyamI1dVVUUW1XXzR2Mll4ZFhpOW5INUdnWWVIVnZpcVhia045X1BtZi1HRXhTQXJtZ2hiSTV5OFhtZWZMZDZjaXdDNXl0NnVDNHp2OG5Hbi11TTV5NWcta1lMbjRrelRldw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 98902,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 91579,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81662,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57663,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40636,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 492022,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 395763,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 334207,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
