@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:49:27.234055+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "title_zh": "",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation…",
+      "summary_zh": "",
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng",
+        "Zilong Dong"
+      ],
+      "published": "2026-12-07T18:59:56Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11717v1",
+      "abs_url": "https://arxiv.org/abs/2612.11717v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11717v1"
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "title_zh": "",
+      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program…",
+      "summary_zh": "",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie"
+      ],
+      "published": "2026-12-07T18:59:32Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11712v1",
+      "abs_url": "https://arxiv.org/abs/2612.11712v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11712v1"
+    },
+    {
+      "title": "Action Decision Models for Computer Use",
+      "title_zh": "",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current…",
+      "summary_zh": "",
+      "authors": [
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
+        "Jiayuan Yan",
+        "Qijia He",
+        "Xunmei Liu"
+      ],
+      "published": "2026-12-07T18:59:22Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.11711v1",
+      "abs_url": "https://arxiv.org/abs/2612.11711v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11711v1"
+    },
+    {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "title_zh": "",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented para…",
+      "summary_zh": "",
+      "authors": [
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin",
+        "Amir Zadeh",
+        "Chuan Li"
+      ],
+      "published": "2026-12-07T18:59:22Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11710v1",
+      "abs_url": "https://arxiv.org/abs/2612.11710v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11710v1"
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "title_zh": "",
+      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relat…",
+      "summary_zh": "",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang",
+        "Xuyang Liu"
+      ],
+      "published": "2026-12-07T18:59:18Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11709v1",
+      "abs_url": "https://arxiv.org/abs/2612.11709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709v1"
+    },
+    {
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "title_zh": "",
+      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajec…",
+      "summary_zh": "",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu",
+        "Wenbo Hu",
+        "Xiao-Lei Li",
+        "Yiran Wang"
+      ],
+      "published": "2026-12-07T18:57:21Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11702v1",
+      "abs_url": "https://arxiv.org/abs/2612.11702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11702v1"
+    },
+    {
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "title_zh": "",
+      "summary": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordina…",
+      "summary_zh": "",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Mustansar Fiaz",
+        "Hanoona Abdul Rasheed",
+        "Fahad Shahbaz Khan",
+        "Salman Khan"
+      ],
+      "published": "2026-12-07T18:57:19Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.11701v1",
+      "abs_url": "https://arxiv.org/abs/2612.11701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11701v1"
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "title_zh": "",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque datab…",
+      "summary_zh": "",
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "published": "2026-12-07T18:54:03Z",
+      "category": "cs.IR",
+      "arxiv_id": "2612.11688v1",
+      "abs_url": "https://arxiv.org/abs/2612.11688v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11688v1"
+    },
+    {
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "title_zh": "",
+      "summary": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor environments. Existing UAV-VLN methods often fail to fully exploit contextual signals across modality, time, and p…",
+      "summary_zh": "",
+      "authors": [
+        "Guangdao Zhu",
+        "Xu Chen",
+        "Shuhong Hou",
+        "Weili Guan",
+        "Bin Chen",
+        "Yaowei Wang"
+      ],
+      "published": "2026-12-07T18:52:54Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.11683v1",
+      "abs_url": "https://arxiv.org/abs/2612.11683v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11683v1"
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "title_zh": "",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability a…",
+      "summary_zh": "",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "published": "2026-12-07T18:52:31Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.11681v1",
+      "abs_url": "https://arxiv.org/abs/2612.11681v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11681v1"
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "title_zh": "",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at an…",
+      "summary_zh": "",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "Sophia Pi",
+        "Aaron Roth"
+      ],
+      "published": "2026-12-07T18:51:25Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.11677v1",
+      "abs_url": "https://arxiv.org/abs/2612.11677v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11677v1"
+    },
+    {
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "title_zh": "",
+      "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a common-partition tree a…",
+      "summary_zh": "",
+      "authors": [
+        "Pedro Chumpitaz-Flores",
+        "Oscar Miranda"
+      ],
+      "published": "2026-12-07T18:50:59Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.11676v1",
+      "abs_url": "https://arxiv.org/abs/2612.11676v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11676v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "最新财新周刊｜探路个人智能体 - 财新周刊",
+      "summary": "最新财新周刊｜探路个人智能体 财新周刊",
+      "source": "财新周刊",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 08:43:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41NHlrSXd6bTdpVTdiQVFlakFMMWZtVll2ckRWS0phOHdKR0lUT1ZqSkJuUF9Zb1Z3aEdwal9rajBIRWZrVlRiSHh1MlJIQi1EQTBXMWpmZkI2amJFdWY1RQ?oc=5"
+    },
+    {
+      "title": "AI算力需求持续释放 服务器产业链景气上行 - 新华网",
+      "summary": "AI算力需求持续释放 服务器产业链景气上行 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 00:31:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91ak9PNHZRbFZMb1V0Rk1uT2hEd3RScm12aHc5ODFfcDZHbUJQUndGXzhTcjMwMWRiMmFUblk0ODRFMDJkX2MzQlVEWkU5QUdMSWJQS3JIdmx3T0FObVE4dXRROVhWWUViM21ENHFRNHRUYWtfWFRGbUdoSndjQQ?oc=5"
+    },
+    {
+      "title": "【理响中国·幸福有“理”】聚焦“用得广”，算力有更多用武之地 - 光明网理论",
+      "summary": "【理响中国·幸福有“理”】聚焦“用得广”，算力有更多用武之地 光明网理论",
+      "source": "光明网理论",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 01:00:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMDdUeE5fZ192TWRtOGJGX1dUcTZPOEt4Mm9xN3lCdC1nZW15eU90WDZSeGxlUmFnOEZkTTZOUzFIYzdlQVFxYXdDOFJuejI0NFBJUjh3VXlyTHV1SDZELWdNMA?oc=5"
+    },
+    {
+      "title": "积算科技\"智能体时代的Token工厂\"入选 AIIA 先锋案例 - 美通社",
+      "summary": "积算科技\"智能体时代的Token工厂\"入选 AIIA 先锋案例 美通社",
+      "source": "美通社",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 10:24:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1TVJPOTBoWlhWZi1LWTdTX2F0eEx0ODdTanBoNzgxcTdHSU5MeGpmUzlmek8zSS1DUmlUWG9DSDcwYlpORHZtNFlLMjg3UmxJaTA0bkE4aw?oc=5"
+    },
+    {
+      "title": "银河证券：AI芯片架构功率密度提升推动800VDC技术落地 - 东方财富网",
+      "summary": "银河证券：AI芯片架构功率密度提升推动800VDC技术落地 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 08:27:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5Y08wS1BxZm94VW5lQ3RWaGlTZUNWRFNPMWpWMEN6MW1zQWZxRVdaVFEwSkZ3Y0VJYVBwcXIwRVNIRUU4VXBkTndQeDNEMzhNMDBERkVQUVBvdHA2QW4xQkQ0RDZPQQ?oc=5"
+    },
+    {
+      "title": "全球首个工业物理大模型IIINNOW发布 - 国际科技创新中心",
+      "summary": "全球首个工业物理大模型IIINNOW发布 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 06:57:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11Vm1Hd0FQUm02RlRERjA5ei0xbGdWQy0tS0tIcEs5U3AtcTFPUFZvbDZoQV9HM2xJb19IRFEtTlRHbXdKT3o2UzVSZTdwTkpBR2dLejNoM0JSTE8tbGowX0JRT3dpd3k5ZVRzazdhM08?oc=5"
+    },
+    {
+      "title": "弋途科技发布小途超级智能体，AI座舱累计交付达百万级 - 车东西",
+      "summary": "弋途科技发布小途超级智能体，AI座舱累计交付达百万级 车东西",
+      "source": "车东西",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 13:09:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZZnEyOGtxTnR3QVc4cDQ4bEE0Vm5SNmVRcDVKVjBOaUVGOWNhSlhpS1VLaFRvcWJwSTl0YnRtZmJDRmU5S21YNTZQMA?oc=5"
+    },
+    {
+      "title": "力拼字节Seedance！阿里新一代视频大模型发布：45秒直出，720p价格低至0.6元/秒 - 财联社",
+      "summary": "力拼字节Seedance！阿里新一代视频大模型发布：45秒直出，720p价格低至0.6元/秒 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 08:25:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LZERJaTEtaUNWSU5tbmFOYmtwaktmbVRpd1FtRU1QVi1SUXhseHQ1ZDV0MUdFaE1HU01sWFZTd0ZhMkxCNVA5Xw?oc=5"
+    },
+    {
+      "title": "存算一体AI芯片企业，获国家级基金追投 - 大河财立方",
+      "summary": "存算一体AI芯片企业，获国家级基金追投 大河财立方",
+      "source": "大河财立方",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 12:28:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwX0JBOW9JRVJfODdQTUFFdGpHb1JZQ0pFTy1nV0ZTNUxuaHZqMFdsd1RrZGtzV3QwOHhVZmF2RkxtYktyRDhvYlBnejdqTnB6UlE?oc=5"
+    },
+    {
+      "title": "算力加速向端侧延伸软硬件协同成RISC-V规模应用关键点-中国经营网 - 中国经营网",
+      "summary": "算力加速向端侧延伸软硬件协同成RISC-V规模应用关键点-中国经营网 中国经营网",
+      "source": "中国经营网",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 07:45:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80U1dtd244VlhfUzdqc3BKMFRLeXFCRTFzbzVTWTVYTTI2d0plMGtybEJfQkwwWUtURkxCVVlTU3ZnUEhfZ3JWYmJ6VDJ1TnVLcnhqWVNhQlB2b1AzLVVHb2ln?oc=5"
+    },
+    {
+      "title": "算力“棋局”进阶，山东何处“落子”？ - 山东宣传网",
+      "summary": "算力“棋局”进阶，山东何处“落子”？ 山东宣传网",
+      "source": "山东宣传网",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 02:51:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wejdBZmZ2elFYankwWW92TDNPX0g2X3Q1ZXh6TVBqQWI1ZkF0dkQ5LUdycEJ1NGo2X3JTVkZublkxcVNRWkJRa1R6RXhLeE90QnZxcXgtMm1YZUtXd1BjS1V1UHJxV1NWT1cydGR3ZHhPQQ?oc=5"
+    },
+    {
+      "title": "RoboScience发布机器人操作策略，不用大模型实时推理，成功率达81% - 智东西",
+      "summary": "RoboScience发布机器人操作策略，不用大模型实时推理，成功率达81% 智东西",
+      "source": "智东西",
+      "lang": "zh",
+      "published": "Tue, 08 Dec 2026 13:12:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wbVIwQW52X09PRnE3cEZrbm1GN3VFdDZ1Tjd1YmlqM3o3SFpZQVZFTTZuNlM2UmpCVlUxaEtkSWwwTkhicUhJXw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 98938,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 91659,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81719,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57667,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40757,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 493231,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 395850,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 334786,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
