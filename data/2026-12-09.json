@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:42:44.952462+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 12,
+  "papers": [
+    {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "title_zh": "双环：数字孪生作为多智能体视频世界模型的持久共享状态",
+      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with…",
+      "summary_zh": "当几个人在一个共享的虚拟世界中行动时，一个人所做的改变在离开视野后必须持续存在，并出现在后来看到的每个人身上。视频生成器可以合成真实的交互，但跨视图和随时间推移维持生成的对象状态仍然很困难。我们引入了“双环”，它将视频生成器与共享数字孪生耦合在一起：生成器产生交互，而孪生存储生成的对象姿势。给定双胞胎和参与者的身体动作的渲染，生成器共同产生两个参与者的以自我为中心的视图。从部分视图恢复共享对象状态需要将生成的观察链接到相同的对象几何形状。我们的几何解释器预测对象 ID、NOCS 地图和深度，以在生成的像素和双胞胎的已知几何结构之间建立对应关系。我们将这些视图之间的对应关系结合起来以恢复对象姿势，从而更新孪生模型并通过其渲染调整后续视图。我们使用同步的自我中心视频和真实对象状态构建两人交互数据，以进行训练和评估。我们的实验表明，从生成的视频中更新孪生…",
+      "authors": [
+        "Byungjun Kim",
+        "Hyunsoo Cha",
+        "Shengze Wang",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "published": "2026-12-08T18:59:59Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.13701v1",
+      "abs_url": "https://arxiv.org/abs/2612.13701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13701v1"
+    },
+    {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "title_zh": "WearAct：流媒体、高质量和交互式视频虚拟试穿",
+      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficien…",
+      "summary_zh": "除了低延迟和高保真服装渲染之外，流式虚拟试穿框架还需要对用户服装交互进行建模（例如打开夹克、提起引擎盖），以更好地反映人们在实践中试穿衣服的方式。在这项工作中，我们展示了 WearAct，一个流式、高质量、交互式试穿框架。首先，我们开发了一个高效的管道，构建由源视频、服装图像和具有丰富交互内容的目标视频组成的训练三元组。其次，我们设计了一种多任务训练范例，有利于视频虚拟试穿和其他相关任务（图像试穿、一般视频编辑等）。第三，为了优化交互响应，我们提出了事件引导的流式强化学习，该学习探索交互事件附近的分叉推出，不仅基于当前块计算奖励，还考虑未来的轨迹。我们还推出了 WearAct-Bench，这是一个衡量服装保真度、长期一致性和交互正确性的基准。实验结果表明，WearAct 在公共基准和我们提出的基准上都实现了最先进的性能。项目页面：https://t…",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang"
+      ],
+      "published": "2026-12-08T18:59:55Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.13700v1",
+      "abs_url": "https://arxiv.org/abs/2612.13700v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13700v1"
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "title_zh": "TWMI-Bench：跨多个图像对主动视觉代理进行基准测试",
+      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual…",
+      "summary_zh": "多模态大语言模型正在从被动视觉感知器发展为主动视觉代理，可以使用工具或代码转换图像，这种范式称为“用图像思考”(TWI)。然而，现有的评估主要集中在单个焦点图像上，使用小型固定工具库存，并提供严格的过程监督，使得跨图像的协调视觉操作基本上未经测试。我们推出 TWMI-Bench，这是多图像思考 (TWMI) 的基准。它包含 1,349 个经过人工验证的任务，涵盖八个能力类别，按三个难度级别以及强弱图像间依赖性进行分层。我们根据四种协议评估了十个代表性的 MLLM：直接、工具、工具搜索和代码。基于工具的协议公开了 61 个单图像和多图像视觉工具。除了最终答案的准确性之外，我们灵活的流程级评估还可以衡量轨迹意图、步骤正确性和工具使用效率，同时适应等效操作和有效的执行顺序。结果揭示了巨大的能力差距：最强的模型仅达到 62.86% 的准确率，而专门的 TW…",
+      "authors": [
+        "Xiaoyu Liu",
+        "Yongdong Luo",
+        "Yuhao Chen",
+        "YiFan Zhang",
+        "Minghua Wu",
+        "Xiawu Zheng"
+      ],
+      "published": "2026-12-08T18:59:53Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.13699v1",
+      "abs_url": "https://arxiv.org/abs/2612.13699v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13699v1"
+    },
+    {
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "title_zh": "GeoCompass：用于空间感知和推理的相机感知几何 VLM",
+      "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-lang…",
+      "summary_zh": "图像记录了三维场景的投影，因此物体的外观位置和大小共同取决于场景结构和相机配置。因此，查看几何形状为重建场景和推理其空间关系提供了通用参考。我们引入了 GeoCompass，一种相机感知的几何视觉语言模型，通过将相机几何图形视为输入模态和预测目标，使这种联系变得明确。专用的相机编码器将提供的相机参数集成到多模态表示中，其中相机标记通过共享注意力与几何和语义特征交互。联合几何和语言学习将相机估计与深度和三维场景结构结合起来，在模型学习回答空间问题时保留几何监督。相同的相机接口支持通过学习查询进行仅 RGB 推理，从而允许直接从图像进行场景重建和空间推理。实验证明了几何感知和空间推理的改进，所有公共基准测试结果均仅从 RGB 输入获得。 GeoCompass 在低于 7B 的评估模型中实现了最高的 RE-VSI 平均值，并且在比较方法中获得了最高的 M…",
+      "authors": [
+        "Yunshan Li",
+        "Runyi Yang",
+        "Qiaoyu Zhu",
+        "Zihao Yan",
+        "Zhongang Qi",
+        "Kanzhi Wu"
+      ],
+      "published": "2026-12-08T18:59:35Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.13697v1",
+      "abs_url": "https://arxiv.org/abs/2612.13697v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13697v1"
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "title_zh": "AmphionLive：开源全双工语音交互代理",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or…",
+      "summary_zh": "我们推出了 AmphionLive，一个开源全双工语音交互代理，发布了数据、模型和实时代理工具。遵循交互模型范式，AmphionLive 将快速、始终在线的语音前端与异步后端 LLM 代理配对，处理直接对话和工具调用，同时让用户听到进度、中断或引导正在进行的任务。我们的数据和模型处理交错的语音和键入或粘贴的文本，包括代码、精确标识符和通话中更正。 EmiliaDuplex 提供生成的 55.8k 小时多语言双通道对话。据我们所知，它是第一个异步委托交互模型的公共语料库。我们的 AmphionLive-1.0 套件（1.7B、4B 和 9B）通过轻量级单节点 LoRA 训练将公共文本 LLM 调整为 Thinker-Talker 前端，每 80 毫秒做出一次轮流和插话决策，让说话、工具调用和听力实时并行运行。在 Full-Duplex-Bench v…",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang"
+      ],
+      "published": "2026-12-08T18:56:50Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.13684v1",
+      "abs_url": "https://arxiv.org/abs/2612.13684v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13684v1"
+    },
+    {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "title_zh": "Program2Video：视觉程序作为可控视频生成的统一词汇",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multip…",
+      "summary_zh": "精确的时空控制对于创意视频生成至关重要，但文本和图像提示在很大程度上未指定布局、动作和时间。当多个对象一起移动时，随着时间的推移，更密集的控件（例如点轨迹或 3D 代理）很难以可预测的方式进行创作和编辑。我们认为控制表示应该（i）在可用于监督视频生成器的统一控制空间中对多个因素（例如身份、位置、运动、计时、堆叠顺序和摄像机运动）进行编码，并且（ii）易于用户和LLM代理进行可预测的创作和修改。我们引入了 Program2Video，它通过用我们的领域特定语言 (DSL) 编写的紧凑视觉程序来控制视频，编译器从中计算运动。编译后的程序被光栅化为控制视频，可以在调用视频模型之前预览和编辑。异构控件编译成一个共享词汇表并可以进行组合，用户可以直接以文本形式或通过交互式控件 UI 编辑程序。对于训练，我们从增强的专业运动图形模板中提取关键帧，其确定性执行给…",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "published": "2026-12-08T18:55:21Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.13678v1",
+      "abs_url": "https://arxiv.org/abs/2612.13678v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13678v1"
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "title_zh": "衡量人工智能代理如何说服和谈判：基于结果的战略对话过程评估",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters,…",
+      "summary_zh": "人工智能系统越来越多地在人们的决策中扮演社会角色的角色：它们代表人们进行说服、谈判和采取行动。衡量这样一个系统如何影响决策是研究它是否支持一个人的代理或利用他们的先决条件。大型语言模型（LLM）法官可以对行为进行评分，但与人类评分者的一致，他们的标准验证表明，法官按照评分者的方式评分，而不是其评分与实际结果相对应。我们问，使用一个简单的测试，仅记录结果就可以确定这样的法官：给定一个以理论为基础的标题，法学硕士法官的回复水平和轨迹水平分数是否可以预测互动的每个阶段的最终决定？在谈判中，在强有力的推理判断下，我们的评分标准在互动的最后四分位数中将保留的预测误差减少了 39.3%。由同一位评委打分的通用自然语言生成质量评分标准将其削减了 4.3%，并且除了明确规定的同意和拒绝之外没有添加任何内容，而我们的评分标准仍然如此。我们的评分标准的行为可以预测互动…",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "published": "2026-12-08T18:53:15Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.13673v1",
+      "abs_url": "https://arxiv.org/abs/2612.13673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13673v1"
+    },
+    {
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "title_zh": "即使模型行为很弱，正确的因果答案是否可以解码？",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes ca…",
+      "summary_zh": "即使语言模型没有给出因果问题的正确答案，它是否也包含该答案的表示？研究表明，模型的隐藏状态编码了模型不一定输出的信息。我们通过将线性探针可以从隐藏状态恢复的内容与模型自身的答案进行比较，在两个指令调整模型的 Corr2Cause 基准测试上测试了这一差距。从每个模型的最后一层，我们在前提、假设之后以及提示的最后一个标记处提取一个隐藏状态。线性探针经过 4,000 个平衡训练示例的训练来预测标签。在测试集上，Llama-3.1-8B-Instruct 的假设端平衡准确度为 91.2%，Qwen2.5-7B-Instruct 的假设端平衡准确度为 88.3%。这两个结果都超过了模型行为答案的表现。 Llama 本身对每个测试项目都预测为“否”（50.0% 平衡准确度），从而在行为和表示之间提供了分离。 Qwen 也出现了这种情况，因为它的答案几乎是偶然…",
+      "authors": [
+        "Mina Mikhael"
+      ],
+      "published": "2026-12-08T18:46:57Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.13667v1",
+      "abs_url": "https://arxiv.org/abs/2612.13667v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13667v1"
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "title_zh": "白质束文献自动荟萃分析的标准化模式",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a…",
+      "summary_zh": "皮质区域之间的协调通信依赖于白质 (WM) 结构连接，白质占人类大脑体积的一半，对于理解发育、衰老和疾病至关重要。扩散 MRI (dMRI) 和纤维束成像技术的进步使得能够在体内绘制个体主要 WM 纤维束的图谱。然而，文献的快速增长和标准化报告的缺乏阻碍了信息的自动化提取。为了解决这个问题，我们开发了一个基于模式、LLM 驱动的 WM 提取框架，该框架具有源自地图集、管道（例如 TractSeg）和生物医学本体（Uberon、SNOMED CT）的统一区域词汇。通过对有关痴呆症的 PubMed 文章的手动注释数据集进行评估，我们的框架将五个法学硕士中的四个的束提取 F1 分数显着提高了 18%（所有 q < 0.001）。这表明词汇引导的 LLM 提取可以扩展 WM 研究综合，推进大规模荟萃分析。",
+      "authors": [
+        "Stephen Kiilu",
+        "Kimberly L. Ray",
+        "Austin J. Leigh",
+        "Franco Pestilli"
+      ],
+      "published": "2026-12-08T18:40:24Z",
+      "category": "q-bio.NC",
+      "arxiv_id": "2612.13658v1",
+      "abs_url": "https://arxiv.org/abs/2612.13658v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13658v1"
+    },
+    {
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "title_zh": "多任务，每个区域，同时进行：基于区域条件的模拟推理，在对撞机上进行信号检测和区域评估",
+      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimati…",
+      "summary_zh": "对撞机模拟联合编码事件是信号还是背景、控制信号事件的物理参数以及用于定义信号区域的运动学。机器学习的标准管道将这些问题视为单独的问题：训练用于信号检测的分类器、在固定区域内执行基于模拟的推理以进行参数估计，以及单独优化区域本身，尽管这三个问题都来自相同的模拟和统计数据。我们引入了一个区域感知框架，该框架在信号区域定义上设置共享主干，以便信号检测、参数推断和区域排名来自单个模型。这是在候选区域和候选参数上摊销的，因此单个训练模型可以服务于任何分布内的候选区域，而无需重新训练。它的主干网络还提供了一个起点，可以通过比从头开始训练少得多的数据进行微调来适应所选区域。我们在理想化的高斯碰撞搜索以及大型强子对撞机上更现实的非共振单射流暗物质搜索上测试了该方法。因此，当我们在不久的将来为对撞机分析建立基础模型时，这些结果激发了对撞机模拟的统一学习方法。",
+      "authors": [
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "Prashant Singh"
+      ],
+      "published": "2026-12-08T18:38:55Z",
+      "category": "hep-ph",
+      "arxiv_id": "2612.13657v1",
+      "abs_url": "https://arxiv.org/abs/2612.13657v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13657v1"
+    },
+    {
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "title_zh": "当早期离线评估拒绝更好的转换模型时",
+      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a compari…",
+      "summary_zh": "转化率模型通常会根据近期仍在产生转化的点击进行离线比较。这种比较有利于待转换平均 Logit 较低的模型。在具有 30 天标签的 Criteo 数据上，经过延迟反馈损失训练的网络在所有 8 个开发和保留窗口中具有较低的成熟对数损失，但每个窗口一天后的比较每次都会拒绝它。审查权重和标签插补的逆概率消除了大部分偏差，但在实际数据中发现的条件下，每种方法都会失败，并且随着流量的增长，它们的残余误差更加重要。仅使用每个决策中可用的信息，仅当两个修正一致超出偏差裕度时才宣布获胜者的规则在与 7 天标签的 Criteo 比较中选择错误，并且仅在几乎平分的模型之间进行选择，而直接比较的比例为 25.0%。在为期 21 周的电子商务重放中，使用 30 天的标签，它从未做出错误的选择，并且比三天后对估算标签进行的同样安全的测试平均早 1.4 天。转化率和延迟的相反变…",
+      "authors": [
+        "Zhe Dong"
+      ],
+      "published": "2026-12-08T18:35:04Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.13650v1",
+      "abs_url": "https://arxiv.org/abs/2612.13650v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13650v1"
+    },
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "title_zh": "在推理时控制机器人行为：视觉语言动作模型中基于权重的 SAE 转向",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time stee…",
+      "summary_zh": "视觉语言动作（VLA）模型将多模态输入映射到机器人动作，但尽管失败会产生直接的物理后果，但它们的可解释性仍然严重不足（与法学硕士和 VLM 不同）。此外，机器人数据的稀缺限制了传统的解释方法。我们通过推理时间引导来解决这两个挑战。我们应用基于稀疏自动编码器（SAE）的转向方法，该方法直接对权重向量而不是激活进行操作，解开多语义特征以精确放大目标概念，而无需额外的训练数据。在长期任务中使用 OpenVLA-Libero10，我们首先对基于提示的基准和先前的权重空间转向基准进行基准测试。我们提出的基于 SAE 的转向将执行时间减少了 0.5-1.42 秒，并提高了 LIBERO-10 上某些转向强度下的任务成功率，体现了“快速”的概念。我们的工作为 VLA 模型建立了基于 SAE 的权重空间转向框架的有效性，并揭示了概念可控性中的基本不对称性，为安全、…",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal",
+        "Hemang Jain"
+      ],
+      "published": "2026-12-08T18:28:55Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.13645v1",
+      "abs_url": "https://arxiv.org/abs/2612.13645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "国产算力“新大招”！一图梳理产业链个股 - 东方财富网",
+      "summary": "国产算力“新大招”！一图梳理产业链个股 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 11:52:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZS2hVUWJlWWtkQjhheTg1QWRBTnJlVGtjNFRmTW03NHd1SzhEX2tGRldPNTRkQktoR1VRa2Fxd3c0dVVPSzBzNGMtWXkwbDVVUEloYXZyVjRFeWp0VGlKZQ?oc=5"
+    },
+    {
+      "title": "21:04:42【IBM与亚马逊AWS成立联合转型团队 推动企业AI智能体规模化部署并布局抗量子安全】 - 财联社",
+      "summary": "21:04:42【IBM与亚马逊AWS成立联合转型团队 推动企业AI智能体规模化部署并布局抗量子安全】 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 13:02:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZckxtRWx1V19ITXZUbDlhVmlBOTFxM3hlNDZfazB6Qk9RbTg1UGFPRXZZRlFMN19oUEg4QXBPcUxnTUhndGFjMQ?oc=5"
+    },
+    {
+      "title": "WPS携两大AI办公智能体亮相中国航展 - 中国科技网",
+      "summary": "WPS携两大AI办公智能体亮相中国航展 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 08:42:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SZl92SWRmWDBhYWctbmlnalo3MS05NTBXcHhFZXN5MEg0aXU3dEVlSkZQZ25mRUFya25RZHJtSm9QR3pkY0Zici1LcDRzMldYUXRwbnlVenI3a1E0aVRUVERldmx2NDBHTk9Fckg5TTk?oc=5"
+    },
+    {
+      "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon 北京 - InfoQ.cn",
+      "summary": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon 北京 InfoQ.cn",
+      "source": "InfoQ.cn",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 04:09:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QVU5hVHNJTl81TmxIdEhtUzVNbjA3cE84YXMxb0dDSXF1cWlaWVlRWGlWMzNxUWFXaWhhQ09fR1Z1dTVEYWZ6NFRGbjZSb0JqUnNBQ0hYWE9JQWhlRUE?oc=5"
+    },
+    {
+      "title": "算力券迈入“亿元时代”，补贴逻辑变了 - 21财经",
+      "summary": "算力券迈入“亿元时代”，补贴逻辑变了 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 12:32:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHRmTzlZUmtVMEZ4UjJVTGc4eXhwdlRjOXRkM1Y4ZGZ5SEN3RHFqOVFnOVhBbnN4OHE3cnVfOGpHRVc2VVd1QS1pRE5YMkE1Y1Z5RWhQcmp4NzlmWi0yaktpdU1aMFVjNWxXVV9YdjhPbHpzanAyTURNUDFDZ29RSGl4UHV0bGVSTGN5dmJ0OA?oc=5"
+    },
+    {
+      "title": "中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列 - 央广财经",
+      "summary": "中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列 央广财经",
+      "source": "央广财经",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 10:21:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ydWRuc1FyNE5WTkU4cmlHMi1RVGF0RERMSG1Nb3NhS2YyNjYtM1c1WmZfNDdQNld0MFhVVjlnZWtoNVFrcmEzX1drN2dId2h1djJhVk0tUllpUjhqNzVXcGltaXFpMnBKazBIaHdVUQ?oc=5"
+    },
+    {
+      "title": "睦灵科技开源机器人操控智能体Neso，大模型用约千GPU小时学会操控机器人 - 国际科技创新中心",
+      "summary": "睦灵科技开源机器人操控智能体Neso，大模型用约千GPU小时学会操控机器人 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 07:02:10 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qZDlMMXJIcWFrQ2dIaTcwRHBHLU5rYXQ1Mm9vVFRKS2FfR0tYeWhKbW1pb1FDbm5TMU1CR2NSTEQ4U0duUE9VRTgxZThOZUVLNmU1WXpucmhWcnRoanlyUkNuVk5IVGpqRHlyU3puSlc?oc=5"
+    },
+    {
+      "title": "余承东不再直接负责AI大模型业务？华为回应 - 观察者网",
+      "summary": "余承东不再直接负责AI大模型业务？华为回应 观察者网",
+      "source": "观察者网",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 08:47:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aMEktV0x0YjFFd1JQRjhYSmZRQnQ0VC02S0hxdWl6ZVE4bElGWDJnMklhcDdGLWFDQ0gzcWczSm02RllxekdaT2FQZXlvWkR0aFZCc1VhWUJLYWotdGFvTWFmdWo?oc=5"
+    },
+    {
+      "title": "中国AI芯片的瓶颈在于制造，而非设计 - Counterpoint Research",
+      "summary": "中国AI芯片的瓶颈在于制造，而非设计 Counterpoint Research",
+      "source": "Counterpoint Research",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 09:44:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmlhSW1zejl3c0xZRkZyTGJ2TGR0ZWdNazlvWVIzYmNxMXVSLV9PbGxrckZkSHFxbFBZR2xVRzNEOFFBZmlFWjBQWXdkVDZpNnBVWTlfLXhyTEdFalhTLTV0dGRnVGZ1aTA0LTBBYWUyZHQ2MlVHWklsVlZrUUZ6aDRmR29mVVNzYlV0cU5CQWFmU1BJb29ZR3pEYTdGWkxvZG00bQ?oc=5"
+    },
+    {
+      "title": "余承东不再负责盘古大模型？华为相关人士：说法不实，并无所谓“调整”一说 - ThePaper.cn",
+      "summary": "余承东不再负责盘古大模型？华为相关人士：说法不实，并无所谓“调整”一说 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 09:25:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52dEswSEEydFE1UHBCenhLVE1WbHFkN0Q5NHZQTlZMWjVQVXdUWEE2T2JkM3M3NVZMNU1SRmtmOE5jSzhQUnlld3BIRG5oVXNCdDZ5ZldKamRETk1Sb2VTYw?oc=5"
+    },
+    {
+      "title": "天津广播电视台：南开大学牵手超算开发大模型 摘得国际大奖 - 南开大学新闻网",
+      "summary": "天津广播电视台：南开大学牵手超算开发大模型 摘得国际大奖 南开大学新闻网",
+      "source": "南开大学新闻网",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 12:12:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16TzBFNkNqMm5nY3hqbDVsU081MmZMZzVPVVVPeGhLYzNJQWE2ZDVkUkp0ZDJ1cjlxRUg1Sld0Sjh3dXFvc2hieC03ME41WndxU1kwamNmQ3A5OGcxcUVSRmNudUs0dmlqanNETnlKM25RSmc?oc=5"
+    },
+    {
+      "title": "Perplexity 借助 Codex 和 Daybreak 构建 AI 搜索并保障其安全 - OpenAI",
+      "summary": "Perplexity 借助 Codex 和 Daybreak 构建 AI 搜索并保障其安全 OpenAI",
+      "source": "OpenAI",
+      "lang": "zh",
+      "published": "Wed, 09 Dec 2026 03:29:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUW1EY25mb0VhMEFLX1pxY0VMVXB0elFoaFN3bnFhOEhGM0J6Ui1Vc3Y5aFRodkdxOWtzdm1DMVFsRDhjRjF0UmYtRW1Nbk13LTRWSEloTVJFdG1NdDRYbXgtTjY4YV8yb1BLNEZlVW16M2hKS01taDNpbnIwaGFXYUdFZ1hmd3ViYXN5MjlMQ0JFZEZZQVNB?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
