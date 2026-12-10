@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T17:28:57.895882+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 12,
+  "papers": [
+    {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "title_zh": "",
+      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these…",
+      "summary_zh": "",
+      "authors": [
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu",
+        "Hohin Kwan"
+      ],
+      "published": "2026-12-09T18:59:31Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15490v1",
+      "abs_url": "https://arxiv.org/abs/2612.15490v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15490v1"
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "title_zh": "",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus…",
+      "summary_zh": "",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida"
+      ],
+      "published": "2026-12-09T18:59:03Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.15488v1",
+      "abs_url": "https://arxiv.org/abs/2612.15488v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15488v1"
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "title_zh": "",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and fi…",
+      "summary_zh": "",
+      "authors": [
+        "Congrong Xu",
+        "Siyuan Bian",
+        "Jun Gao"
+      ],
+      "published": "2026-12-09T18:58:34Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15487v1",
+      "abs_url": "https://arxiv.org/abs/2612.15487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15487v1"
+    },
+    {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "title_zh": "",
+      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filterin…",
+      "summary_zh": "",
+      "authors": [
+        "Yeji Choi",
+        "Paul Hyunbin Cho",
+        "Claire Kim",
+        "Jaewon Min",
+        "Jin Hyeon Kim",
+        "Jihye Park"
+      ],
+      "published": "2026-12-09T18:58:13Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15485v1",
+      "abs_url": "https://arxiv.org/abs/2612.15485v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15485v1"
+    },
+    {
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "title_zh": "",
+      "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve r…",
+      "summary_zh": "",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee"
+      ],
+      "published": "2026-12-09T18:57:02Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15482v1",
+      "abs_url": "https://arxiv.org/abs/2612.15482v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15482v1"
+    },
+    {
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "title_zh": "",
+      "summary": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a sin…",
+      "summary_zh": "",
+      "authors": [
+        "Pang-Chi Lo",
+        "Kashu Yamazaki",
+        "Yash Jangir",
+        "Brian Yang",
+        "Yidi Zhang",
+        "Katerina Fragkiadaki"
+      ],
+      "published": "2026-12-09T18:55:23Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.15479v1",
+      "abs_url": "https://arxiv.org/abs/2612.15479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15479v1"
+    },
+    {
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "title_zh": "",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based o…",
+      "summary_zh": "",
+      "authors": [
+        "Nidhal Jegham",
+        "Chan Young Koh",
+        "Boris Gamazaychikov",
+        "Sasha Luccioni"
+      ],
+      "published": "2026-12-09T18:54:52Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.15475v1",
+      "abs_url": "https://arxiv.org/abs/2612.15475v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15475v1"
+    },
+    {
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "title_zh": "",
+      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe tha…",
+      "summary_zh": "",
+      "authors": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang"
+      ],
+      "published": "2026-12-09T18:50:22Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.15467v1",
+      "abs_url": "https://arxiv.org/abs/2612.15467v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15467v1"
+    },
+    {
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "title_zh": "",
+      "summary": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose…",
+      "summary_zh": "",
+      "authors": [
+        "Haipeng Zhao",
+        "Shahira Abousamra",
+        "Meilong Xu",
+        "Aniruddha Ganguly",
+        "Michael L. Miller",
+        "Chao Chen"
+      ],
+      "published": "2026-12-09T18:49:29Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15465v1",
+      "abs_url": "https://arxiv.org/abs/2612.15465v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15465v1"
+    },
+    {
+      "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+      "title_zh": "",
+      "summary": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on…",
+      "summary_zh": "",
+      "authors": [
+        "Anannya Paul",
+        "Hajera Begum",
+        "Shafkat Kibria"
+      ],
+      "published": "2026-12-09T18:48:02Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.15460v1",
+      "abs_url": "https://arxiv.org/abs/2612.15460v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15460v1"
+    },
+    {
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "title_zh": "",
+      "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key chal…",
+      "summary_zh": "",
+      "authors": [
+        "Weibo Gao",
+        "Xingyu Wu",
+        "Kay Chen Tan"
+      ],
+      "published": "2026-12-09T18:42:44Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.15448v1",
+      "abs_url": "https://arxiv.org/abs/2612.15448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15448v1"
+    },
+    {
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "title_zh": "",
+      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowin…",
+      "summary_zh": "",
+      "authors": [
+        "Yuxiao Qu",
+        "David Acuna",
+        "Jan Kautz",
+        "Ruslan Salakhutdinov",
+        "Aviral Kumar"
+      ],
+      "published": "2026-12-09T18:40:59Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.15445v1",
+      "abs_url": "https://arxiv.org/abs/2612.15445v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15445v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "3130万亿Token，竟被智能体“吃掉”80%？ - 世界互联网大会",
+      "summary": "3130万亿Token，竟被智能体“吃掉”80%？ 世界互联网大会",
+      "source": "世界互联网大会",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 10:47:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VGs4RTJaZTFFOG5naUxja19wYmViUENJcUxhaVRBZTN1NlBRN2piMHZwQkpId1dIeUVXVzJhX1BweGxPVGJJMmVRS0ZaTzNKZjNQWmFuZTNUZXlaRkVfazdmNC1lUlFnNkE?oc=5"
+    },
+    {
+      "title": "谷歌：Gemini平台新增70多个互联应用 - 东方财富网",
+      "summary": "谷歌：Gemini平台新增70多个互联应用 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 17:10:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12LWI0X2lXdTEzMjZiVkNsUkRvWW04ckNYWlB0bHRLTjIzRWx2bU0ySHQtX1pzdXV3Wl80OGNHYmZ3VVdtTFFYOFpRUWxsblZIalB5WUhZQW9kcUJDcm9vd3I4UEpaQQ?oc=5"
+    },
+    {
+      "title": "AI智能体“组团协作” 赋能全链路提质增效 - 央广网",
+      "summary": "AI智能体“组团协作” 赋能全链路提质增效 央广网",
+      "source": "央广网",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 13:02:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4bGRhcTgwVXdtRHJSQ0lKRWpHb1dZNGZKSGNRUzJySTB0M3ZlX1Q1N1Q4eS1Oc2JmREtESWhCM1VxRjc5OTdPTG04R0x5QlVhYXJQVnpHZ3RCUDF4SU5meWlWSFNwQ3Nt?oc=5"
+    },
+    {
+      "title": "百度智能云超级智能体大会发布五级能力模型 - 广东新闻",
+      "summary": "百度智能云超级智能体大会发布五级能力模型 广东新闻",
+      "source": "广东新闻",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 12:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CLXlqX0J5d3BBMklZOFNkdDZPYWZLOWF3blptZFExeFlZUzZKbWQ2TXJMZGFHRkFwT0k3S3ZfaUZYQy1LbHZYWGZ3RlBxckx5a04xc3huSHdFaEl3SmhUX0haTDd1SThKWlg4?oc=5"
+    },
+    {
+      "title": "智能体“上岗”！广州把“能干活”的AI写进产业现实 - 21财经",
+      "summary": "智能体“上岗”！广州把“能干活”的AI写进产业现实 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 12:08:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGI5b09VM3IweW5IaUQ3WFhHNjZQOUt1WVo4Y1U3NkFFV1RwUjd0dGtsUDlFY1RFYm9xcHJFZmhveVJRczRvZGJObFlzdmh6U0x0MjhDS3VzZHJOdmxOMEdUUWFyaVd2OTFyTUhPV0JnTHI0N0VQRWFRMWxJM29ObUVVMFg4UXpTWjNfOA?oc=5"
+    },
+    {
+      "title": "中国信通院全球大模型测试：国模“独苗”跻身前十 - 国际科技创新中心",
+      "summary": "中国信通院全球大模型测试：国模“独苗”跻身前十 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 08:18:17 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Panp3N1N5TzgzWGdHR1pPWVF1bmd6NGJXSWpDc2ZhdmZkbFdnTmdDcDAtLVBzblp2a1lyODRjcU13S0V4QlpMbHdvYUZHaEFXcXdMazJqY2VGNFQxZWJJSEpDdlNBMkRQUFRTbDA1UTk?oc=5"
+    },
+    {
+      "title": "国产AI芯片需要跨过“三堵墙”，即算力墙、内存墙、通信墙，3D芯片是AI时代突破性能瓶颈的关键 - 中国基金报",
+      "summary": "国产AI芯片需要跨过“三堵墙”，即算力墙、内存墙、通信墙，3D芯片是AI时代突破性能瓶颈的关键 中国基金报",
+      "source": "中国基金报",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 01:57:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVG16Tm5pT2J1NGZpWEpxa1JtWF9xeE94Y2p3QTJnR19tLXh5Q0U2WmhZbVRGZlFqS2FZU0hpZGU0Wm9CeVJtZU83LVllLVUxdmlac0pVaHFsUDEydDV6V2pSem9uaEdibXNhUHFWSWQzMUZGTUs2S053?oc=5"
+    },
+    {
+      "title": "博彦科技“博问AI智能体”赋能金融合规管理，落地成果获行业认可 - 同花顺",
+      "summary": "博彦科技“博问AI智能体”赋能金融合规管理，落地成果获行业认可 同花顺",
+      "source": "同花顺",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 10:28:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSlVlXzNCV19sZHZqUldqUXAtcDB5eUNJOHBhRjRSRTJQRG56OFlvUExMTEdzazBCamNsR1VwMk1LcFd2emI0MUQ2Y2ZodHM2VnFsV1ZYMjZuQmE4NThRZlB3?oc=5"
+    },
+    {
+      "title": "国产算力突围：性价比追平后，开始“考验战术” - www.mrjjxw.com",
+      "summary": "国产算力突围：性价比追平后，开始“考验战术” www.mrjjxw.com",
+      "source": "www.mrjjxw.com",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 13:57:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91NGdyVzM3LWcyeDRQb0Itelc1S0staHJrRTVacHhDb2ZZZWoyZ2tibkd4TElEeTZ3eEdhQjR4YXZKbldtN2hwdDFTNnRrcEx2MEhtTDFrOFdZZkQwTU91TF9BY21PZw?oc=5"
+    },
+    {
+      "title": "围绕新型电网建设、促进能源电力与算力产业融合发展等事宜！内蒙古电力集团与电力规划设计总院座谈交流 - 国际太阳能光伏网",
+      "summary": "围绕新型电网建设、促进能源电力与算力产业融合发展等事宜！内蒙古电力集团与电力规划设计总院座谈交流 国际太阳能光伏网",
+      "source": "国际太阳能光伏网",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 12:06:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQR1BvOE1tbHRjdFNTbHhJbHBGZTJNZzlqUkU2bUdDMDdyS3hoVGl0NTNKZE8wVGhTaXdVRTNWRElUTTZId1dpVTZxNk5RTG1uRHNfUnhRZnVEdFQz?oc=5"
+    },
+    {
+      "title": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 - 财联社",
+      "summary": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 01:02:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xNFQxSGZIb0JpRHVKU19US2RLZUZqVzExdlFlS1NNM3psNzllZmNRYWxmdXhSY2hrT1RiSlhEbUY5S0s3UXgtZg?oc=5"
+    },
+    {
+      "title": "宇树科技创始人王兴兴对机器人“GPT时刻”的判断更积极了 - 21财经",
+      "summary": "宇树科技创始人王兴兴对机器人“GPT时刻”的判断更积极了 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Thu, 10 Dec 2026 09:51:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2lPRnplMk5xWjM2S1ZMVVZDVlVJSU10OExSNzN2WjdDNnJWN002bkxzaGQ0SHBnUGpCMGFRRjhuZng2eVlVX05FWUJLZEZudnkyZGpmMzVpb1cxT2gzT0NxUUwwbUozWDRyV0FKSUd1NG5QUGo5OHh6N2M2Y2tZWEo4YnJiVk1UdzluNA?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
