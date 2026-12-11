@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T18:51:16.368782+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "title_zh": "MI-MMSearch：多模式代理搜索的多图像视觉中心基准",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, mo…",
+      "summary_zh": "多模态大语言模型 (MLLM) 现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统仍然表现出浅层多模态推理。当前的基准通常依赖于单个图像，之后检索和推理主要在文本域中进行。同样，大多数数据生成管道仍然以文本为中心，主要使用图像作为检索线索，而不是推理的组成部分。这种设置无法应对诸如跨图像证据聚合、视觉消歧以及分布式视觉上下文推理等挑战。为了量化这些限制，我们引入了 MI-MMSearch，这是一个包含 1 个图像、2 个图像和 3 个图像设置的 339 个问题的基准。我们的任务需要对分布在多个图像和外部知识源中的互连视觉和文本证据进行联合推理，从而防止依赖单图像或纯文本快捷方式。在我们的基准上对最先进的多模态搜索代理的评估表明，随着图像基数的增加，性能显着下降，暴露了跨图像基础、规划和多模态工具使用方面的失败。这些发现强调了未来…",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel",
+        "Lunbo Xu"
+      ],
+      "published": "2026-12-10T18:59:59Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17347v1",
+      "abs_url": "https://arxiv.org/abs/2612.17347v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17347v1"
+    },
+    {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "title_zh": "代码即像素：用于更好图像扩散的语言模型程序",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation…",
+      "summary_zh": "传统的计算机图形学将构建场景的布局和几何形状与将其渲染为像素分开。相比之下，扩散和流匹配模型主导图像生成和编辑，但在文本、布局和结构方面却遇到了困难。自然语言提示无法指定精确的字形、计数或空间坐标。先前的工作通过反转、速度编辑或注意力操纵来引导潜在空间的生成，但纠缠的潜在表示仍然难以控制。我们认为精确控制属于显式像素空间，并引入了 Code as Pixels，这是一种无需训练的框架，可通过语言模型程序指导图像扩散。在中间步骤中，我们对编码代理的一步干净潜在估计进行解码以检查和编辑像素，然后仅对修改的区域进行重新编码和去噪。在单轮文本到图像生成中，Code as Pixels 在七个基准测试中的六个上设置了开源技术水平，整体超过了 Qwen-Image 和 Nano-Banana-Pro。在三轮细化内，它使冻结的文本到图像模型无需微调即可执行单轮和…",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao"
+      ],
+      "published": "2026-12-10T18:59:58Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17346v1",
+      "abs_url": "https://arxiv.org/abs/2612.17346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346v1"
+    },
+    {
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "title_zh": "VITRO：利用高斯射线追踪提取密封在折射容器中的物体",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surfa…",
+      "summary_zh": "密封在保存液罐中或嵌入树脂中的博物馆标本只能通过其容器进行拍摄，其中直射线方法将折射烘焙到物体中。隐式方法追踪穿过封闭容器的折射光线，但渲染速度低于每秒一帧，而快速高斯方法仅处理一个开放的水面或不弯曲光线的薄玻璃。我们提出了 VITRO，一种高斯光线追踪方法，它通过一个封闭的容器折射每条光线，并将介质限制在其内部。当容器、介质和对象保持独立时，对象以 394 FPS 的速度单独渲染，比隐式方法快 4,000 倍以上。然而，在实际捕获中，遮挡物和反射会导致某些方向观察不良，将提取的对象包裹在半透明的薄雾中，介质将隐藏该半透明的薄雾，直到容器被移除。我们通过适应折射光线的两个先验来抑制这种雾霾：在训练期间标记空白空间的折射视觉外壳（RVH），以及使用由扭曲照片引导的扩散模型修复仅对象渲染的参考迭代数据集更新（Ref-IDU）。在使用伪地面实况在充满水的…",
+      "authors": [
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu",
+        "Yi-Ruei Liu",
+        "Wei-Lun Chao"
+      ],
+      "published": "2026-12-10T18:59:56Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17345v1",
+      "abs_url": "https://arxiv.org/abs/2612.17345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17345v1"
+    },
+    {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "title_zh": "MAGE：使用意外标尺进行公制代理几何估计",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current…",
+      "summary_zh": "现代几何估计模型可以可靠地从图像或视频中恢复相对场景几何形状，但通常很难准确估计其度量比例。学习准确地估计规模需要大量的现实世界数据，这些数据很难在受控的室内环境或驾驶车辆之外收集。因此，当前的度量深度估计器严重依赖于合成数据集或狭窄的传感器域，当应用于任意和无约束的现实世界输入时，会导致严重的泛化错误。在这项工作中，我们通过利用偶然的标尺（图像和视频中存在的物体，其物理尺寸已知或可以在互联网上找到）来解锁大量的野外监督。为了利用这些线索，我们引入了一个代理管道，可以自动识别这些标尺，检索它们的物理尺寸分布，并将它们用作比例参考，将相对几何形状转换为精确的公制深度。使用此管道，我们整理了从 230 万个视频剪辑派生的 10 万帧的多样化度量深度数据集，并用它来训练单目度量深度模型。我们的模型优于现有最先进的基线，在各种室内和室外数据集的标准度量深度…",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor",
+        "Wei-Chiu Ma",
+        "George Kopanas"
+      ],
+      "published": "2026-12-10T18:59:54Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17342v1",
+      "abs_url": "https://arxiv.org/abs/2612.17342v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17342v1"
+    },
+    {
+      "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+      "title_zh": "SoundingBoxes：视频中声音发生的内容、时间和地点",
+      "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one tas…",
+      "summary_zh": "了解视频中的声音需要知道每个声音是什么、何时发生以及来自何处。现有的工作通过单独的任务来解决这些问题，例如声源定位、二值化、声音事件检测和字幕，从而产生专门的模型和断开连接的输出。相反，我们将这些统一到一项称为密集视听基础的任务中，并训练一个模型 SoundingBoxes，该模型联合为每个声音事件添加字幕、时间戳、转录和本地化。为了训练我们的模型，我们开发了一个注释管道，该管道级联专门的推理模型以大规模生成标签。在联合评估这三者的新基准上，SoundingBoxes 的准确度几乎是 Gemini 3.1 Pro 的两倍。它还在声源定位和说话者归属方面实现了最先进的技术，同时在时间戳和字幕方面保持竞争力。",
+      "authors": [
+        "Mengyu Yang",
+        "Oriol Nieto",
+        "Johannes Imort",
+        "Anqi Yang",
+        "Zhiwen Cao",
+        "Naji Khosravan"
+      ],
+      "published": "2026-12-10T18:59:54Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17343v1",
+      "abs_url": "https://arxiv.org/abs/2612.17343v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17343v1"
+    },
+    {
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "title_zh": "学习电子密度以进行生物系统的量子信息建模",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to r…",
+      "summary_zh": "分子系统的所有基态特性都编码在其电子密度中。然而，准确预测这些属性需要计算成本昂贵的从头算方法来计算密度，从而将模拟限制在小型系统和短时间尺度上。机器学习提供了一种更快的获得电子密度的途径，但其重现实验观测值并推广到大型系统的能力在很大程度上仍未得到探索。在这里，我们介绍 RhoVER（Rho Via Equivariant Representations），这是一种机器学习框架，用于直接从原子坐标准确有效地预测小分子和蛋白质的电子密度。 RhoVER 能够以从头开始的精度快速预测分子特性、基于量子的实验结构细化以及包含数十亿原子的系统的电子密度计算。单步电子结构能量可实现超过 99% 的平衡结构的化学精度，而基于维里定理的无轨道方法可实现具有近似赝势的线性尺度、毫秒级能量评估。 RhoVER 还重现了从头算方法发现的非共价相互作用，其中抗病毒药物…",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas",
+        "Franco Pellegrini",
+        "Debojyoti Das",
+        "Ishan Nadkarni"
+      ],
+      "published": "2026-12-10T18:59:51Z",
+      "category": "physics.chem-ph",
+      "arxiv_id": "2612.17340v1",
+      "abs_url": "https://arxiv.org/abs/2612.17340v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17340v1"
+    },
+    {
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "title_zh": "具有令牌内存检索功能的前馈长序列流 3D 高斯泼溅",
+      "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive…",
+      "summary_zh": "流式前馈 3D 高斯分布 (3DGS) 处理输入图像流，从而能够在新观察到达时实现长序列的可扩展重建和场景更新。然而，现有的方法预测像素对齐的高斯，因此在重叠区域中生成冗余高斯，这使得表示沉重且昂贵，累积块之间的未对准，并相互干扰，破坏其他块的渲染。在本文中，我们提出了 ReMemSplat (Retrieval from Token Memory for Gaussian Splatting)，它将基于查询的前馈 3DGS 扩展为两个存储器，每个块通过渲染和令牌选择从两个存储器中检索先前块的信息。由于不需要再次生成重建区域，ReMemSplat 通过将以前的高斯渲染到当前视图中，从 3D 高斯空间内存中检索它们，并仅在新观察到的或重建不良的区域中初始化查询。为了更好地恢复这些区域，解码器从令牌存储器检索中检索相关令牌。流令牌精炼器进一步检索受当前…",
+      "authors": [
+        "Honggyu An",
+        "Mungyeom Kim",
+        "Minkyeong Jeon",
+        "Jisang Han",
+        "Jaewoo Jung",
+        "Sunghwan Hong"
+      ],
+      "published": "2026-12-10T18:59:32Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.17335v1",
+      "abs_url": "https://arxiv.org/abs/2612.17335v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17335v1"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "title_zh": "迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the developmen…",
+      "summary_zh": "人工智能系统越来越有能力构建其后继者，将递归自我改进（RSI）从一种想法转变为一种可测量的能力。然而，大多数现有的 RSI 基准仅涵盖有限的设置，重点关注小型模型和有限的 GPU 访问。我们引入了 Mini-Frontier-Lab (MFL)，这是一个模拟前沿模型开发循环的基准。我们的基准测试由 29 个针对大规模架构的长期开放式研究任务、真实的 LLM 训练堆栈和 8-GPU 节点组成。基准测试的现实性和难度的关键是\\emph{环境链}，其中代理将其可交付成果从一项任务转移到下一项任务，这是一种反映前沿模型完整研发周期的评估设置。例如，在“全循环”设置中，我们在预训练、训练中期、SFT、RL 和 RLHF 方面执行 29 项任务中的 5 项，并评估从头开始构建 LLM 的代理。我们用边界栏来补充每个开放式任务：由人类专家设定的性能水平，代理必须…",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "Kilian Lieret",
+        "John Yang",
+        "Yichuan Wang"
+      ],
+      "published": "2026-12-10T18:59:30Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.17333v1",
+      "abs_url": "https://arxiv.org/abs/2612.17333v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17333v1"
+    },
+    {
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "title_zh": "DexReach：GPU 加速、任务驱动的全身抓取和接触感知运动生成，具有在线安全过滤功能",
+      "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks ca…",
+      "summary_zh": "任务驱动的多指操作需要接触件在摩擦锥内维持规定的任务扳手，并在达到的姿势下保持力范围，同时进行无碰撞采集、路径点传输、容器放置、释放和撤回。由于接触雅可比行列式和重力扭矩在整个链条上各不相同，因此在臂逆运动学 (IK) 之后，浮手负载检查可能会失败，从而导致下游约束未经验证，直到评估轨迹和反馈障碍。我们推出了 DexReach，一种 GPU 加速、任务驱动的全身抓取、接触感知运动和在线安全公式。 DexReach 运行批量 GPU 有符号距离闭合、arm IK、姿势重新闭合和批量 GPU 内点 LP，以验证多面体任务扳手集（比 C++ HiGHS 在 3,584 个 LP 上快 3.01 倍），按字典顺序对经过插座过滤的 GPU 传输进行排名（更快绕道 15 倍，0.72 毫秒/查询）和并行扰动推出，通过带状 GPU 高斯牛顿解算器对维度 $n_b…",
+      "authors": [
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
+      ],
+      "published": "2026-12-10T18:59:12Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.17331v1",
+      "abs_url": "https://arxiv.org/abs/2612.17331v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17331v1"
+    },
+    {
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "title_zh": "PhysHow：将程序知识融入物理经验",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We pre…",
+      "summary_zh": "编码代理可以快速改进，因为每个软件任务都可以通过运行测试来检查。然而，物理过程没有这样的检查。超过 200,000 份在线指南告诉人们“冲洗试管”，但并没有告诉人们水只能从运行的喷嘴下方进入，或者装满的试管在倾斜时会溢出，而机器人只能通过尝试才能了解这些细节。我们推出了 PhysHow，它将书面程序融入模拟环境中，在模拟环境中，这些细节变成了物理体验。编码代理根据指南编写场景、具有安全约束的子目标以及物理交互规则，并通过模拟诊断对其进行修改，直到环境通过物理失败检查。当机器人保持静止时，目标必须无法实现，并且闭环专家必须在每个采样场景中实现目标，因此无需人工检查即可验证环境。 PhysHow 实现了超过 90% 的物理有效性，并生成了 PhysHow-Studio，这是一个包含 500 个环境的集合。前沿代理策略在评估集上最多取得 28.9% 的成…",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu"
+      ],
+      "published": "2026-12-10T18:58:45Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.17324v1",
+      "abs_url": "https://arxiv.org/abs/2612.17324v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17324v1"
+    },
+    {
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "title_zh": "可靠的人工智能驱动的 Kaplan-Meier 估计器",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many mo…",
+      "summary_zh": "临床试验的一个主要失败模式是招募的患者太少，无法得出有意义的结论，特别是当感兴趣的结果是事件时间时——直到某些不良事件发生的持续时间，例如心脏事件或癌症进展——我们可能无法观察到每个患者的情况。假设我们还可以访问来自同一人群的更多个体的协变量，这些个体没有参加试验并且其结果未知。我们描述了一种用于群体生存函数的非参数估计器，即人工智能驱动的 Kaplan-Meier 估计器，它结合了试验数据、这些仅协变量个体的协变量以及事件时间的任何机器学习预测器。该估计器建立在著名的 Kaplan-Meier 估计器的基础上，并继承了其有利的统计特性：无论使用何种事件时间预测器，它都是总体生存函数的一致一致且渐近正态的估计器。同时，与仅基于试验数据的 Kaplan-Meier 估计器相比，人工智能驱动的 Kaplan-Meier 估计器利用事件时间预测中包含的信…",
+      "authors": [
+        "Rebecca Farina",
+        "Allen Goodman",
+        "Nikita Makarov",
+        "Clara Fannjiang"
+      ],
+      "published": "2026-12-10T18:58:07Z",
+      "category": "stat.ML",
+      "arxiv_id": "2612.17321v1",
+      "abs_url": "https://arxiv.org/abs/2612.17321v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17321v1"
+    },
+    {
+      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+      "title_zh": "使用伴随方法缩放后向可微梁动力学模拟：可逆性就是您所需要的",
+      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-ca…",
+      "summary_zh": "后向可微束动力学模拟可以计算许多束流和晶格参数的梯度，其计算成本不会随着参数数量的增加而增加，这使得它们对于反问题和粒子加速器的数字孪生具有吸引力。今天的实现将所有中间模拟状态存储在所谓的磁带上，磁带的内存随着跟踪步骤的数量线性增长，并限制模拟光束线的长度和保真度。这项工作介绍了一种用于粒子跟踪的无磁带伴随方法。使用可逆映射，后向传递通过反向跟踪每个元素来从下一个模拟状态恢复每个模拟状态，并且所需的内存在跟踪步骤数中保持不变。同样是辛的映射会限制每个后向步骤添加的舍入误差。该方法扩展了梁动力学代码 ImpactX，具有从其现有高性能实现中象征性派生的逐元素向量雅可比积，支持许多 CPU 和 GPU 上的分布式内存并行性。附加内存不依赖于晶格长度，每个粒子总计有六个伴随值，加上当前元素参数的临时值。在 FODO 晶格测试中，内存保持恒定，超出了基于磁…",
+      "authors": [
+        "Axel Huebl",
+        "Chad E. Mitchell"
+      ],
+      "published": "2026-12-10T18:56:30Z",
+      "category": "physics.acc-ph",
+      "arxiv_id": "2612.17314v1",
+      "abs_url": "https://arxiv.org/abs/2612.17314v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17314v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "APUS AI探索全球化路径 通用智能体实践获得肯定 - 中国科技网",
+      "summary": "APUS AI探索全球化路径 通用智能体实践获得肯定 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 12:47:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RSjZrQmhCZExraXdiUl85S2kyUXNxTndhV2hqY1BJRFZNVFRQcmw0OE1vNnFKOWdhOUZCVE55cXRDcWpmekV5ZUdDR2JGY2FvSl9MWmhBbGdFdFhBTXp1emg2b05mRWljSmlwTnFPRGs?oc=5"
+    },
+    {
+      "title": "黄仁勋承诺收紧AI芯片管控 外交部回应 - 东方财富网",
+      "summary": "黄仁勋承诺收紧AI芯片管控 外交部回应 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 16:18:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZVFoVmVseVc5ZGtrNEh0eEtqVVdwcFdkWlR3ZTRmYTd1WXVZTHVfS3BEMWZ3NjBSTUZBV293dDdWclFpRWJiZ3l3amJsVEtyQWpUUG1RVEFjejM4T3NudA?oc=5"
+    },
+    {
+      "title": "Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？ - 财新",
+      "summary": "Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？ 财新",
+      "source": "财新",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 13:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByNXVyczlVVTZOaXRmUW56Y1c5U3l0QjNHMW9DRF9qQTJQMTBKNTN5eGtlYnFKLVJqQXdPZGlaUzhTZGNHVmdITmduY3gtVDRkWGNFd0xqaTNWYm9qdVBJQjFuQ3I?oc=5"
+    },
+    {
+      "title": "百度发布“企业智能体落地五级能力模型” - 国际科技创新中心",
+      "summary": "百度发布“企业智能体落地五级能力模型” 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 06:43:17 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NbU5jMnQ5SEhWN0ZBSlFDdEhhMzl4S1BQWUhkMWlva1BBTGpKYkZuTVFJR2ozOHNwZklKNmFzODRlS0hvRFFKWV9CbmN0M3pRRGJZTlNsaEFzM1M2YW9DeDFTTXdnMnhkbi1wUFhzVDVVWV9ZX1pZd0ROZUh4QQ?oc=5"
+    },
+    {
+      "title": "坚持技术自立自强，推动人工智能大模型“摸高攀峰” - 上海国际人才网",
+      "summary": "坚持技术自立自强，推动人工智能大模型“摸高攀峰” 上海国际人才网",
+      "source": "上海国际人才网",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 03:27:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bGsteWRoQ0JYSEM3RXB4RWlrUE9QX3BONVBJTHlXSTNscm95c0pveW0xRVo5ZTJXWm9PQ0FfdkJKaXFIazJJT3JMeUFUMW90QWZ5RW9RbjkzbmZLSmp1YW9wQ2dLRE1IR09Dcg?oc=5"
+    },
+    {
+      "title": "开源领军人物锐评黄仁勋风波：他因为支持开源模型而成为靶子 - 财联社",
+      "summary": "开源领军人物锐评黄仁勋风波：他因为支持开源模型而成为靶子 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 10:01:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qeTFhbm8yQ2xrWmpUT0ZtUGxaWG9Yb21TSm1laV9Eb2xnaUdabUpUaDY1UGxQR1hlX0Zqay1uYi15R1VqaE8yWA?oc=5"
+    },
+    {
+      "title": "GPT-6.3 发布日期：周五这一说法有何依据 - OrcaRouter",
+      "summary": "GPT-6.3 发布日期：周五这一说法有何依据 OrcaRouter",
+      "source": "OrcaRouter",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 00:48:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DVlMwOVNHclAwWVJzQ3U1elEzdlMwalNITTFjbDRCNWVlNXhuRi1iTExUTl9JY3o1cFFia3Jrb19kclh3NG5NdWE4N2pvLVhMYV9uYk0wUzlHaFF1ekZMNFltY3plb3BraklMbDNXNzVQcnhNVnc?oc=5"
+    },
+    {
+      "title": "预计将为大模型厂商“兜底”500亿美元，博通的高增长还能持续多久？_国内经济 - 证券之星",
+      "summary": "预计将为大模型厂商“兜底”500亿美元，博通的高增长还能持续多久？_国内经济 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 14:25:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yZ3AydmlRQkxoWXFkNW1PUS1WZkVIZHNzamxuLUprcUZkOS10aGhMY0xOVEtTa1pRRnRkY0xmdWZqVHliYVZWdURQRkppdlFSNzhPNnJXUlBpWU96NGpMLVhjMi0?oc=5"
+    },
+    {
+      "title": "银行加快布局AI算力新底座 超节点项目陆续落地 - 21财经",
+      "summary": "银行加快布局AI算力新底座 超节点项目陆续落地 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 11:34:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRndpNHFHbnJNXzJ1aU5KSGhoYWYyOUZ4SEpJd2t1LUFxbUFPOXpOZlBJSHRJbldFNFpBa2FtUC03T2VLU2s3S29IaE9zRkJMcmtMWHhMYXJzMlI5dmdOYXhCMFk2U2N2aVQ0Zk0xYzN5Z3N3aVpIQlBleFVlWXVJNTBHdmgyTkdXcExndQ?oc=5"
+    },
+    {
+      "title": "南天信息中标省级农信大模型应用场景项目 - 同花顺",
+      "summary": "南天信息中标省级农信大模型应用场景项目 同花顺",
+      "source": "同花顺",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 13:17:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hUmM3N1JiX3FmaXR4eERRRFFmQndydzU5OXp6a1ZranE0ZHNDbW9CVFlQMjRBRkl6V0xseWUyQVdYWHNfckloYlpNQnhJcmw3NUl5OGYyTzNwTUU5VFRaREZB?oc=5"
+    },
+    {
+      "title": "词元变信用 算力成资本 - 中国科技网",
+      "summary": "词元变信用 算力成资本 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 10:05:10 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbVAwYW9fOUlYelAtN3FZa3VEOXRySDBtU2ZLVHVTZk11WUZESmFTSkZ5TDVmcWhoYUl4YU1WZ3hfeGNKQmFjZ1ByNjdkT1pQZTJDZ3R0Z09OSlV0M0hDelBiak03Qjh0UEZDMEFDZWM?oc=5"
+    },
+    {
+      "title": "英伟达拟调整算力供货模式 新一代系统或将只租不卖 - 东方财富网",
+      "summary": "英伟达拟调整算力供货模式 新一代系统或将只租不卖 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Fri, 11 Dec 2026 18:33:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LQnZiQjBPRUpIdXNlRVF2TEdUQ1lYcVZvdjhRZi1lQ2JiVGhEMlJHRDhfR25nWEtERzE0cTVRc1BRMHRBRFktakpxU0FEcmdKQlN0bkQ2VEdBem9lUEpJVUVvTkJVdw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99053,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 92825,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 81912,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57680,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 40908,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 496531,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396010,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 336377,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
