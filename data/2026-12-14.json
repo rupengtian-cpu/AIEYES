@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:12:14.884217+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "title_zh": "",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where ins…",
+      "summary_zh": "",
+      "authors": [
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu"
+      ],
+      "published": "2026-12-11T18:59:59Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.19038v1",
+      "abs_url": "https://arxiv.org/abs/2612.19038v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19038v1"
+    },
+    {
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "title_zh": "",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples fr…",
+      "summary_zh": "",
+      "authors": [
+        "Qinpei Luo",
+        "Ruichun Ma",
+        "Xinyu Zhang",
+        "Lili Qiu"
+      ],
+      "published": "2026-12-11T18:59:57Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.19037v1",
+      "abs_url": "https://arxiv.org/abs/2612.19037v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19037v1"
+    },
+    {
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "title_zh": "",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinatin…",
+      "summary_zh": "",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "published": "2026-12-11T18:59:41Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.19034v1",
+      "abs_url": "https://arxiv.org/abs/2612.19034v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19034v1"
+    },
+    {
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "title_zh": "",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based…",
+      "summary_zh": "",
+      "authors": [
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou",
+        "Simone Foti",
+        "Massimiliano Esposito"
+      ],
+      "published": "2026-12-11T18:59:04Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.19029v1",
+      "abs_url": "https://arxiv.org/abs/2612.19029v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19029v1"
+    },
+    {
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "title_zh": "",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the…",
+      "summary_zh": "",
+      "authors": [
+        "Jenny Kunz"
+      ],
+      "published": "2026-12-11T18:58:56Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.19027v1",
+      "abs_url": "https://arxiv.org/abs/2612.19027v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19027v1"
+    },
+    {
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "title_zh": "",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In re…",
+      "summary_zh": "",
+      "authors": [
+        "Dheeraj Vattikonda",
+        "Michael Noukhovitch",
+        "Haolun Wu",
+        "Quan Shi",
+        "Aaron Courville",
+        "Christopher Pal"
+      ],
+      "published": "2026-12-11T18:58:44Z",
+      "category": "cs.MA",
+      "arxiv_id": "2612.19026v1",
+      "abs_url": "https://arxiv.org/abs/2612.19026v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19026v1"
+    },
+    {
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "title_zh": "",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use t…",
+      "summary_zh": "",
+      "authors": [
+        "Guoyue Xu",
+        "Renzheng Zhang",
+        "Yuhan Liu",
+        "Sobin Alosious",
+        "Mengzhao Jia",
+        "Zehong Wang"
+      ],
+      "published": "2026-12-11T18:57:36Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.19022v1",
+      "abs_url": "https://arxiv.org/abs/2612.19022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19022v1"
+    },
+    {
+      "title": "Individualized predictive uncertainty via distributional random forests",
+      "title_zh": "",
+      "summary": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional…",
+      "summary_zh": "",
+      "authors": [
+        "Erin Craig",
+        "Jeffrey Näf",
+        "Snigdha Panigrahi"
+      ],
+      "published": "2026-12-11T18:57:30Z",
+      "category": "stat.ME",
+      "arxiv_id": "2612.19021v1",
+      "abs_url": "https://arxiv.org/abs/2612.19021v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19021v1"
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "title_zh": "",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechani…",
+      "summary_zh": "",
+      "authors": [
+        "João Viterbo Vieira",
+        "José P. Carvalho",
+        "A. Pedro Aguiar"
+      ],
+      "published": "2026-12-11T18:56:09Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.19018v1",
+      "abs_url": "https://arxiv.org/abs/2612.19018v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19018v1"
+    },
+    {
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "title_zh": "",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models…",
+      "summary_zh": "",
+      "authors": [
+        "Sabrina Reguyal",
+        "Noah D. Goodman"
+      ],
+      "published": "2026-12-11T18:56:07Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.19017v1",
+      "abs_url": "https://arxiv.org/abs/2612.19017v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19017v1"
+    },
+    {
+      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+      "title_zh": "",
+      "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavio…",
+      "summary_zh": "",
+      "authors": [
+        "Jianyao Yin",
+        "Luca Arnaboldi",
+        "Pascal Berrang",
+        "Mark Ryan"
+      ],
+      "published": "2026-12-11T18:55:43Z",
+      "category": "cs.CR",
+      "arxiv_id": "2612.19015v1",
+      "abs_url": "https://arxiv.org/abs/2612.19015v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19015v1"
+    },
+    {
+      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+      "title_zh": "",
+      "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic ide…",
+      "summary_zh": "",
+      "authors": [
+        "Ünsal Öztürk",
+        "Hatef Otroshi Shahreza",
+        "Sébastien Marcel"
+      ],
+      "published": "2026-12-11T18:55:07Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.19012v1",
+      "abs_url": "https://arxiv.org/abs/2612.19012v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19012v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "国产芯片和大模型有了统一“体检表”——中国工业互联网研究院启动国芯国模检验检测行动 - 中国工业互联网研究院",
+      "summary": "国产芯片和大模型有了统一“体检表”——中国工业互联网研究院启动国芯国模检验检测行动 中国工业互联网研究院",
+      "source": "中国工业互联网研究院",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 13:28:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WejROV0ZCcFZiQUVrTndjSWhXMlJmMlFqSHpWVl90RGloQWFZcmhNT0Q1alpISlU0bnJDNkl1ek5SR01LMzE2Nng5UG9JaHlpajI0cmdJMA?oc=5"
+    },
+    {
+      "title": "Token单价下跌47%抵消用量激增89% 城堡证券称大模型厂商增收承压 - 财联社",
+      "summary": "Token单价下跌47%抵消用量激增89% 城堡证券称大模型厂商增收承压 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 13:23:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ackRyWEdoS3dVbTd6cEFzbnBzMGFFc1E3ZzBsNk9fY1dMc2R1STFCRC10LWhlT2hfcEhKbDZ6a3JXU2kya19ueQ?oc=5"
+    },
+    {
+      "title": "智能体上岗，AI掀起生产力革命 - 青岛政务网",
+      "summary": "智能体上岗，AI掀起生产力革命 青岛政务网",
+      "source": "青岛政务网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 02:44:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02am52WTR0SENuQ2JqdE5hS0NZdjVRb0ROV3RoN0tia0FiUjVuRHZNUlp2S2ZsWVhpX2lGSUpyeWtzSEQ4SVMtSUJfbkJHb0M5UElQLW1SV184M3RoZVlxUUNGZTRtT1djWlJaQlFsaS1UM2NxcUE?oc=5"
+    },
+    {
+      "title": "超算中心、研究生院：“算力+X”实训营结营 - 湖南大学新闻网",
+      "summary": "超算中心、研究生院：“算力+X”实训营结营 湖南大学新闻网",
+      "source": "湖南大学新闻网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 11:44:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNLWwzLVBmTXFfZE5zcFFzU3RlVlllNDhsSWlJY0hIcmhZMTFodm41S1EtT1pNcWg0Y1A0VEdFd3BQZTRORnZ2OU1PLUJiTlV5dF81WWF3?oc=5"
+    },
+    {
+      "title": "谷歌推出Gemini AI智能体 - 东方财富网",
+      "summary": "谷歌推出Gemini AI智能体 东方财富网",
+      "source": "东方财富网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 17:15:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93cnVfbkthaHhhZmZ5LTlCSy1TMHhoQ21OMTloMGhlYllOb0VJellMZ2pwVzFQclRQZmlfZ1pSZzlseTQzQmNrQWlPWU5CeW5YZ0pqRmplbDNpbXdTYlZKN1c3RQ?oc=5"
+    },
+    {
+      "title": "GPT“盲猜笔迹”爆火！物理AI“临界点”被跨过了吗？ - 证券之星",
+      "summary": "GPT“盲猜笔迹”爆火！物理AI“临界点”被跨过了吗？ 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 14:07:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5Q19oRkN5Vk9UWkpra0dCa0xHYjJMaFA1Y09pZ0J2MzBXUWtINWJiZUdudm1FaHRoVlVvaWloQ21oNmhfOTdDc3dqX19EWFhpSy11b3FjdExKSW5lbk9BU2hB?oc=5"
+    },
+    {
+      "title": "北京AI智能体大会终极议程揭晓，66位嘉宾齐聚AI第一城！ - 智东西",
+      "summary": "北京AI智能体大会终极议程揭晓，66位嘉宾齐聚AI第一城！ 智东西",
+      "source": "智东西",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 13:49:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DYmdCMDFuTzVoTzRFcHdPdXhaa281NTdDSGNZUVZ1bnpCY1BSUWs3Tm9hZ0ZGekxKVHpXWFlNSldQcjZPWUVzMw?oc=5"
+    },
+    {
+      "title": "GPT-6.3 Astra 评测：任务排名第 1，置信度排名第 34 - OrcaRouter",
+      "summary": "GPT-6.3 Astra 评测：任务排名第 1，置信度排名第 34 OrcaRouter",
+      "source": "OrcaRouter",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 06:34:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiYkJaZjhWTkd2NUVoWURLbWo2YW1JdHA3ZDJPVnV1LTZUZk1jUkRhN0tpUGJPTVUzVkRVN1VlakdaOXVudHZFN3VRUEtENXQ3Rnc1ZktVYlp5aU5pUmJBTldySmZlVk9r?oc=5"
+    },
+    {
+      "title": "信电学院举办“码上智农，电亮未来”智能体创新应用大赛 - 中国农业大学新闻网",
+      "summary": "信电学院举办“码上智农，电亮未来”智能体创新应用大赛 中国农业大学新闻网",
+      "source": "中国农业大学新闻网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 04:55:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QSnVZM1JJZy1MUHRzY0xReU1Mc1RGY0tTLUhhaVhhTW0ybE5YbmFyM0VneXVhZXRCX09WbkhzRG9FeXhoMURzd0lIZms3Q05iZ2YxN2NhMWM0X0RSd2t3RTh3YnRCMGNUOWpxU19WTjVGSjQ?oc=5"
+    },
+    {
+      "title": "“豆包手机”下线系统级智能体服务 - 财新",
+      "summary": "“豆包手机”下线系统级智能体服务 财新",
+      "source": "财新",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 07:54:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40bXI2UWl2UFc0akJwVFNuWWxxSWdOV3FFRTRqeVJtQVBOc2p5bTY5WnI1Z1ljcF9WUTBLRDFPNS0ybkF4WTRIQTFKMWhSQW9ZVXVHN0lnVTBmR0JaUlBrXzBpaFg?oc=5"
+    },
+    {
+      "title": "算力筑新基 智模兴齐鲁 山东移动打造四大行业模型赋能生产一线 - 中国日报网",
+      "summary": "算力筑新基 智模兴齐鲁 山东移动打造四大行业模型赋能生产一线 中国日报网",
+      "source": "中国日报网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 07:50:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00V0JJdEZsTEE0Y3hUdjZGaXd2V2RnSm9IWktGZTlfblM5ai13aERfREJVSFpYME1uc0E5WE9ERW9Lc3ZDc0dfdEJQdS1BX21lS2M3MFRNeDdWNWxRZGZjZHQ2aDRicmRoaUctelEyb05fODBFdUVaWTd6Ny0?oc=5"
+    },
+    {
+      "title": "国产AI芯片厂商，为何要争抢大模型公司？ - 经济观察网",
+      "summary": "国产AI芯片厂商，为何要争抢大模型公司？ 经济观察网",
+      "source": "经济观察网",
+      "lang": "zh",
+      "published": "Mon, 14 Dec 2026 06:11:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aRzRHcEwyZ1lqSXR2X0NVZjVCRnVNbnZyYUxYUlJOZzY3bDZNTk5yT2tnbThlN2NnVmxzYVRGU1JTNk85RGRpSm1lOHhhNWw4eG16QW9FYUM?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99175,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 94712,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82067,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57681,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41022,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 499312,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396162,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 337755,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
