@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T22:22:33.412985+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "title_zh": "基于雅可比行列式与无迹非线性递归输入抑制估计：刚度、阻尼和 Bouc-Wen 磁滞的联合识别",
+      "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an inpu…",
+      "summary_zh": "仅输出的结构状态参数识别因未知激励而变得复杂。本研究开发了非线性递归输入拒绝估计器（NRIRE）的无味实现，用两个无味变换代替一阶雅可比矩传播，同时保留代数输入拒绝。这两种方法都不需要输入演化模型或显式输入估计。在所采用的矩近似下，增益最小化了保留的无输入线性校正子空间内的后验协方差。数值验证建立了仿射极限等价和输入抵消恒等式。研究了两个三层剪力建筑基准：一个具有未知刚度和阻尼的线性机械系统，以及一个具有第一层 Bouc-Wen 磁滞的系统，其中还估计了内部状态和三个形状参数。两种算法都根据训练记录进行独立调整，并根据每个损坏和噪声条件的四个保留实现进行评估。所有 64 次保留运行均成功完成。刚度识别具有可比性，而无味方法将高噪声下损坏的迟滞基准中的平均最终关节参数误差从 13.025% 降低到 10.696%。雅可比方法在基线噪声下的健康迟滞基准…",
+      "authors": [
+        "Ibrahim Engin Taze",
+        "Martin Masanes Didyk",
+        "Yashar Eftekhar Azam"
+      ],
+      "published": "2026-12-14T18:59:41Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.22960v1",
+      "abs_url": "https://arxiv.org/abs/2612.22960v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22960v1"
+    },
+    {
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "title_zh": "世界模型的来源追踪：该代理是否在我的世界模型中接受过训练？",
+      "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were…",
+      "summary_zh": "世界模型已成为代理训练的基础环境，因为想象力的训练比收集昂贵的现实世界交互更有效。然而，没有现有的机制可以验证部署的代理是否源自特定的世界模型。我们提出了 DreamPrint，这是第一种将智能体追踪到它们所训练的世界模型的方法。我们通过将依赖于密钥的信号植入其中训练的智能体的策略来给世界模型加水印。稍后可以通过单独查询代理以确定代理是否在给定的世界模型中进行训练来恢复水印。为了嵌入水印，世界模型的所有者使用密钥来选择某些潜在状态（称为锚潜在状态），并将每个潜在锚与锚动作配对。每当代理在潜在锚点附近采取锚点操作时，世界模型就会略有偏差。通过普通的强化学习，代理吸收了对那些潜在变量附近的锚定动作的偏好。我们在五个最先进的世界模型中评估我们的方法，并以低误报率获得高检测率，同时保留标记代理的任务性能。",
+      "authors": [
+        "Bihe Zhao",
+        "Xun Wang",
+        "Franziska Boenisch",
+        "Adam Dziedzic"
+      ],
+      "published": "2026-12-14T18:59:16Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.22953v1",
+      "abs_url": "https://arxiv.org/abs/2612.22953v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22953v1"
+    },
+    {
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "title_zh": "静默完成：语言模型如何处理未声明的物理前提",
+      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit…",
+      "summary_zh": "物理问题通常没有明确的标准理想化，例如无摩擦斜坡或均匀杆，求解器只需填写通常的约定即可匹配参考键。最终答案评分看不到该选择。我们通过将每个物理问题与两个单一编辑版本配对来研究四种前沿语言模型的无声完成：一个删除物理前提，另一个注入物理矛盾。在所有四个模型中，求解器几乎捕获了所有矛盾，但基本上没有标记已删除的前提，即使是在教科书惯例无法解决的开放差距上。要求求解器比较两个显式读数可以恢复间隙标记，而不会引发误报，并且当替代读数不改变物理答案时，标记就会消失。要求模型在解决之前陈述其假设会产生不同的效果：它使所采用的前提在工作解决方案中更频繁地可见，但会对完整的问题提出错误警报，并且不会改善差距检测。记录假设披露和差距标记以及准确性，可以让物理基准测试模型做出哪些物理选择，而不是仅对其是否共享未声明的约定进行评分。",
+      "authors": [
+        "Arkan Kautsar",
+        "Shibo Jin"
+      ],
+      "published": "2026-12-14T18:59:13Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.22952v1",
+      "abs_url": "https://arxiv.org/abs/2612.22952v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22952v1"
+    },
+    {
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "title_zh": "将基础模型中的本机机器人控制从预训练扩展到实时部署",
+      "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task…",
+      "summary_zh": "GPT-6 Astra 等前沿模型表明，视觉语言模型 (VLM) 可以作为机器人使用代理 (RUA) 本地控制机器人，直接在本地令牌空间中输出末端执行器姿势目标，无需外部线束或连续动作头。然而，现有的开放权重 RUA 将 RL 直接应用于基础 VLM，而没有包含预训练或多任务 SFT，这限制了泛化，同时每一步都需要缓慢、多秒的思想链 (CoT) 推理。我们提出了 SPAR（原生 Agentic 机器人使用的扩展预训练），这是一种全流程训练范例和实时推理系统，涵盖持续预训练 (CPT)、多任务多模态 Co-SFT、多轮 Agentic RL 和低于 100 毫秒的边缘部署。我们的闭环物理数据引擎将 7 个硬件平台（约 16B 个独特的机器人令牌）和 7 个模拟套件中的约 500K 真实机器人轨迹转换为经过重放验证的多轮动作对话。从 Qwen3.5-9…",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "published": "2026-12-14T18:58:03Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.22941v1",
+      "abs_url": "https://arxiv.org/abs/2612.22941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22941v1"
+    },
+    {
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "title_zh": "法学硕士多轮失败的元认知解剖",
+      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs mon…",
+      "summary_zh": "多轮 (MT) 交互是现实世界 LLM 部署的核心，但领先的模型仍然存在 MT 故障，例如上下文丢失、自相矛盾和无法适应。此类失败越来越多地与元认知缺陷相关，例如校准不佳或推理效能自我评估错误。然而，法学硕士如何很好地监控自己的行为，以及这种监控与机器翻译故障的发生有何关系，人们仍然知之甚少。现有的诊断主要依赖于轶事或基于文本的分析，很少揭示此类问题何时或为何出现。我们提出了第一个关于元认知和机器翻译失败的行为和内部特征如何在对话轨迹中表现和共同演化的系统研究。根据心理学中已建立的范式，我们从 MT 环境中的法学硕士中引出 8 种类型的元认知判断，并将这些判断与模型的内部表征以及特定 MT 故障模式的发生联系起来。在跨越 10 多个领域的多个模型和 MT 任务中，我们发现：（a）LLM 的元认知判断很弱，并且从一开始就受领域限制，尽管他们关注的结果…",
+      "authors": [
+        "Gabrielle Kaili-May Liu",
+        "Ben Bogin",
+        "Shawn Xu",
+        "Dror Marcus",
+        "Shruthi Prabhakara",
+        "Avinatan Hassidim"
+      ],
+      "published": "2026-12-14T18:57:58Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.22939v1",
+      "abs_url": "https://arxiv.org/abs/2612.22939v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22939v1"
+    },
+    {
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "title_zh": "从零到进化：与 Zevo 一起开发自主模型以实现自我完善",
+      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordi…",
+      "summary_zh": "尽管在语言模型开发的不同方面的自动化方面取得了不断进步，但更广泛的模型改进过程仍然主要由人类研究人员驱动。我们介绍了 Zevo，一个自我改进的多智能体系统，它将语言模型开发转变为一个持续的、反馈驱动的过程。给定用户定义的目标，Zevo 协调模型改进的整个生命周期，根据验证反馈和积累的执行经验在连续迭代中调整实验策略。为了系统地研究自主模型改进，我们引入了四个级别的训练自主性和 ZevoBench，这是一个具有参考训练配置以及单独的验证和保留测试套件的基准框架。我们在 32B 语言模型的通用指令调整以及数学、医学和法律领域的特定领域模型改进方面对 Zevo 进行了评估，而无需强加预设的每次运行时间或计算预算来模拟实际模型开发。在涉及 7 个起始模型和 50 个评估集的 14 次运行中，Zevo 使用 3,224 个 GPU 小时完成了 139 次训练…",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "published": "2026-12-14T18:57:06Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.22933v1",
+      "abs_url": "https://arxiv.org/abs/2612.22933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22933v1"
+    },
+    {
+      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+      "title_zh": "ImPress：通过接触压力引导重定向从 VR 人体演示中进行模仿学习",
+      "summary": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive…",
+      "summary_zh": "灵巧的操纵取决于手如何与物体交互以及物体如何与其周围环境交互。接触压力提供了这些相互作用的表征，并可以指导它们从人类转移到机器人。我们推出了 ImPress，这是一个围绕接触压力构建的框架，用于从沉浸式虚拟现实 (VR) 人类演示中学习灵巧的机器人操作。首先，ImPress 演示收集管道可让操作员直接在物理模拟器内演示操作任务，记录密集的接触压力场，而无需对手或物体进行检测。生成的 ImPress 数据集包含 71 个接触丰富的操作任务的 7,100 个演示。每个演示都会记录手部物体以及物体与物体之间的接触压力（如果存在），并且可以在模拟中直接重播。其次，ImPress 重定向管道使用记录的压力来引导每个机器人在模型预测路径积分 (MPPI) 控制期间接触的位置，而不需要人类和机器人手部之间的对应关系。在八个任务和三个机器人末端执行器中，它的成功率…",
+      "authors": [
+        "Yuemin Mao",
+        "Richard Xu",
+        "Uksang Yoo",
+        "Romina Mir",
+        "Kalie Ching",
+        "Jonathan Francis"
+      ],
+      "published": "2026-12-14T18:57:03Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.22931v1",
+      "abs_url": "https://arxiv.org/abs/2612.22931v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22931v1"
+    },
+    {
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "title_zh": "GenMap：使用视频生成先验扩展前馈 3D 重建",
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervis…",
+      "summary_zh": "大多数多视图前馈 3D 重建模型都建立在通过自蒸馏进行预训练的图像编码器上（例如 DINO）。我们表明，视频扩散模型为扩展 3D 重建提供了更坚实的基础，随着预训练模型容量的增加，几何精度得到了更大的提高。视频生成为学习观察之间的关系提供了可扩展的自我监督，但将这些先验转移到多视图几何预测需要有效的架构。我们引入了 GenMap，这是一种前馈模型，它将预训练的视频扩散变换器与直接几何解码相结合，在单个前向传递中从稀疏的、未摆出的图像中联合预测场景几何、相机姿态、内在特征和度量尺度。使用相同的训练数据、几何监督和训练计划，参数范围从 1.3B 到 14B 的视频扩散主干网比 DINO 初始化的跨越 0.3B 到 6.7B 的 MapAnything 模型表现出更大幅度的精度提升。在与 MapAnything (Apache) 相同的数据集上进行进一步…",
+      "authors": [
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
+      ],
+      "published": "2026-12-14T18:55:41Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.22925v1",
+      "abs_url": "https://arxiv.org/abs/2612.22925v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22925v1"
+    },
+    {
+      "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+      "title_zh": "分析 T 波幅度心率适应的系统识别方法：心肌梗死检测案例研究",
+      "summary": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, complicating its interpretation. For the QT interval, delayed…",
+      "summary_zh": "心室复极反映在心电图 (ECG) T 波中，对缺血和心律失常风险敏感，因此 T 波振幅 (T-amp) 和形态可能是缺血性心脏病风险分层的有用标记。然而，T 波形态会随着心率而变化，使其解释变得复杂。对于 QT 间期，对心率的延迟适应被认为是 QT-RR 迟滞； T-amp 可能表现出类似的心率依赖性，在相同速率下运动和恢复之间存在差异，而单个平均值无法捕捉这些动态。需要进一步的研究来了解 T-amp 动态模式如何影响风险，特别是在动态心电图中，不同受试者的心率轨迹存在显着差异。我们将 T-amp 对心率的适应制定为特定于主题的系统识别问题。使用动态动态心电图，我们训练线性、LSTM 和 Mamba 序列到序列 (Seq2Seq) 模型，以根据最近的 RR 间隔历史预测每搏 T-amp。然后，每个经过训练的模型都由受试者之间共享的标准化压力测试心率…",
+      "authors": [
+        "Sajjad Karimi",
+        "Zuzana Koscova",
+        "Qiao Li",
+        "Gari D. Clifford",
+        "Viola Vaccarino",
+        "Amit J. Shah"
+      ],
+      "published": "2026-12-14T18:52:48Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.22916v1",
+      "abs_url": "https://arxiv.org/abs/2612.22916v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22916v1"
+    },
+    {
+      "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+      "title_zh": "TorchTomo：用于 CT 自校准和运动恢复的可微分扫描几何结构",
+      "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection for cone-beam rigid motion. We combine geometry gradients t…",
+      "summary_zh": "计算机断层扫描 (CT) 重建假设扫描几何形状已知，但旋转中心偏移或患者运动违反了这一假设并产生双边缘或模糊边缘。先前的工作通过滤波反投影（FBP）以及锥束刚性运动的正向和反向投影来导出几何梯度。我们通过正向投影仪、其精确离散伴随（转置）、反投影和 FBP 算子将几何梯度组合起来，用于 2D CT。我们推出了 TorchTomo，这是一个用于平行束、扇形束和锥束 CT 的 PyTorch 库，其中每个视角、探测器和源位移以及扇形距离都是所有四个操作员的可训练参数；我们以二维方式对其进行评估。因此，重建自身的数据一致性成为校准和运动估计的无地面事实的目标。通过 TorchTomo 的 CUDA 反向投影实现几何梯度在 512 像素和 360 个视图下需要 4.15 毫秒，比现有的可微分反向投影仪快 30 到 60 倍，并且其投影仪和伴随设备同意约 1…",
+      "authors": [
+        "Mehmet Ozan Unal",
+        "Hasan Taşkın",
+        "Metin Ertas",
+        "Isa Yildirim"
+      ],
+      "published": "2026-12-14T18:52:31Z",
+      "category": "eess.IV",
+      "arxiv_id": "2612.22915v1",
+      "abs_url": "https://arxiv.org/abs/2612.22915v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22915v1"
+    },
+    {
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "title_zh": "NeuralBoneReg 中的训练种子敏感性：免训练距离网格替代方案",
+      "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Ye…",
+      "summary_zh": "将术前人体骨骼模型与不完整且嘈杂的术中点进行匹配是计算机辅助骨科手术中的一项重要任务。然而，长骨的相似形状可能会通过创建局部最小值而使配准变得困难。 NeuralBoneReg 方法无需使用配对数据即可学习每个骨骼的无符号距离场 (UDF)。然而，其结果可能会根据训练种子的不同而改变。在这项研究中，测量了训练种子的效果，并将训练后的 UDF 与免训练的预计算点云距离网格（PDG）进行比较，并结合缓存和基于平台的提前停止来减少运行时间。训练了 6 个 UDF 模型，并使用 6 个优化器种子运行 PDG，每个案例使用 20 个扰动。评估了 70 个 SpineDepth 案例、15 个 UltraBonesHip 案例和 28 个 UltraBones100k 案例。仅当平移误差低于 4 毫米且旋转误差低于 5 度时，才算运行成功。 UDF 训练运行给…",
+      "authors": [
+        "Hamed Amini",
+        "Shohreh Kasaei"
+      ],
+      "published": "2026-12-14T18:52:09Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.22913v1",
+      "abs_url": "https://arxiv.org/abs/2612.22913v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22913v1"
+    },
+    {
+      "title": "Unified Weakly Modular Function Guarantees",
+      "title_zh": "统一的弱模块化功能保证",
+      "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively.…",
+      "summary_zh": "给定一组未标记的示例，我们应该将哪些示例标记在一起以最大化学习模型获得的信息？给定一个大型训练数据集，我们应该选择哪些示例，以便它们的加权梯度最接近完整数据集的梯度？这些问题分别出现在批量主动学习和梯度匹配中。这两个问题都可以表述为在基数约束下最大化单调集函数。一种自然的方法是批量贪婪，它在每一轮中选择具有最大个体边际收益的项目。批量贪婪的性能以子模性和超模性比率 $γ$ 和​​ $η​​$ 为特征，它们捕获一组项目的联合增益与其单独增益之和的差异。 $1-e^{-γη}$ 的标准近似保证永远不会超过最优值的 $1-1/e$，即使对于批量贪婪是最佳的模块化函数也是如此。我们通过结合曲率 $α$ 来弥补这一差距，曲率 $α$ 是随着所选集合的增长，项目可能损失的边际增益的最大部分。我们证明批量贪婪至少达到 $\\frac{1}α(1-e^{-αγη})…",
+      "authors": [
+        "Rares-Mihail Neagu",
+        "Sriram Pemmaraju",
+        "Bijaya Adhikari"
+      ],
+      "published": "2026-12-14T18:51:28Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.22912v1",
+      "abs_url": "https://arxiv.org/abs/2612.22912v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22912v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "海光发布“深算四号”：国产算力瞄准2027黄金期 - 财联社",
+      "summary": "海光发布“深算四号”：国产算力瞄准2027黄金期 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 15:38:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BZWdBZE9xTkE4NWRJRExKR2FUaG54cEpRdHgwQ1RUcVFRZHhhN2VzZWdtb3ZYdHQ5dmc5VEpLR3k1Szl5VDU2eQ?oc=5"
+    },
+    {
+      "title": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 - 国际金融报",
+      "summary": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 国际金融报",
+      "source": "国际金融报",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 14:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10aV9PWmEyM2w1Y0pNc3NFNUpiU3JfbDFnSzRKLW8tUUIxa04yUkhXME02V29YT3A5djlwSWxQNXVhWXJacGZkelFpMy1xa3M5Nk9zLWtkSWhWOWRETWNqUHp2TQ?oc=5"
+    },
+    {
+      "title": "国产高端算力新品密集发布 芯片、超节点强化协同突破 - 证券之星",
+      "summary": "国产高端算力新品密集发布 芯片、超节点强化协同突破 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 13:26:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SNDVVcWZMS3NWV0tWVTRRLVJGTGwwdURvTFN2dmVTOWF3bTIzbFlKS015MmlNMHA5Z2Zoa1lxWEtqbVRhbEdxbHhYc1NqS0VfNWdrRzBCQkZQWU9qNkdtSEVB?oc=5"
+    },
+    {
+      "title": "国产GPU再添重磅旗舰，中国高端算力竞争力持续提升 - 新浪军事",
+      "summary": "国产GPU再添重磅旗舰，中国高端算力竞争力持续提升 新浪军事",
+      "source": "新浪军事",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 15:09:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lYkdaMHJoekZDTFdLN1A3N3Q2UkdhbmFhYUozeTBKcEhNM0wtMWJYLWdwSUthRnBSZTFkNy1aNHVrY19PV3N6ZVJoeGdpMlBzcFZ4ZXp2RElXMDlHUGU2NFJGRXZWS3JBZVZtWFFhemVuZEU?oc=5"
+    },
+    {
+      "title": "海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可 - ThePaper.cn",
+      "summary": "海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 14:19:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92bkVvbVY3UjZfRlg2Q05laUthdWMxSXNDQUxXMmlDYnNWSXhYSzJUWXlLTXJNY3BfTER6ODFWdFVHSloyODFCSkhyRXFGQ1dTbXJtME1kQVhXWEtIdk1GQg?oc=5"
+    },
+    {
+      "title": "本地大模型推理为何未充分利用GPU？深度解析与优化实践 - Baidu AI Cloud",
+      "summary": "本地大模型推理为何未充分利用GPU？深度解析与优化实践 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 19:47:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50eXl4emFkcHBPODd6M0ItZFFEVEhOWEtzbHZSd2xXZXlKb2E5bFZDUk9nUnA5QUVOY3J6c3FRbU9qRHYzLTNJaFpfcG1xMndYSklDWjg2b200djQ?oc=5"
+    },
+    {
+      "title": "东南大学发布全国首个建筑学学科大模型“筑芯” - 紫牛新闻",
+      "summary": "东南大学发布全国首个建筑学学科大模型“筑芯” 紫牛新闻",
+      "source": "紫牛新闻",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 12:54:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFWEtLSllac3VHMHBaY3o0SWpCZElkdThQT0JzRkRMX080Z3U3enVhTmRHN1YxT2FhR0R3YkV0OHlCNVFXY0lBdlhRV2hfUEpvdWNQaXA2X0FvTEtUX0x3UUQwY0RldU0x?oc=5"
+    },
+    {
+      "title": "【科技日报】全国首个建筑学学科大模型“筑芯”发布 - 东大新闻网",
+      "summary": "【科技日报】全国首个建筑学学科大模型“筑芯”发布 东大新闻网",
+      "source": "东大新闻网",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 14:51:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tekkxeUZzUDlDZkF4ZkFHUndBUXRRbEtxQXFzWE90MFpZdFFNQUtwQ09rcVNLYzY4eXEzZ0lzaDB1dzhtdURSQTdFUWdtTXRFamd1NlBwUTdFZUMzNXhvMTE0TXhxUQ?oc=5"
+    },
+    {
+      "title": "海光发布新一代国产高端算力芯片 - 央广财经",
+      "summary": "海光发布新一代国产高端算力芯片 央广财经",
+      "source": "央广财经",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 09:09:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRmNPUGZWTkh3eFBTaVMxMXNoZW10MHl4MDhlbWZzVWlWSFRpSXR4SXN5ajRXLUoyYnM2ZVRHVGVCc2tyZ2cwZTdTby1VcFZTd1BiUFpUVUMyLXZZUUVzek9UY0QxR2dBdHFRTUtVQQ?oc=5"
+    },
+    {
+      "title": "GPT-6.3再抬AI能力预期 保险业智能化进阶到了哪一步？ - 21财经",
+      "summary": "GPT-6.3再抬AI能力预期 保险业智能化进阶到了哪一步？ 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 12:13:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMU54RnJ4dW9hdDQzajREOG9xQ19TZV9ac1JBZzZiQXFqM3JzSVZzbWI2cVBiemlFZEpHa2JDR29hZ3lUMk1NaEQyUWRmb3FOTUxNTzRxZktNenhuVThhTlhvMUZmcXItNHk0Z0FOZkZnSXVHZW9NX25Lbl9RZDR6TmdBWHhxZGZFZXRJMw?oc=5"
+    },
+    {
+      "title": "国产高端算力再突破，超节点全系列上新 - 国际金融报",
+      "summary": "国产高端算力再突破，超节点全系列上新 国际金融报",
+      "source": "国际金融报",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 13:38:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBud1VDSE11NGhxQ3NvM0c0VllIZU5VS1dlWXJtOWtOZG9iTXZoX1NJbC1jc1pzU2VBdVEtUU1KMENZV3lkUnlCMExrLXRKUGxWVF9tMmpmU3A5NmZYcXNYczFMTQ?oc=5"
+    },
+    {
+      "title": "AI大模型成本演进：从高不可攀到触手可及 - Baidu AI Cloud",
+      "summary": "AI大模型成本演进：从高不可攀到触手可及 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "lang": "zh",
+      "published": "Tue, 15 Dec 2026 12:05:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GWUxRLXFwaWd3Z3pzSXlLMmhoTFhWY2ZMVERhZkZKN3Izb1o5YzdsZlZpUXhfR29ZcTctTlh0RFZCOUl3WE4wb1NQQ3BGaTRsaWlyUmwwUVQ5TzQ?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99218,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 94983,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82128,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57683,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41086,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 500500,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396258,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 338462,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
