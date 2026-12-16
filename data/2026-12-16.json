@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T13:51:56.240042+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "title_zh": "",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multi…",
+      "summary_zh": "",
+      "authors": [
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh",
+        "Sajjad Ghiasvand",
+        "Seyedarmin Azizi"
+      ],
+      "published": "2026-12-15T18:59:39Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25148v1",
+      "abs_url": "https://arxiv.org/abs/2612.25148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25148v1"
+    },
+    {
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "title_zh": "",
+      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an a…",
+      "summary_zh": "",
+      "authors": [
+        "Mehar Khurana",
+        "Nikhil Keetha",
+        "Khiem Vuong",
+        "Marcel Schreiber",
+        "Tarasha Khurana",
+        "Deva Ramanan"
+      ],
+      "published": "2026-12-15T18:59:02Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25145v1",
+      "abs_url": "https://arxiv.org/abs/2612.25145v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25145v1"
+    },
+    {
+      "title": "Tour the World Using Internet Photos",
+      "title_zh": "",
+      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates l…",
+      "summary_zh": "",
+      "authors": [
+        "Laith Tahboub",
+        "Vinayak Gupta",
+        "Hadi Alzayer",
+        "Jia-Bin Huang"
+      ],
+      "published": "2026-12-15T18:58:38Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25140v1",
+      "abs_url": "https://arxiv.org/abs/2612.25140v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25140v1"
+    },
+    {
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "title_zh": "",
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pret…",
+      "summary_zh": "",
+      "authors": [
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo",
+        "Gertjan J. Burghouts",
+        "Cees G. M. Snoek"
+      ],
+      "published": "2026-12-15T18:58:23Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25139v1",
+      "abs_url": "https://arxiv.org/abs/2612.25139v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25139v1"
+    },
+    {
+      "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+      "title_zh": "",
+      "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inferred from a single…",
+      "summary_zh": "",
+      "authors": [
+        "Tianye Ding",
+        "Qixing Huang",
+        "Georgios Pavlakos"
+      ],
+      "published": "2026-12-15T18:57:27Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25136v1",
+      "abs_url": "https://arxiv.org/abs/2612.25136v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25136v1"
+    },
+    {
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "title_zh": "",
+      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched t…",
+      "summary_zh": "",
+      "authors": [
+        "Benjamin Huth",
+        "Daniel Murnane"
+      ],
+      "published": "2026-12-15T18:56:58Z",
+      "category": "hep-ex",
+      "arxiv_id": "2612.25133v1",
+      "abs_url": "https://arxiv.org/abs/2612.25133v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25133v1"
+    },
+    {
+      "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
+      "title_zh": "",
+      "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further exacerbated by heterogeneous backgrounds and irregular object boundaries. To address these issue…",
+      "summary_zh": "",
+      "authors": [
+        "Dalia Alzu'bi",
+        "A. Ben Hamza"
+      ],
+      "published": "2026-12-15T18:56:31Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.25130v1",
+      "abs_url": "https://arxiv.org/abs/2612.25130v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25130v1"
+    },
+    {
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "title_zh": "",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transfe…",
+      "summary_zh": "",
+      "authors": [
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zhangzheng Tu",
+        "Chen Jing",
+        "Zeming Yang",
+        "Zihuan Peng"
+      ],
+      "published": "2026-12-15T18:54:04Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.25122v1",
+      "abs_url": "https://arxiv.org/abs/2612.25122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25122v1"
+    },
+    {
+      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "title_zh": "",
+      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significa…",
+      "summary_zh": "",
+      "authors": [
+        "Borun Shi",
+        "Alfred Clemedtson"
+      ],
+      "published": "2026-12-15T18:50:58Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.25112v1",
+      "abs_url": "https://arxiv.org/abs/2612.25112v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25112v1"
+    },
+    {
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "title_zh": "",
+      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and rec…",
+      "summary_zh": "",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Keying Lyu",
+        "Anas H. Alzahrani"
+      ],
+      "published": "2026-12-15T18:44:49Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.25099v1",
+      "abs_url": "https://arxiv.org/abs/2612.25099v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25099v1"
+    },
+    {
+      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+      "title_zh": "",
+      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although fu…",
+      "summary_zh": "",
+      "authors": [
+        "Ribka Tiruneh",
+        "Joseph A. Kilgore",
+        "Gina C. Adam"
+      ],
+      "published": "2026-12-15T18:42:20Z",
+      "category": "cs.NE",
+      "arxiv_id": "2612.25084v1",
+      "abs_url": "https://arxiv.org/abs/2612.25084v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25084v1"
+    },
+    {
+      "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+      "title_zh": "",
+      "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific machine learning requires…",
+      "summary_zh": "",
+      "authors": [
+        "Yuxuan Bao",
+        "Xingyue Zhang",
+        "Mars Liyao Gao",
+        "J. Nathan Kutz"
+      ],
+      "published": "2026-12-15T18:39:21Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.25079v1",
+      "abs_url": "https://arxiv.org/abs/2612.25079v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25079v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "江西红谷滩：公共算力平台为经济发展提供智算支撑 - 新华网",
+      "summary": "江西红谷滩：公共算力平台为经济发展提供智算支撑 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 07:23:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPM0lCUDdYYW5SNjVQVGhJdEQwUHZraUpTc0xOazRxOEU2ZDVYMU9UcW5ZeXVIQmp0UDdvcDlwZkFiNUlNdDBpUDhCRHZ6dS1sNnFGZEZHQnZfNWNGSkF0TnFpZ1IwOHdlUGpvNGIzU0hBRk14M0FZeWhqdnNmTFU?oc=5"
+    },
+    {
+      "title": "智能体走进终端，让创造力回归每一个个体 - 新华网客户端",
+      "summary": "智能体走进终端，让创造力回归每一个个体 新华网客户端",
+      "source": "新华网客户端",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 06:34:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXV6Y1dKWndaTkVpSTh1VmpuWTlacmJCQ2ZZYmh0bUNlYlFZX3A5Qi1DdU1LYVdNbFZrdWtHdzZrcXJ3UzJKcXZNUEtZbW0wMXJZMUJtZFdZTXFoaER2a1Z2dXRCV05NNGZuZ2lIT0xXOWdNR2NpWjRHRmt5dE5zeXNJWTV2RTd2Wmg2bE1HNU9QU3QxNW1uWkFn?oc=5"
+    },
+    {
+      "title": "火山引擎称算力比较紧张 视频模型价格战不会影响Seedance - 财新",
+      "summary": "火山引擎称算力比较紧张 视频模型价格战不会影响Seedance 财新",
+      "source": "财新",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 10:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c3Rqc3I3M2x2NS1kekZNZVpSZ3EzRTBZTjctR1NTOHpUOHVJa0FTOHFkWHhwZUJfeXlfWlJ6QVBieUpmaWd2UzZVZTZxeDNOME80WXlSSXpGN3FoVVdVdUVhWlU?oc=5"
+    },
+    {
+      "title": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench - 上海交通大学 新闻网",
+      "summary": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench 上海交通大学 新闻网",
+      "source": "上海交通大学 新闻网",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 05:42:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4dkRlb0UtcXpXUTd0YldaNDZabGRNSHdDME84WC1HcW5oUDNuWTQ4SDY0eW5TZ0JaWHpKY1RURndxMkNfQkluRHRja3Q1VzVNUnJ3akNmM0UxN0lGS1lr?oc=5"
+    },
+    {
+      "title": "人民日报评论：国产算力 撑起中国AI下一程 - 财联社",
+      "summary": "人民日报评论：国产算力 撑起中国AI下一程 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 03:45:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51X1U2VU5faUhKSnR5WHFJRXNHNVBXbDNKSkRaa2ZYTVlqaHRVSW9pcFBDSDVuX2tNSzVaZl95TU9HS2ZmREowVQ?oc=5"
+    },
+    {
+      "title": "股份制银行：智能体组织化落地 - 21财经",
+      "summary": "股份制银行：智能体组织化落地 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 11:52:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWsyOGpXUXRrbUZKOFJEcDlXeUZTYzIwOVc3b1JtSnAxd3FzbkstMXNpTTQ1R1h2TmJqcHpEeWtuUnRLbExTZkFlSjEwUnF4UWh1aHJRc1dnTVJvR0lINVY2enVWZ01uLUdsZjBWSjczUjNrT0pDYWxZbFZ0azZkOWxkamQ5OWZVTnZnaw?oc=5"
+    },
+    {
+      "title": "SCNet科学智能体生态联盟成立 专家建言将AI能力送到末端 - 中国新闻网",
+      "summary": "SCNet科学智能体生态联盟成立 专家建言将AI能力送到末端 中国新闻网",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 13:09:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51NTV0Qy05VkZkTVk5S3l0ZUJBVWQ5dzZja1JtN1Q0UUc1VlE3OTVyR3M2azR4cnpjZlZjQnJydk40cEVPTS11YTNYcUtzS3dkS0hzd3RTbjBaWE1sQkhEVmlpR0hXYU05?oc=5"
+    },
+    {
+      "title": "AI大模型与云基础设施协同：技术演进与安全实践 - Baidu AI Cloud",
+      "summary": "AI大模型与云基础设施协同：技术演进与安全实践 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 06:48:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUDd2ekRiX2ZUM1RZaXFSUWJnX0NBMlJvSEZLdTFhNDMtVzdhRjFoNjBoOHZEUWU0cldkdzVoc3VPZk1tcF90OUYxa1FzWHg2Q2NicERiZ3dUMFU?oc=5"
+    },
+    {
+      "title": "北京备案生成式人工智能大模型超300款 - 西藏自治区科学技术厅",
+      "summary": "北京备案生成式人工智能大模型超300款 西藏自治区科学技术厅",
+      "source": "西藏自治区科学技术厅",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 03:57:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ORDEtMlV4S1o0N1UwTjBSMmtILWF5emtpd3BFRWNHYlViSHRYQ3BuUnk0eVhUMW0zS3JYeHlRZ3NIdXVjTktzaW5hT2h2X21veTBtUnFUb0tjVUI1YS15RGRXTU9icWhDSmtuRTYzMi1qdw?oc=5"
+    },
+    {
+      "title": "能效成本双优势凸显国产TPU打开算力新空间_公司新闻 - 证券之星",
+      "summary": "能效成本双优势凸显国产TPU打开算力新空间_公司新闻 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 07:39:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNUNKT01TX2VxS3pnVG91QUxmRlRIQmZSc2hyVnpkUG00MW00cUxjb2p2c1RqX3RlYVp6YnEydjJBbTlSS25tZ3hibEI5QldZbHBpMWpsaF9Ed2NCdlJHV3UtNWk?oc=5"
+    },
+    {
+      "title": "中国科大参与大模型训练基础设施研发，支撑 InfiX-V1 稳定高效训练与开源发布 - 中国科大新闻网",
+      "summary": "中国科大参与大模型训练基础设施研发，支撑 InfiX-V1 稳定高效训练与开源发布 中国科大新闻网",
+      "source": "中国科大新闻网",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 03:02:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Fc3l1d0R3cE9idUlDOW8tbmdVeW15U2VjNWJ0UzNZU2dvS1VibEpPSFkzV20wMVpuYWpiSUtscElpNW92cnlrc3hzMjAxMnJndmdkdDVJYw?oc=5"
+    },
+    {
+      "title": "龙华：在AI基础设施层形成完整产业链，加速崛起算力新高地 - 深圳政府在线",
+      "summary": "龙华：在AI基础设施层形成完整产业链，加速崛起算力新高地 深圳政府在线",
+      "source": "深圳政府在线",
+      "lang": "zh",
+      "published": "Wed, 16 Dec 2026 09:49:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzQ0p6dktmLUY5VmdHcFlKOURCZEVRRkZ6UkFiWHJaeFBqMVlHejJ4SkFqY1R3djc3ajdyZUhLa1gtMU9qZUpvRzI5NkpBYWZ1U05vN0hkeTlQTjNIWmpIcTRwRExRMmVreXBGbG1Zd1JWMXVabms4?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99248,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 95140,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82161,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57684,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41121,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 501345,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396294,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 338978,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
