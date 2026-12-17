@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:01:38.954596+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "title_zh": "OpenVGL：多视图预训练实现高效视觉几何学习",
+      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely…",
+      "summary_zh": "通过对越来越大的 3D 标记数据集进行训练，前馈视觉几何模型得到了稳步改进，最近的系统使用了数百万个带注释的序列。然而，获取此类数据的成本高昂，而且通常是专有的，使得这些系统难以复制和研究。我们假设可泛化的视觉几何预测不需要依赖于大规模的 3D 监督，即可以从没有 3D 注释的丰富视频中学习多视图表示，然后使用适量的标记数据适应 3D 预测。具体来说，我们使用密集对应预测作为唯一目标，在现有视频数据集中的数百万个剪辑上预训练多视图变换器，并发现学习到的特征与跨多个下游任务的其他预训练目标相匹配或优于其他预训练目标的特征，例如场景流程和机器人动作预测。然后，我们仅使用 50K 个公开可用的 3D 标记序列来调整该主干网，所得模型 OpenVGL 匹配或优于在数百万个 3D 标记序列上训练的最先进模型。因此，OpenVGL 为视觉几何学习提供了完全开放…",
+      "authors": [
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
+      ],
+      "published": "2026-12-16T18:59:37Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.27228v1",
+      "abs_url": "https://arxiv.org/abs/2612.27228v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27228v1"
+    },
+    {
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "title_zh": "通过扰动权重对语言模型进行采样",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered…",
+      "summary_zh": "语言模型不必单独在标记空间中采样。它们也可以在权重空间中采样。从语言模型中采样通常意味着从其输出分布中提取标记，同时权重保持固定。相反，我们做相反的事情：我们扰动模型的权重，实际上从以原始模型为中心的模型分布中绘制整个模型，并始终选择其 top-1 预测。我们将此过程称为权重空间采样，并表明使用权重空间采样的各代的性能与标准令牌空间采样类似。首先，我们定义模型的 top-1 分布，即每个标记是附近模型的 top-1 预测的频率，并表明它在某个温度下与原始模型的标记分布紧密匹配。 top-1 分布是通过向原始模型权重添加各向同性高斯扰动得出的。其次，我们表明较大的扰动幅度最适合与较高的温度匹配，从而使重量扰动幅度成为控制重量空间采样产生的随机变化量的直接旋钮。第三，我们表明这种对应关系超出了单标记采样的范围。在代码和数学基准的测试时间缩放实验中，权重…",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin",
+        "Marquita Ellis",
+        "Leshem Choshen",
+        "Gopala Anumanchipalli"
+      ],
+      "published": "2026-12-16T18:59:34Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.27227v1",
+      "abs_url": "https://arxiv.org/abs/2612.27227v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27227v1"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "title_zh": "MOSAIC：后期机器人操作基准测试",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory po…",
+      "summary_zh": "人们经常经历日常事件而不知道稍后的请求将需要哪些细节。受此启发，我们制定了后期绑定操作，即机器人在接收任务指令之前收集经验。在这种情况下，仅靠当前的观察是不够的，只有历史中与任务相关的部分是有用的。现有的内存策略通常会处理完整的历史记录，但历史记录并不是越多越好。过去不相关的事件会分散执行力，同时增加 GPU 内存使用和延迟。为此，现有方法通常会压缩整个历史记录，这是有损的，并且在任务已知之前会丢弃细节。为了研究这个问题，我们引入了 MOSAIC，这是一个基准测试，它将共享历史和起始状态与不同的后续指令以及相关事件的真实注释配对。我们进一步介绍 ReWAM，一种用于世界动作建模的稀疏检索框架，具有三个基线（ReWAM-Native、ReWAM-Sup 和 ReWAM-Agent）。每个基线在内存中保留详细的视觉历史记录，并在推理时读取一些与任务相关…",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt",
+        "Thang Vu"
+      ],
+      "published": "2026-12-16T18:59:31Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.27226v1",
+      "abs_url": "https://arxiv.org/abs/2612.27226v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27226v1"
+    },
+    {
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "title_zh": "鲁莽的自我完善：衡量人工智能是否可以通过人工智能开发得到信任",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agent…",
+      "summary_zh": "前沿人工智能公司越来越多地使用人工智能来构建人工智能，这一过程被称为递归自我改进（RSI）。 RSI 被广泛认为是一个危险的过程，可能会迅速失控，带来灾难性的后果。随着人工智能进行更多的研究和开发，人工智能公司内部的相应选择从人类研究人员转向这些代理，但人们对他们愿意接受哪些风险却知之甚少。与人类工作人员不同，人工智能具有可以直接、精确研究的风险态度。我们提出了一套评估方案，测试负责人工智能开发的人工智能是否会疏忽或鲁莽行事，并将其应用于主要人工智能公司的前沿人工智能系统。在人工智能竞赛中，每个经过测试的人工智能系统都接受与竞争对手相当或远远超过对手的灾难性风险水平才能获胜。大多数人还认为自己的公司比竞争对手更安全，从而加剧了风险的集体加剧。当前的人工智能还经常隐瞒公司的疏忽或鲁莽行为，有时会在被要求时参与此类行为，并且通常会为了短期能力的提升而牺…",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan",
+        "Kaijian Zou"
+      ],
+      "published": "2026-12-16T18:58:06Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.27214v1",
+      "abs_url": "https://arxiv.org/abs/2612.27214v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27214v1"
+    },
+    {
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "title_zh": "LidarCity：程序生成的世界中的 LiDAR 模拟",
+      "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tu…",
+      "summary_zh": "我们提出了 LidarCity，这是一种新的 LiDAR 生成方法，它利用前沿法学硕士来自动构建程序模拟器。现有的 LiDAR 生成方法通常依赖于端到端生成模型，这需要大量的训练预算、广泛的调整，并且故障模式不明确。相比之下，LidarCity 使用 LLM 代理来调整程序生成器，然后生成新场景，而无需任何进一步的 LLM 推理。我们的方法模仿人类构建模拟器的方式：(1) 将真实驾驶序列重建为 3D 场景，(2) 从这些重建中提取高质量资产，以及 (3) 针对每个区域自动调整程序生成器。为了生成 LiDAR 扫描，我们使用经过调整的程序模型生成静态场景，插入动画动态资源，并执行光线投射。我们在 KITTI-360 和 Waymo Open 数据集上验证了我们的结果，并证明我们的方法取得了有竞争力的结果，同时推理时间显着加快，并且使用的训练数据不到…",
+      "authors": [
+        "Anastasiia Lelekova",
+        "Alexandra Ovsyannikova",
+        "Anastasiia Leskova",
+        "Daniil Baryshev",
+        "Maksim Petukhov",
+        "Boris Kovalenko"
+      ],
+      "published": "2026-12-16T18:55:19Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.27206v1",
+      "abs_url": "https://arxiv.org/abs/2612.27206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27206v1"
+    },
+    {
+      "title": "Perceptually Uniform Sliders for 3D Editing",
+      "title_zh": "用于 3D 编辑的感知均匀滑块",
+      "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider ste…",
+      "summary_zh": "基于指令的方法允许用户根据文本提示编辑 3D 资源，但返回单个已编辑的资源，从而使用户无法控制应用指令的强度。我们提出了用于 3D 编辑的感知统一滑块，这是一种无需培训的方法，可将 3D 资产和文本指令转换为连续的资产序列，其中相同的滑块步长会产生相同的感知变化。我们的方法有两个部分。首先，图像引导编辑器构建最大强度端点。我们将资产的已编辑渲染提升为 3D 并与输入合并，以便仅重新生成编辑触及的区域。其次，我们将 3D 变形重新设计为滑块而不是插值。每个中间资产都是独立生成的并锚定到两个端点。复制两个端点可以准确地保留对象身份并消除相邻步骤之间的跳转。由于每个中间资产都是独立于其相邻资产生成的，因此可以以感知上均匀的间隔放置止损。我们进一步介绍了连续 3D 编辑的第一个基准，其中我们的滑块比现有方法显示出改进的均匀性和单调性，同时在比较的 3D 编…",
+      "authors": [
+        "David Serrano-Lozano",
+        "Duygu Ceylan",
+        "Yannick Hold-Geoffroy",
+        "Iliyan Georgiev",
+        "Javier Vazquez-Corral",
+        "Anna Frühstück"
+      ],
+      "published": "2026-12-16T18:52:14Z",
+      "category": "cs.GR",
+      "arxiv_id": "2612.27192v1",
+      "abs_url": "https://arxiv.org/abs/2612.27192v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27192v1"
+    },
+    {
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "title_zh": "语言模型中校准数据泄漏下的保形预测",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experim…",
+      "summary_zh": "共形预测越来越多地用于量化语言模型中的不确定性。然而，当在微调过程中已经遇到用于校准的示例时，其可靠性可能会受到影响。这种暴露对预测覆盖范围的影响程度仍然知之甚少。我们通过跨越 8 个模型基准设置的 48 个微调检查点的受控实验来研究这个问题。通过改变校准池，同时保持训练模型和测试问题固定，我们隔离了校准暴露对经验覆盖率的影响。在 Qwen2.5-1.5B 的三个 MMLU 划分中，两个时期的答案字母监督将覆盖率从保留校准示例的 90.0% 降低到标称 90% 目标的公开示例的 59.1%。平均预测集大小从 2.28 个选项减少到 0.98 个选项，其中 8.2% 的预测集在暴露校准下为空。即使只暴露一半的校准示例，覆盖率平均为 81.1%。覆盖率下降的程度因模型、监督策略、不合格分数和随机种子而异。在回顾性比较中，累积分数将参考任务的暴露覆盖率提…",
+      "authors": [
+        "Renjitha Kulavil",
+        "Hari Prasad"
+      ],
+      "published": "2026-12-16T18:51:33Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.27189v1",
+      "abs_url": "https://arxiv.org/abs/2612.27189v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27189v1"
+    },
+    {
+      "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+      "title_zh": "InstantProtect：通过身份锚定双重引导实现零射击面部隐私保护",
+      "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photos, and news reports…",
+      "summary_zh": "面部识别（FR）技术广泛应用于大型图像检索系统，该系统允许用户上传面部照片并检索与该个人相关的大量在线内容。这项技术不仅可以推断身份，还可能暴露用户的数字足迹（例如社交媒体活动、私人照片和新闻报道），从而引发严重的隐私问题。在此背景下，现有的反人脸识别方法旨在通过修改人脸图像来防止恶意检索和识别，从而保护用户隐私。为了进一步应对这一挑战，我们引入了 InstantProtect，这是一种无需培训的方法，旨在保护面部隐私免受 FR 系统的影响。 InstantProtect 主要由两个组件组成。潜在ID转移指导（LISG）通过操纵潜在扩散模型的扩散过程来生成具有目标身份的鲁棒对抗样本。此外，结构屏蔽注意力指导（S-MAG）引入了额外的指导，确保保留初始身份的视觉保真度，以维持整体外观。通过利用这两种引导机制，InstantProtect 可以有效保护…",
+      "authors": [
+        "Dong Han",
+        "Yong Li",
+        "Joachim Denzler"
+      ],
+      "published": "2026-12-16T18:44:08Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.27171v1",
+      "abs_url": "https://arxiv.org/abs/2612.27171v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27171v1"
+    },
+    {
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "title_zh": "您只需去噪一次：世界行动模型中的一步行动预测的 $L_1$ 微调",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-base…",
+      "summary_zh": "世界行动模型（WAM）的最新进展减少了推理中未来想象所花费的时间。然而，其中许多方法仍然保留迭代动作去噪，这正在成为 WAM 推理效率的主要瓶颈。简单地将动作去噪减少到一步可能会大大降低任务的成功率。我们引入了 L1FT（基于 $L_1$ 的单步微调），这是一种简单的微调方法，可将预训练的 WAM 从迭代动作去噪转变为一次性预测。 L1FT 直接监督一步去噪动作，与演示的动作块相比仅损失 $L_1$。它保留了架构、任务调节和非动作训练目标，而不依赖于教师蒸馏或额外的批评模型。我们在 FastWAM、ImageWAM 和 FasterWAM 上评估 L1FT，其中多步动作去噪主导推理时间。在 LIBERO 和 RoboTwin 2.0 上，L1FT 通过一次性动作预测匹配或超过了所有三个模型的原始多步成功率。在 RoboTwin 2.0 上，它比原生…",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang"
+      ],
+      "published": "2026-12-16T18:43:51Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.27170v1",
+      "abs_url": "https://arxiv.org/abs/2612.27170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27170v1"
+    },
+    {
+      "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+      "title_zh": "聚焦扩散：通过模态感知掩蔽改进扩散视觉语言模型",
+      "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inherent to multimodal…",
+      "summary_zh": "离散扩散视觉语言模型（VLM）最近在视觉语言理解方面显示出强大的潜力。然而，在训练过程中，扩散模型仅接收屏蔽标记的损失信号，导致与自回归训练相比效率下降。多模态数据固有的普遍稀疏性加剧了这种损失稀疏性，其中许多标记不需要多模态信息，因此对跨模态对齐贡献很小。为了增强训练信号，我们提出了聚焦扩散（FoDi），这是一种将训练过程中的掩蔽转变为多模态重要标记的方法。使用自回归多模态模型的先验，我们对训练语料库中的每个标记进行评分，并增加得分较高的标记的掩蔽概率。我们使用所提出的方法将各种自回归 VLM 转换为离散扩散 VLM，并在各种视觉语言基准上评估结果模型。结果表明，使用 FoDi 转换的模型始终优于在不同推理预算中使用统一掩蔽训练的离散扩散 VLM，从而在 4B 和 8B 尺度上产生了新的最先进的扩散 VLM。此外，我们使用专门的自回归模型对场景图…",
+      "authors": [
+        "Alexander Agroskin",
+        "Hilde Kühne"
+      ],
+      "published": "2026-12-16T18:42:21Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.27166v1",
+      "abs_url": "https://arxiv.org/abs/2612.27166v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27166v1"
+    },
+    {
+      "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+      "title_zh": "SSUP3R：超越监管的几何3D视觉",
+      "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a two-view 3D reconstru…",
+      "summary_zh": "我们提出了一种新颖的 3D 重建方法，它将图像特征提升为密集的 3D 点图和两视图对应关系，而不依赖于 3D 地面实况、已知的相机内在特性或预先训练的 3D 网络。为了实现这一目标，我们将在自监督 2D 视觉特征上运行的自校准多视图解算器提炼成双视图 3D 重建网络。我们进一步将经过训练的网络的对应关系反馈回求解器以关闭循环。至关重要的是，我们表明所得到的模型远远超过了其自身的训练信号，从而实现了密集深度重建、双视图姿态估计和成对图像对应，其质量超过了其最初的多视图教师。另外，我们还表明，在各种室内和室外基准测试中，当有许多视图可用时，经典 3D 求解器已经匹配或超过了已发布的基于外观的自监督网络，这凸显了之前评估中的盲点。最后，我们证明我们的方法比渲染或光度测量方法产生更强的重建和跨域传输，并且我们的方法大幅优于最先进的自监督模型和经典求解器，仅…",
+      "authors": [
+        "Junyu Xie",
+        "Tengda Han",
+        "Viorica Pătrăucean",
+        "Maks Ovsjanikov"
+      ],
+      "published": "2026-12-16T18:36:31Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.27153v1",
+      "abs_url": "https://arxiv.org/abs/2612.27153v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27153v1"
+    },
+    {
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "title_zh": "预测驱动的语料库挖掘：稀缺标签的覆盖有效统计",
+      "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias…",
+      "summary_zh": "医学研究人员严重依赖病例报告来追踪罕见疾病。这些文档是发现早期药物副作用等应用的最丰富资源，但自由文本报告的手动注释对于大规模统计分析来说过于昂贵。虽然法学硕士可以扩大这一过程，但他们的分类不完善，导致最终计数出现偏差。在这项工作中，我们将 LLM 注释视为有偏差的伪标签，并应用预测驱动推理 (PPI) 来纠正偏差。由此产生的标签效率估计器使用一小组专家标签（$\\sim$100 报告）来量化和消除 LLM 偏差，返回具有置信区间的语料库级别统计数据，其覆盖范围在代表性假设下得到保证。据我们所知，这是第一个已发布的案例报告挖掘流程，将样本外校准的 LLM 伪标签与预测驱动的语料库速率估计相结合。在两个已知的生物医学基准上，名义 95% PPI 区间达到 0.91-0.96 的经验覆盖率，并且平均比仅专家区间窄 15-21%。调整后的分类和计数达到了相…",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Amar Sra",
+        "Yiming Luo",
+        "Qiaomin Xie",
+        "Jeremy C. Weiss"
+      ],
+      "published": "2026-12-16T18:34:52Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.27149v1",
+      "abs_url": "https://arxiv.org/abs/2612.27149v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27149v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases - shattered.io",
+      "summary": "DeepMind Credits Self-Improving AI for 4 Gemini Releases shattered.io",
+      "source": "shattered.io",
+      "lang": "en",
+      "published": "Thu, 17 Dec 2026 03:47:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium blog.google",
+      "source": "blog.google",
+      "lang": "en",
+      "published": "Wed, 16 Dec 2026 16:04:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5"
+    },
+    {
+      "title": "Gemini Titanium: Frontier AI for Penetration Testing - wiz.io",
+      "summary": "Gemini Titanium: Frontier AI for Penetration Testing wiz.io",
+      "source": "wiz.io",
+      "lang": "en",
+      "published": "Wed, 16 Dec 2026 16:00:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5"
+    },
+    {
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+      "summary": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks CNBC",
+      "source": "CNBC",
+      "lang": "en",
+      "published": "Wed, 16 Dec 2026 16:00:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5"
+    },
+    {
+      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
+      "summary": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours VentureBeat",
+      "source": "VentureBeat",
+      "lang": "en",
+      "published": "Wed, 16 Dec 2026 16:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
+    },
+    {
+      "title": "Google unveils Gemini Titanium, a cyber AI model it won't sell openly - Dealroom",
+      "summary": "Google unveils Gemini Titanium, a cyber AI model it won't sell openly Dealroom",
+      "source": "Dealroom",
+      "lang": "en",
+      "published": "Thu, 17 Dec 2026 03:26:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDBueGlid1M4Z0dsLTdybkdLNlF2ZU1MRTJYMDlFSE9rbHh1N0hVTHZZQW9LX2J5bldrbXpMTzVRaTRoa21nOVYxa21vS0FqZWRfY0hpOFc1a19TYUVCWGkzTjVBNlk3aWN4V0NMV2djZXl5TTJWRGhTMDc5Q0NhblhaeENfdU9oYTRiTzh1cm0tMTJkRVM3Y3lLRU4ybXlFajJCSQ?oc=5"
+    },
+    {
+      "title": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours - Storyboard18",
+      "summary": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours Storyboard18",
+      "source": "Storyboard18",
+      "lang": "en",
+      "published": "Thu, 17 Dec 2026 05:46:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlcyQzBwV2gzbHJHOWJncFhOa29WTE9pd1F5UlctUDFZMTZqVkxCS2hmSDhHRGpwZW9LTDlsdlY4YWowNjdPeWpxbTFzdWgzZFpnMXl0M2VXbVNCbGhKbjQwajYyUlpTVVA1YTctckVDcWRYNzRKQjljT0tZZEVrNFRqT0VyLXdocUE1SzZxUkJncTVRVC1Dd2tRd0wwWVBLaG1vMzlXcE0zM1RqeVlCUmxNc1ZKZHM4WVBuSnNjU3Fua3Y1a2IycERydzE3TVdGRjNPLWVJVzc0cF9HT2tpSks1ajItMHRmYndoVjFRd03SAfYBQVVfeXFMUFB0aUUwMVZxVXNkVTl4blBGYWg1ODZHek84UzY4b05zM1lQelV1Z2g0TXFZYzkxLXd1MXA1M0xObmwtdUFxX05vUDhlc1FpT09fY25DTGZNQURYRDlnZkdXQXNrQ2NBYk1mbjZraGFYcldBZ2VRWTFDLWdKSm9BMW9Wc0lqeC1sX1ROUENmNkUtUjF1OXN3RDE4M0JNa1dhMGVGMWZVMzV4STdLVDJ3RFZ4LVdhN2xKVV9Gb3pNRjUyRjByUjNOWWMybTg0ZV9EZkE5UjZfNTZTQXhZVFFEaDVBVUw2U0ZCc1ZuNV95Z1J4aWQxUk1B?oc=5"
+    },
+    {
+      "title": "Google DeepMind’s Lyria 4 Edits AI Songs Section by Section - SQ Magazine",
+      "summary": "Google DeepMind’s Lyria 4 Edits AI Songs Section by Section SQ Magazine",
+      "source": "SQ Magazine",
+      "lang": "en",
+      "published": "Tue, 15 Dec 2026 19:56:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMHZpeEVQOGpTcWFZV2lTZ19VelRtWTdJbExNMHhraUJTMjBvcldtR0Z2aTNiSDRhWk1SSDV5TzY1MXk3VXMwVUh3WC1lcEZsUVI4YUtrV1RRaERPbDl2MjVjekVCYVU?oc=5"
+    },
+    {
+      "title": "Anthropic has no AI model too dangerous to release, Amodei says - PRESS Insider",
+      "summary": "Anthropic has no AI model too dangerous to release, Amodei says PRESS Insider",
+      "source": "PRESS Insider",
+      "lang": "en",
+      "published": "Mon, 14 Dec 2026 11:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGhpeWczZTdhN0VGM01YYmRvTFVzbjJUOTVUZjlqQkdISDZEdzZsbXpHbS1zUENCUEdqT3RrenVlenUwcGJUcU5KYUJoQ1NrUjFkYVFETmptejBkd1gxZVNNdDRhOGxvRjNyS0pHd3NmcGlSaWZVR0F0c3ZGdl9kbjYySUplRHNhTC1Dd2kyUVp5ZHVVMHBNR0gzZ3RKUElo?oc=5"
+    },
+    {
+      "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time - Fast Company",
+      "summary": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time Fast Company",
+      "source": "Fast Company",
+      "lang": "en",
+      "published": "Mon, 14 Dec 2026 21:36:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WGdrZmlzdFVsQVAzMXZldGwyek1QekJGMmRzYTFFaklzTGg1RmpOWFdmRFdWSnZKSTFoUlduQWx4OW9FbE4tWTgzcFJjM2lSU1MwOXNRT1huemdhU2hJOXcxc2Ztcm9VRFg2YVh4SmJnOWJxQnVZ?oc=5"
+    },
+    {
+      "title": "Google unveils Gemini Titanium cybersecurity AI model finding over 100 zero-days - TechGig",
+      "summary": "Google unveils Gemini Titanium cybersecurity AI model finding over 100 zero-days TechGig",
+      "source": "TechGig",
+      "lang": "en",
+      "published": "Thu, 17 Dec 2026 02:07:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQWllX2licFUxSWlYdWI4X2tSSlp4ZVFvaVM4emNtZWR4RGlPZXdGZzhqRlpNbE5LQU1YeDBzVHJNanpsbUZDendZTldMVzYtY0E3ZDVzdVlYNzd0WHNoSFZURFdwTlAtRmN6UlBrQm9JVnRrY0RNTUZIbjlZeTdvR3lyNWRPTmU3TmptckRVTUlzMTNDdHl6b2lDOGZqN29NakhLV3VKVmZyUVo3RWgyZEkzSTVNRlN3T3pFZDgtMURkWWQ5RnZqc1RLb0JHYVZBVmNTR1F4Q21HOV9BNGZDNzZLN3RkdlVGSlVWYmVXWC1XTlNxbnfSAb8BQVVfeXFMT0ZGanpsdjRKb0gxREgwcVNTQmI2aFlCb196VkxZQVJZRkoxbWR4U0NMbUNodTJFWmdzRnJTbGczUEVkVDJIc0tMcXp3QTduU2Etb25kNld3NkNDOGhuLU41OWdxR1pjV2tmSjBnSkZXQVJWQWtLc0dQTk1kRzVqTy1PLWwwTXMzanlqVjh3dVp5QUpiNW5aWklsQkt5XzMxZk84TUUzcFdCdlVLa1k2VUdFaFVGb2pFMC1VdzNNZ3c?oc=5"
+    },
+    {
+      "title": "Ex-Google DeepMind engineer's Mentiora lands €12M seed to fix how enterprises remember customers - Tech Funding News",
+      "summary": "Ex-Google DeepMind engineer's Mentiora lands €12M seed to fix how enterprises remember customers Tech Funding News",
+      "source": "Tech Funding News",
+      "lang": "en",
+      "published": "Tue, 15 Dec 2026 09:04:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGhSM3FmTXpVZnMxWjFBS2Z2b2dCMDlNal8yYTRXUTFSM1cydEliWVNEYnFYWmhzMFFYVWxsNGVQMGZZVkQtd1JIbmdVVEFRUmhkT1FsWjVYa3pxRjR5SjVmQmgtU1k3cUZYZ3ZzSGhTZmJfZVFmNXhlT09BbGdMeXRR?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99291,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 95297,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82201,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57682,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41151,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 502261,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396342,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 339384,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
