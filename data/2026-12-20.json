@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:52:11.450362+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "title_zh": "RankGPO：通过列表排名对视频流模型进行有效的奖励调整",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic…",
+      "summary_zh": "组相对策略优化（GRPO）在协调大型语言模型方面取得了显着进展，但将其扩展到视频扩散模型仍然是一个严重的瓶颈。最高效的视频采样器是基于确定性 ODE 生成过程构建的流匹配模型，这种确定性从根本上与 GRPO 策略梯度框架所需的随机采样相冲突。现有的工作通过 ODE 到 SDE 的转换来弥补这一差距，将确定性 ODE 转换为等效的 SDE，以注入 GRPO 所需的噪声，但所得采样器效率低下且收敛缓慢。我们提出了一种分组策略优化算法，该算法直接从同一提示中抽取的样本之间的相对排名进行学习。直观地说，模型经过训练进行排名：奖励模型青睐的样本应该产生较低的流匹配速度预测误差，并且每个组上奖励引起的和模型引起的排名分布之间的交叉熵提供了一个平滑的、可微分的目标来强制执行这一点。由于该方法不需要随机策略梯度推出，因此它在整个训练过程中保留了高效的确定性 ODE…",
+      "authors": [
+        "Connor Dunlop",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17T18:59:58Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29448v1",
+      "abs_url": "https://arxiv.org/abs/2612.29448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29448v1"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "title_zh": "联合嵌入预测架构中的自稀疏表示",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early for…",
+      "summary_zh": "修正后的 LpJEPA 可以直接控制联合嵌入预测架构 (JEPA) 中的表示稀疏性，但随着表示接近极端稀疏性，其性能会下降。我们表明，这种退化很大程度上是优化成本，而不是稀疏代码的限制，因为激进的稀疏性会缩小梯度并限制信息特征的早期形成。因此，我们引入了 S$^2$-JEPA，这是一种自稀疏 JEPA，它可以根据损失曲率调节稀疏化，并根据代码密度校正优化强度，在没有标签或参考运行的整个学习过程中进行调整。在 $\\sim 96\\%$ 稀疏度下，无参考 S$^2$-JEPA 相对于固定稀疏训练，将冻结编码器和稀疏投影仪的精度提高了高达 $14.4$ 和 $14.5$ 点，并且超过了 CIFAR-100 和 STL-10 上的密集对应项，同时在 ImageNet-100 上保留了 $97.2\\%$ 的精度。在 ImageNet-1K 上，它比固定稀疏训练…",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
+      ],
+      "published": "2026-12-17T18:59:58Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29447v1",
+      "abs_url": "https://arxiv.org/abs/2612.29447v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29447v1"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "title_zh": "通过缺陷自适应重新锚定加速边缘视频世界模型",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses ever…",
+      "summary_zh": "视频世界模型需要沿着采样轨迹进行许多昂贵的神经评估。缓存会跳过其中的一些，但每个近似输出都会改变后续轨迹，并且当跳过评估时，其误差是无法精确观察到的。我们引入了缺陷自适应重新锚定控制器（DARC），这是一种无需训练的方法，它使用每个新的评估两次：作为预测完整模型输出的锚点，以及作为对其替换的预测的反馈。 DARC 使用潜在状态和时间步长几何来预测最近锚点的输出，根据调用前的预测误差校准该预测器，并在累积暴露表明进一步的预测不可靠时重新锚定。它不会对跳过的步骤添加神经评估，并且保持本机调度和求解器不变。它的路由信号比以前的缓存更紧密地跟踪重用错误（Spearman $ρ{=}0.95$ 针对每种方法自身的错误，而最多为 $0.50$，针对常见错误为 $0.61$，而最多 $0.36$）。在四个世界模型系列和七个基准测试中，DARC 比每个系列上的先前…",
+      "authors": [
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
+      ],
+      "published": "2026-12-17T18:59:57Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29444v1",
+      "abs_url": "https://arxiv.org/abs/2612.29444v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29444v1"
+    },
+    {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "title_zh": "OctoPhys：并发事件的正交解开以生成物理上合理的视频",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene dep…",
+      "summary_zh": "最近的视频生成模型可以生成视觉上引人注目的视频，但它们通常难以描绘物理上合理的动态。当多个物理事件同时发生时，这一挑战变得更加明显：模型可能会纠缠不同的行为，将一个事件的影响分配给另一个事件所涉及的对象。例如，描绘“烟雾从香中升起，蜂蜜从勺子中滴落”的场景可能会显示从勺子中冒出的烟雾。为了解决这个问题，我们引入了 OctoPhys，这是一种新颖的框架，用于通过正交性目标来解开并发物理事件，该正交性目标阻止独立事件之间的干扰，而对齐目标则促进每个事件的物理合理动态。我们在VideoPhy2、OctoPhysBench 和Physics-IQ 上进行的实验（涵盖单个和多个物理事件）表明，OctoPhys 大大提高了基本模型的物理合理性，并且优于现有方法。我们还发布了 OctoPhysBench，这是一个基准，用于评估生成的描述多个并发物理事件的视频的物…",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17T18:59:57Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29445v1",
+      "abs_url": "https://arxiv.org/abs/2612.29445v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29445v1"
+    },
+    {
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "title_zh": "信任什么，学习什么：自我进化大型多模态模型的基础学习课程",
+      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolut…",
+      "summary_zh": "在大型多模态模型的自我进化范式中，源自共享骨干网的提议器和求解器在封闭的训练循环中合作：提议器根据视觉输入生成问题，求解器最常见的答案作为自定义的“黄金标签”。这避免了人类标签，但提出了一个基本问题：自我进化是如何引导的，其自我奖励信号是否可信？我们确定了两种失败模式：提议者偏见，其中问题奖励倾向于无效或无益的任务；以及解决者偏见，其中基于协议的监督将共享错误强化为自我生成的基本事实。在 POPE 和 HallusionBench 的 7 个检查点中，一致错误占错误多数答案的 14.5% 至 76.7%，而熵目标问题奖励会进一步增加无效问题。我们提出了一个扎根的学习课程，将信任的内容与学习的内容分开。冻结检测器将候选问题基于视觉证据，并构建支持的答案集来代替求解器共识。求解器从完整支持的集合中学习，而只有当匹配的试验更新在单独的探测图像上产生更大的…",
+      "authors": [
+        "Ritesh Thawkar",
+        "Sara Ghaboura",
+        "Omkar Thawakar",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Jorma Laaksonen"
+      ],
+      "published": "2026-12-17T18:59:57Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29446v1",
+      "abs_url": "https://arxiv.org/abs/2612.29446v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29446v1"
+    },
+    {
+      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+      "title_zh": "使用野外图像的潜在表示进行前馈新颖视图合成",
+      "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS…",
+      "summary_zh": "最近的前馈模型显示出从不受约束的照片集合中进行新颖的视图合成（NVS）的前景。然而，现有的训练设置对现实世界的外观变化、瞬态遮挡或不同的源视图配置的覆盖范围有限，而评估协议的差异使比较变得复杂。我们引入了 Wild-NVS 数据集和基准，该数据集和基准是根据互联网照片集策划的，并采用了一种采样策略，该策略使用双向共视性、联合目标覆盖和视点多样性来构建源-目标视图集。该基准测试提供了跨多个源视图计数的场景级分割和固定评估协议。我们还提出了 Wild-NVS，这是一种从潜在表征中合成目标视图的前馈模型。它将瓶颈外观调节与学习瞬态预测头相结合，在解码之前指导源特征抑制。 Wild-NVS 和 PhotoTourism 的实验表明，与现有的野外 NVS 确定性前馈方法相比，具有一致的改进，改进了外观建模并减少了瞬态伪影。我们的模型和数据集将公开。",
+      "authors": [
+        "Jameel Hassan",
+        "Vishal M. Patel"
+      ],
+      "published": "2026-12-17T18:59:51Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29443v1",
+      "abs_url": "https://arxiv.org/abs/2612.29443v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29443v1"
+    },
+    {
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "title_zh": "DriveMirror：根据视频和语言对可执行驾驶场景构建进行基准测试",
+      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camer…",
+      "summary_zh": "编码代理可以通过可执行程序构建 3D 场景，但它们从视觉和文本输入构建动态驾驶场景的能力尚未得到系统评估。与静态物体或房间不同，驾驶场景需要将自我和参与者的运动分开，保留交通交互，并保持运动在摄像机视野之外的合理性。因此，我们引入了 DriveMirror，这是一个从复杂的现实世界驾驶剪辑构建可执行 Blender 场景的基准。有两个任务将复制与想象分开。视频转代码（V2C）提供前置摄像头视频，而图像和文本转代码（IT2C）提供第一帧、详细描述和未来的自我轨迹。每个智能体从头开始构建场景，并根据时间窗口保真度评分标准、鸟瞰合理性评分标准以及几何、外观和 V2C 自我轨迹的参考测量进行评分。在 15 个前沿代理商中，V2C 中保真度评分标准的通过率最高为 59.4%，IT2C 中最高为 71.0%，合理性分别为 40.0% 和 53.7%。公制 3D…",
+      "authors": [
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zhibo Yang",
+        "Zhaohai Li",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "published": "2026-12-17T18:59:50Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29442v1",
+      "abs_url": "https://arxiv.org/abs/2612.29442v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29442v1"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "title_zh": "联合离散扩散",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) hea…",
+      "summary_zh": "离散扩散语言模型可以并行生成许多标记，但通常在一个步骤内独立采样每个标记。在低步数下质量会急剧下降，从而激发了联合代币分配的易于处理的模型。我们引入了联合离散扩散（JoDD），它将一个小的线性链条件随机场（CRF）头添加到冻结的扩散主干中，以通过精确的全词汇归一化、边缘化和采样来对缺失令牌的联合分布进行建模。有两个想法使这项工作在实践中发挥作用：成对转换的低等级上下文参数化几乎不会增加开销，以及一次性对所有缺失标记进行评分的揭示所有目标。标准的小揭示 ELBO 训练很少一起揭示相邻的标记，因此对标记依赖性的监督很弱； Reveal-all 训练消除了这个瓶颈，让单个头可以处理任何去噪预算。在四个冻结主干（iLLaDA、Dream、MDLM 和 Duo）中，单个 $\\sim$100k 参数头的性能比本地解码低一半（$1.9\\times$ 吞吐量）和匹…",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "published": "2026-12-17T18:59:35Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.29437v1",
+      "abs_url": "https://arxiv.org/abs/2612.29437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29437v1"
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "title_zh": "FrontierCutBench：专业视频编辑和创作的人工智能代理基准测试",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world task…",
+      "summary_zh": "现实世界的视频制作需要代理来关闭整个循环：理解原始多模态镜头、计划剪辑、调用代码或编辑工具以及渲染成品视频。然而，现有的基准测试隔离了视觉子任务、短剪辑扩散编辑或纯文本代理。我们推出了 FrontierCutBench，它是跨 9 个类别的 225 个现实世界任务的端到端基准测试，涵盖短到长视听素材的日常后期制作以及前沿 Code2Video 和程序化创建，具有可编辑的项目交付和可分析的评估协议。任务被组织成三层真实确定性：根据精确目标以编程方式分级的确定性任务（L1），将参考检查与独立缺陷推导相结合的参考引导任务（L2），以及通过根据人类判断校准的基于证据的标准进行评估的开放式任务（L3）。在 13 个接受评估的代理中，没有一个系统的总体得分达到 60/100。 Manus 2.0 总体排名第一，紧随其后的是处于领先地位的 GPT-6.3-ast…",
+      "authors": [
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
+        "Deyao Hong",
+        "Yong Yan",
+        "Kaicheng Yang"
+      ],
+      "published": "2026-12-17T18:58:00Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.29424v1",
+      "abs_url": "https://arxiv.org/abs/2612.29424v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29424v1"
+    },
+    {
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "title_zh": "HierGeo：用于地球观测的地点感知图像文本检索",
+      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO…",
+      "summary_zh": "地球观测（EO）视觉语言模型越来越受欢迎，但仍然存在两个局限性。首先，现有的 EO 训练数据依赖于简短的类别标签或通用标题，这些标签或通用标题描述了类别的典型场景，并且很少说明图像的拍摄地点。这限制了粗略场景类别之外的查询性能。其次，现有的 EO 视觉语言模型根据整体图像文本相似度对图像进行排名，这通常会忽略查询中指定的地点。他们很难处理将语义意图与地点限制相结合的查询，例如指定的国家或城市。为了解决这些限制，我们提出了 HierGeo，这是一种分层检索框架，它将地理数据与在语义排名之前解决位置约束的管道配对。我们还推出了 HierGeo-Train，它将公共卫星图像与 140 个国家/地区和 2,460 个国家-城市对的众包兴趣点相结合。它包含 464,553 个图像标题对，其标题说明类别、可见属性、城市和国家/地区。我们还引入了 HierGeo…",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "published": "2026-12-17T18:57:06Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.29418v1",
+      "abs_url": "https://arxiv.org/abs/2612.29418v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29418v1"
+    },
+    {
+      "title": "Executable annotations of SAE features",
+      "title_zh": "SAE 特征的可执行注释",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show…",
+      "summary_zh": "稀疏自动编码器 (SAE) 功能通过其描述在实践中得到使用。虽然功能的流行度为 10^{-4}$，但 LLM 描述是根据平衡的准确性进行评估的。根据自然流行度重新评分，描述会下降到 0.01-0.05 $F_1$，并描述比该功能流行度高 40-200$\\times$ 的概念。在这项工作中，我们证明注释一个特征相当于在令牌及其上下文的独热编码上学习布尔函数。我们通过在（偏移量、标记）文字上使用单调线性阈值函数 (LTF) 学习该函数来注释三个 GemmaScope 词典的每个特征，并将其直接评估为保留文本上的每个标记检测器。这些注释在该领域自己的基准上超越了法学硕士描述，并且在自然流行率下得分高出 $\\sim$5-24$\\times$。以此尺度评分，词典分解为平衡评估无法区分的层，LTF 权重直接公开多语言概念、样板模板和叠加。在不修改蛋白质语言模型…",
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "published": "2026-12-17T18:56:59Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.29416v1",
+      "abs_url": "https://arxiv.org/abs/2612.29416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29416v1"
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "title_zh": "您的政策看不到什么：通过可观测性估计进行机器人数据管理",
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, d…",
+      "summary_zh": "机器人模仿学习的性能关键取决于演示数据的质量。即使成功的演示也可能会忽略与动作相关的信息，这是机器人数据管理中尚未充分探索的数据质量的一个方面。我们引入了 FOCUS，一种用于量化离线机器人演示中可观察性的信息理论框架，定义为政策观察包含确定适当行动所需的行动相关信息的程度。我们的主要想法是测试辅助观察是否提供了超出政策观察所包含内容的有关示范行动的信息。我们使用辅助观察和给定政策观察的行动之间的条件互信息来实例化这个想法。我们使用所得的可观察性分数对演示进行排名，过滤可观察性较低的演示，并根据保留的数据训练模仿学习策略。根据经验，我们的分数通常对两个模拟和四个真实机器人操作任务中的演示进行排名，与人类可观察性判断一致。在六项操作任务中，FOCUS 比在完整数据集上进行的训练平均提高了闭环政策成功率 20.5 个百分点，同时仅保留了 60% 的演示。",
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "Rohan Tan Bhowmik",
+        "Joey Hejna",
+        "Dorsa Sadigh"
+      ],
+      "published": "2026-12-17T18:56:28Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.29411v1",
+      "abs_url": "https://arxiv.org/abs/2612.29411v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29411v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容 - 财联社",
+      "summary": "国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Sat, 19 Dec 2026 18:35:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SN28xSWlhYVpfZ1BmeWZ2VUpvZEVqdzUtaXp6aDU2Q1dJQ19aRXU1b3E3MlgzUlhzMU1iZENGUHZRMzhXaVZubA?oc=5"
+    },
+    {
+      "title": "推出支持全双工视频的 GPT-Live-1.2 - OpenAI",
+      "summary": "推出支持全双工视频的 GPT-Live-1.2 OpenAI",
+      "source": "OpenAI",
+      "lang": "zh",
+      "published": "Fri, 18 Dec 2026 16:04:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KeS1kWENiaGl4RVQwUzRfSmh3dDFhU3lBMlVxaHlVMEVXMkg2Y3EzRlUzS2dPeUM3eVV2czRDSWFEdlNNWmhQejlfZlZDT2dFVlBrZVNiVDBUNk40NU1wZUwyYUR2ZHRiXzh0c3JR?oc=5"
+    },
+    {
+      "title": "甘肃庆阳构建算力产业全链生态 - 中国经济网",
+      "summary": "甘肃庆阳构建算力产业全链生态 中国经济网",
+      "source": "中国经济网",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 03:43:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56V2FZU3NjXy00NUlDRzIyZG5lYldvYTJKTnJyRXZ5Z2I3Wll0RVdlaW5KSFRGV1dhanUtQ0lPeTVxWlQ1M1c4OS1ucTRHNm9WbU1LWXBnUHpvMVBuUjlJVExxSE4yc09JMnlj?oc=5"
+    },
+    {
+      "title": "苹果Siri团队正研发新一代AI智能体 - 东方财富",
+      "summary": "苹果Siri团队正研发新一代AI智能体 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 03:25:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wRVpTdVB1bFVyNnRJSVViQm8zcEtJZU1fZXNQQXRuUHFkM0VoM0lKSGNFNDBwMEw1Y3RzTFl6WVp5dldzN2x4ck1RdV9LV1MtS1hBa1k5X081d0lWdDlIQzJsSQ?oc=5"
+    },
+    {
+      "title": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究 - China Daily",
+      "summary": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究 China Daily",
+      "source": "China Daily",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 05:48:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43bVh6cXNyNF9HcV9kUzFoUWtNZVJKSU8yWXV4bFdhNlNRLTQ4NWVQd3Uwd0FEVGlKRWpLUFJIX3dJMVhlQ1NucFA2MFJpQkNlV1U2ZU9vb2JkZGxXRlNJVHozNlJoMnJ6X2hUNlhuWlNsRGlsd3pFRlNsNHU?oc=5"
+    },
+    {
+      "title": "大模型在编码任务中的性能与成本优化实践 - Baidu AI Cloud",
+      "summary": "大模型在编码任务中的性能与成本优化实践 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "lang": "zh",
+      "published": "Sat, 19 Dec 2026 23:27:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TTVZBLWtGMFJMWm9YWURLaGlfQkozNEF0dmpZS2Fibzd4TnBmekYySmgtU1hEU1VwWjdTOVJuWUVWRWtsdFpUQWdKTXF1TGdLVEdaaF8ta1luMEU?oc=5"
+    },
+    {
+      "title": "卖算力的地平线，开始反思算力崇拜了 - 凤凰网财经",
+      "summary": "卖算力的地平线，开始反思算力崇拜了 凤凰网财经",
+      "source": "凤凰网财经",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 03:15:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KUlA1b0RkbjhTX0VlaXRkUTFLT05JY09xRXJ6djdIMlFsNnJSS3pudFZxcWtZeE1DZDJNMnVRSXZYZHBwcEhSb0V5YUZTcmE2?oc=5"
+    },
+    {
+      "title": "计算机行业周报：Skydive突破实时交互瓶颈，通用大模型向物理AI执行层渗透_行业研究_研报 - 证券之星",
+      "summary": "计算机行业周报：Skydive突破实时交互瓶颈，通用大模型向物理AI执行层渗透_行业研究_研报 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 04:10:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WTDROYnc3bUZxMEtjZ0ZhUzM2UzRHSUtSZDZoMkJjb0w3S3RhSGFsWXdLSllJZnBycVNLaENOQ0ozbE9DenZJZWc3RmR2T2xSNUhBLUQzT09KektwSTJqQ1d3?oc=5"
+    },
+    {
+      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线 - 爱范儿",
+      "summary": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线 爱范儿",
+      "source": "爱范儿",
+      "lang": "zh",
+      "published": "Sat, 19 Dec 2026 00:50:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9BNDdzcVZzWTRvenVPTEtrNHFJQWNJeUl4d1pLb1gyS2ZLc2JISjBwWGpuRF8zS09xU0o0MGFVZVpSdG8?oc=5"
+    },
+    {
+      "title": "北京门头沟将布局万P级算力集群 三大新兴产业规模目标450亿元 - 人民网北京",
+      "summary": "北京门头沟将布局万P级算力集群 三大新兴产业规模目标450亿元 人民网北京",
+      "source": "人民网北京",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 01:42:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82UlJpOEUtQkN2SWdwQmtZYkZwbjlRWFVyaWNNUXJtZXZnS0lHNmlkSUJWMkJYV25TNlR6YzhTZjVVWVM4S2JoMm1oRVZJSTQtUTdrTV9FdVI2R1hTREVwYmoyVnpkVWxa?oc=5"
+    },
+    {
+      "title": "苹果Siri团队正研发新一代AI智能体 - ThePaper.cn",
+      "summary": "苹果Siri团队正研发新一代AI智能体 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 04:10:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4Y1VJWnpLbjBhNXQ0YWN6SV9tZEhlRm5uWDlZaHh0dzF1MC1iNlBsT2xGWmlkcGh2bklaOVBaQWNPTkhOZWhQZGZfX1Z0OTZvQ0ZlQkpjNGRMdVUtdUhuZQ?oc=5"
+    },
+    {
+      "title": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max - 新浪网",
+      "summary": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max 新浪网",
+      "source": "新浪网",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 07:07:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXQ3aHNERDdZNGFIX2x5RF9BOGsyTEZyMHRRY2hyU1F0MGktLUZ0NHB0a3hKTUI5V3VtRWN5bkFsSmVaLWtZTzZlMDdBS1VxLUdWR01mTmpqMTUxbXdrMDZHdktqME84UVpuai13SFUwYnp3V2NHbXRfRWdsVG1LQ0d5N0xPYVNiaUVwRGR1WQ?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99385,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 95797,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82350,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57685,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41252,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 505082,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396485,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 341026,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
