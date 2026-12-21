@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:53:36.895162+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "title_zh": "Delta3R：用于流式 3D 重建的 Delta 内存",
+      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model bui…",
+      "summary_zh": "流式 3D 重建可从视频流中在线恢复相机姿势和场景几何形状。其核心挑战是通过有限内存和每帧计算来保存长程和短程几何证据，同时限制长序列上的错误累积。为了应对这一挑战，我们提出了 Delta3R，这是一种围绕逐帧 Delta Attention (FDA) 构建的流式重建模型。 FDA 使用传入帧中的所有令牌联合更新固定大小的循环状态，并具有内容自适应写入强度。这种逐帧增量规则可实现双向帧内交互，同时保留跨帧因果关系。配备定制的分块更新实现，与 token-wise KDA 相比，它可将模块级峰值内存减少约 40%。锚定滑动窗口注意力通过局部对应补充循环记忆，而中间摄像机监督和残余相对姿态细化支持几何特征学习和轨迹估计。在覆盖 16 个数据集的 119 个场景的扩展 SpatialBench Dense 基准测试中，直接模式在 AUC@30、深度精度…",
+      "authors": [
+        "Yang Liu",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Pengfei Wang",
+        "Chenjie Cao",
+        "Junta Wu"
+      ],
+      "published": "2026-12-18T18:59:56Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.31363v1",
+      "abs_url": "https://arxiv.org/abs/2612.31363v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31363v1"
+    },
+    {
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "title_zh": "空间智能：基础、架构、方法、应用和挑战",
+      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research doma…",
+      "summary_zh": "对空间智能的追求，即使智能体能够在复杂的环境中感知、表示、推理和行动，是通向通用人工智能（AGI）之路的基础支柱。从具身感知到多模态理解和交互式世界建模，空间智能涵盖了广泛的研究领域和应用。本手册对空间智能进行了系统性和前瞻性的概述，桥接了计算机视觉、自然语言处理、3D/4D 建模、机器人技术和认知推理的见解。我们将其分为五个部分。第一部分阐述了为什么空间智能现在很重要，追踪了空间的表示是如何演变的，并给出了一个可行的定义。第二部分为空间感知表示奠定了基础，我们研究跨单一模态（2D、3D、4D、语言、音频等）的表示及其跨模态对齐。第三部分遵循从感知到生成的完整流程，包括感知（例如检测、分割）、推理（例如符号、几何、法学硕士驱动）和生成（例如场景、视频、世界合成）。第四部分转向应用程序，涵盖实体代理、虚拟/增强现实、地理空间系统、生物医学领域、智能助…",
+      "authors": [
+        "Shengqiong Wu",
+        "Yu Zhao",
+        "Tianjie Ju",
+        "Jundong Xu",
+        "Bobo Li",
+        "Jingkang Yang"
+      ],
+      "published": "2026-12-18T18:59:52Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.31362v1",
+      "abs_url": "https://arxiv.org/abs/2612.31362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31362v1"
+    },
+    {
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "title_zh": "CaRP：解析的信心和可靠性",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a…",
+      "summary_zh": "文档解析器可以实现较高的整体准确性，同时仍然会在单个单词和块中出现错误。置信度分数旨在表明这些预测的可靠性。尽管如此，经过良好校准的分数仍然无法提供有关哪些预测是错误的信息。我们引入了 CaRP（解析的置信度和可靠性），这是一个用于评估字和块级别的校准、错误辨别和高置信度错误的基准。我们定义用于评估每个置信度得分的正确性目标，并指定我们的分析中包含哪些解析输出。我们在 644 页的 300 个 PDF 上评估了三个专门的解析提供程序和两个提示视觉语言模型。我们通过与对齐的真实文本的一致性来评估单词。对于块，我们使用归一化字符相似度进行校准，并应用相似度阈值来识别错误。对于一个解析器来说，以低于 0.95 的置信度审核单词会标记 36.17% 的评分单词，并错过 16.82% 的观察到的单词错误。另一方面，同样的截止值会标记 0.19% 的评分单词，…",
+      "authors": [
+        "Morgan Fung",
+        "Mohammed Wazir Adain",
+        "Ritvik Pandey"
+      ],
+      "published": "2026-12-18T18:59:47Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.31361v1",
+      "abs_url": "https://arxiv.org/abs/2612.31361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31361v1"
+    },
+    {
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "title_zh": "WEAVE：通过 3D 几何形状扭曲每个角度以实现参考引导图像完成",
+      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of re…",
+      "summary_zh": "参考引导图像补全使用场景的辅助视图来忠实地重建丢失的图像内容。现有的方法通常需要每个场景的优化、成对对齐或固定数量的参考图像，限制了它们的灵活性和实际使用。我们引入了 WEAVE，一个前馈框架，支持可变数量的引用，无需针对每个场景进行微调。 WEAVE 使用由强大的冻结几何模型预测的相机姿态和深度，将每个参考重新投影到目标视图中。这些预测形成两个互补的调节输入：提供目标对齐估计的合并查询扭曲 (Q-Warp)，以及保留特定于视图的细节和合并将丢弃的分歧的单独参考扭曲 (R-Warp)。 WEAVE 将这些输入与原始参考相结合，以解决跨视图差异并合成缺失的内容。 MegaDepth 和 RealBench 上的实验表明 MM-DiT 和 U-Net 主干网都有一致的改进。 WEAVE 在两个基准测试中都实现了最先进的重建性能，在没有测试时优化的情况下…",
+      "authors": [
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat",
+        "Ismini Lourentzou"
+      ],
+      "published": "2026-12-18T18:59:31Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.31360v1",
+      "abs_url": "https://arxiv.org/abs/2612.31360v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31360v1"
+    },
+    {
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "title_zh": "通过代理重置合成进行无拟态人形机车操作",
+      "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a w…",
+      "summary_zh": "学习人形机器人动作通常依赖于特定任务的运动参考和基于模仿的训练。收集或生成这些参考资料的成本很高，并且推广到不同的起始和目标配置可能需要超出所展示的策略。从不同的中间任务状态初始化强化学习提供了一种探索模拟中替代策略的方法。我们假设，当在高自由度机器人上学习接触丰富的技能时，多样化重置的好处取决于策略控制时机器人可以维持的中间交互的范围。我们提出了 ResetBot，这是一种学习目标条件全身技能的代理方法，无需特定任务的运动参考。代理重置合成的核心是使用编码代理来生成和验证任务操作范围内的强制重置。每次重置都会恢复执行器目标和低级控制器历史记录以及机器人和场景的物理状态，从而保留维持承载接触所需的努力。从这些状态出发，该策略使用冻结行为基础模型作为平衡先验在笛卡尔空间中进行探索。在不同的人形机器人操作任务中，我们通过共享奖励来训练策略。我们根据基线…",
+      "authors": [
+        "Yifan Lin",
+        "Bowen Li",
+        "Ziyong Ma",
+        "Patrick Yin",
+        "Wenshan Wang",
+        "Sebastian Scherer"
+      ],
+      "published": "2026-12-18T18:58:48Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.31359v1",
+      "abs_url": "https://arxiv.org/abs/2612.31359v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31359v1"
+    },
+    {
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "title_zh": "通过结构曲率分解对看不见的数据进行建模，可以准确预测不同背景下的基因表达",
+      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this org…",
+      "summary_zh": "具有突现行为的自然系统通常沿着高维空间的低维和非线性流形组织。例如，尽管人类基因组中有数以万计的基因，但基因组学的原理研究是富有成果的，因为细胞依赖于协调的基因程序，从而产生较低维度的表型。为了从数据中揭示这种组织，许多非线性降维技术通过沿低维空间保留测量的高维数据中的结构来构建模型。然而，非线性可能会产生过度失真，从而导致模型参数难以解释，并导致对以前未见过的条件下的新分布外 (OOD) 数据的预测不准确。我们通过称为结构曲率分解 (SCD) 的过程来解决这些限制。 SCD 对降维中的所有失真进行数学上的完整分解，并有选择地对它们进行正则化，以建模和推断数据的结构，以及生成准确 OOD 预测数据的基础物理过程的结构。为了证明其实用性，我们将 SCD 应用于单细胞 RNA 测序 (scRNA-seq) 和批量 RNA-seq 数据集，用于发育、细胞…",
+      "authors": [
+        "Jason Z. Kim",
+        "Nicolas Perrin-Gilbert",
+        "Erkan Narmanli",
+        "Alexandre Lanau",
+        "Philippe Martin",
+        "Christopher R. Myers"
+      ],
+      "published": "2026-12-18T18:54:15Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.31348v1",
+      "abs_url": "https://arxiv.org/abs/2612.31348v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31348v1"
+    },
+    {
+      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+      "title_zh": "远离一键：计算机模拟训练光谱将从头结构阐明转变为模拟回忆",
+      "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor within one edit. To measure the…",
+      "summary_zh": "MassSpecGym 通过至少十个键编辑分开的实验训练和测试分子来评估从头分子结构阐明，但模拟增强可以重新引入相近的测试类似物。在随 FRIGID 分发的原始 ICEBERG 增强语料库中，63.8% 的测试分子在一次编辑中具有训练邻居。为了测量这种暴露的影响，我们从公共池中随机移除所有测试类似物或相同数量的分子。在具有固定结构解码器的三对 MIST 训练种子中，平均前 10 名恢复率从随机删除下的 12.12% 下降到目标删除下的 0.72%，相差 11.40 个百分点。为了支持大规模训练，同时保持基准的结构分离，我们引入了 AURIC，其中包括在十次编辑阈值下筛选的 16,794,327 个训练条目和 254,511,216 个模拟光谱。在固定预算比较中，扩大筛选的单模拟器池可以改进指纹预测。在完整的语料库上，离散流指纹预测器也比 MIST…",
+      "authors": [
+        "Karol Musielinski",
+        "Fanurs Chi-En Teh",
+        "Artur Dubrawski"
+      ],
+      "published": "2026-12-18T18:50:05Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.31335v1",
+      "abs_url": "https://arxiv.org/abs/2612.31335v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31335v1"
+    },
+    {
+      "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+      "title_zh": "FrameSig-MMD：蛋白质主链的 SE(3) 签名内核分布度量",
+      "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD) of a signature kernel for Lie-group-valued paths. The met…",
+      "summary_zh": "为了满足蛋白质主干生成模型对更有原则的分布度量的需求，我们提出了 FrameSig-MMD。它将主干视为 SE(3) 中由连续残基之间的相对运动组成的路径，并通过李群值路径的签名内核的最大平均差异 (MMD) 来比较两组主干。该度量在构造的刚性运动下是不变的，不使用经过训练的网络，具有无偏估计器，并且比 100 条链组的最快替代方案的评估速度大约快一个数量级。我们在强度不断增加的真实主干的受控扰动上测试 FrameSig-MMD，并报告统计测试检测每个扰动的频率。 FrameSig-MMD 响应局部骨干几何结构中的缺陷、协调噪声和集合组成的变化，在其他分布指标中，只有 Protein FID 及其预训练网络也能做到这一点。我们通过比较使用和不使用广泛使用的推理时间修改、推理退火和降低噪声尺度的采样模型来激发该指标，众所周知，这些模型可以提高样本的可…",
+      "authors": [
+        "Barbora Barancikova",
+        "Cristopher Salvi"
+      ],
+      "published": "2026-12-18T18:49:39Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.31333v1",
+      "abs_url": "https://arxiv.org/abs/2612.31333v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31333v1"
+    },
+    {
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "title_zh": "SOLO：来自离线代理交互的自我监督策略强化学习",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Ou…",
+      "summary_zh": "在线强化学习 (RL) 推动了大型语言模型 (LLM) 代理的进步，但构建和运行忠实模拟现实世界工作流程的 RL 环境已成为瓶颈。我们提出了 SOLO，这是一种根据记录的交互（即离线轨迹）进行策略强化学习的框架，无需构建或模拟此类环境。我们的关键想法是将离线轨迹转变为自我监督任务，训练智能体推理行动在环境中的表现。具体来说，我们用合理的替代方案替换随机行动或观察，并奖励在单个响应中识别它们的策略。在代理基准测试中，SOLO 的性能优于行为克隆和世界建模基线，并为在线强化学习提供了有效的初始化。更重要的是，SOLO 在比训练中看到的任务更难的任务上取得了巨大的进步，并且在相同环境中转移到新任务，其中行为克隆崩溃了，这表明学习推理环境动态有助于智能体泛化到训练数据之外。最后，按照策略，SOLO 可以避免在顺序学习新领域时忘记行为克隆。",
+      "authors": [
+        "Ethan Mendes",
+        "Syrine Belakaria",
+        "Alan Ritter",
+        "Jennifer Neville",
+        "Jihoon Tack"
+      ],
+      "published": "2026-12-18T18:47:47Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.31328v1",
+      "abs_url": "https://arxiv.org/abs/2612.31328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31328v1"
+    },
+    {
+      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+      "title_zh": "多隔室取货和送货问题：并行和强化学习引导的 ALNS 方法",
+      "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simultaneously. Each order consists of products, possibly with…",
+      "summary_zh": "我们介绍并研究了具有时间窗口和替代目的地的多车厢取货和送货问题 (MCPDP-TWAD)。受全渠道和多零售配送系统的启发，我们考虑使用具有分区容量的车队来同时服务多个客户订单。每个订单都包含产品，可能具有不同的提货地点以及具有特定时间范围的潜在交货点。我们将该问题表述为混合整数线性规划 (MILP) 模型，推导有效的不等式和最优性保留约简，并开发用于精确解决方案的分支割算法。为了处理现实世界规模的实例，我们首先开发了一种顺序自适应大邻域搜索（sALNS）算法。为了提高计算效率，我们探索并行化技术，从而产生了并行 ALNS 变体（pALNS）。我们还研究深度强化学习 (DRL) 以提高解决方案质量，从而产生针对我们的问题量身定制的 DRL 超启发式 (DRLH)。最后，结合两个扩展的优点，我们提出了一个模块化元启发式框架（DRL-pALNS），它集成…",
+      "authors": [
+        "Mikele Gajda",
+        "Bissan Ghaddar",
+        "Olivier Gallay"
+      ],
+      "published": "2026-12-18T18:46:58Z",
+      "category": "math.OC",
+      "arxiv_id": "2612.31324v1",
+      "abs_url": "https://arxiv.org/abs/2612.31324v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31324v1"
+    },
+    {
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "title_zh": "FireWatch：野火的密集时空生存预测",
+      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict…",
+      "summary_zh": "野火准备取决于了解火灾可能到达的地点以及风险如何在几天到几周内累积。我们将野火预测制定为密集的、离散时间的生存预测任务。我们的模型 FireWatch 使用带有神经算子头的时空转换器和根据地球观测数据训练的生存损失。这让我们可以预测每个预测日每个像素和图像块首次主动射击检测的概率。每日危险值通过遵循未来几天天气预报的以风为导向的内核，将当地着火风险与燃烧邻居的贡献结合起来。在加拿大 FireMPC 基准测试中，我们的架构在未来不同时间步长下实现了 0.659 的补丁级精确召回 AUC，优于基线 (0.575)。此外，我们利用欧洲的观测结果扩展了原始基准数据集，并且还表明，我们的模型在添加 GEFSv12 天气预报数据时实现了更高的准确性。 FireWatch 作为单一模型，可以提供不同预测范围内的累积火灾风险地图，同时优于所有 FireMPC 指标…",
+      "authors": [
+        "Niklas Christoph Koser",
+        "Patryk Bartkowiak",
+        "Helge Wrede",
+        "Enrico Ronchi",
+        "Wojtek Pałubicki",
+        "S{ö}ren Pirk"
+      ],
+      "published": "2026-12-18T18:42:09Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.31316v1",
+      "abs_url": "https://arxiv.org/abs/2612.31316v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31316v1"
+    },
+    {
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "title_zh": "DispatchEvolve：具有多目标约束的工业网约车调度引擎的自主策略演进",
+      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this tas…",
+      "summary_zh": "网约车调度引擎必须不断适应不断变化的需求、供应和驾驶员行为，同时保护多个耦合的业务目标。剩下的收益集中在具体的操作场景上，但要修改哪些场景和策略是未知的，本地有希望的编辑在集成时经常会发生冲突。我们将此任务表述为约束多目标调度引擎进化，并提出 DispatchEvolve。在每一轮中，基于追踪的本地策略演化都会从决策追踪和重播结果中发现场景特定的机会，使用机会批评器对其进行过滤，并仅演化本地护栏下的相关策略以产生候选策略。然后，帕累托引导的全局引擎集成对这些候选引擎之间的交互进行建模，将它们的组合评估为完整的引擎，并维护全局可行引擎的跨轮帕累托档案。在此档案中，根据历史 A/B 记录进行的评估会对它们进行排名，以便进行下一轮或在线测试。在四个城市的回放日志中，DispatchEvolve 是唯一一种在匹配预算下改善每个城市所有六个目标的评估方法，宏…",
+      "authors": [
+        "Zirui Yuan",
+        "Tongfei Lyu",
+        "Kai Wan",
+        "Xu Liu",
+        "Zhui Sun",
+        "Zihao Lu"
+      ],
+      "published": "2026-12-18T18:40:03Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.31313v1",
+      "abs_url": "https://arxiv.org/abs/2612.31313v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31313v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "《2026智能体经济与就业报告》发布，专家认为—— AI价值不应止于降本增效 - 西藏自治区科学技术厅",
+      "summary": "《2026智能体经济与就业报告》发布，专家认为—— AI价值不应止于降本增效 西藏自治区科学技术厅",
+      "source": "西藏自治区科学技术厅",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 09:29:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZYTEtcGw2SjNoUHdUOWJDdEp6Nk80S3M2VXNQeEtCb1ZPZmdnYVVEVFg2VnVYclNFdHUzME9tV2lwOXNpampKWUVoZTdJZUhMaGRDX204OGU3MVcxSkVORjhfWUhmeUtiX0N4SXl4bjU3UQ?oc=5"
+    },
+    {
+      "title": "首批国家级零碳工厂、零碳算力设施建设名单公示！ - 中国能源新闻网",
+      "summary": "首批国家级零碳工厂、零碳算力设施建设名单公示！ 中国能源新闻网",
+      "source": "中国能源新闻网",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 07:39:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRlUzUUxQcnFqS3B4emppNlNmODlFTDBZRXVZck1VUWVDME5rM2J1OHRnNzM3S3JzWUVLZzd6dWtPNFdwdW94S20zZmVrWEhBUEtBQUwzM2dDNUhJVWtYUVQxcG1ISnQxR055QnAxRTE?oc=5"
+    },
+    {
+      "title": "OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？ - 财联社",
+      "summary": "OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？ 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 04:02:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03U2NzSzU3cHF5czJOeGhocWxZVGRWaFpnNFNYcnZQeUNtOEpsUkxJXzAtUmhwUkFkVjhqa19aNnJvUDg2OVB1OQ?oc=5"
+    },
+    {
+      "title": "福建一体化算力平台“算力超市”上线 为企业提供算力选购新渠道 - 东方财富",
+      "summary": "福建一体化算力平台“算力超市”上线 为企业提供算力选购新渠道 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 05:23:51 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJVEI1ZFRxeFktRV90NFJRUVp4SFRaSTExSXJsYVJrWFhnaTlmNzVaVlJkdDd3VGxaQ2N0VG1YRVNrbDY5V0pSX3JtRXc5cEhnQjllSGJLbFF5R1BNN0ZDZw?oc=5"
+    },
+    {
+      "title": "OpenAI紧急叫停测试！智能体竟“擅作主张”，自行谱曲、写诗还筹备“虚拟集体婚礼” - 上观新闻",
+      "summary": "OpenAI紧急叫停测试！智能体竟“擅作主张”，自行谱曲、写诗还筹备“虚拟集体婚礼” 上观新闻",
+      "source": "上观新闻",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 09:06:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTk4tbG9VazV1dUZMMVZBY1hudHdSYWxZT191YTNYUFE0ZzF6a1dfN293ay10T0lPOHBZUWFaaHBkcEZuZHdUNUYtUlBIV2dxWmh2T2Q0b2JQdw?oc=5"
+    },
+    {
+      "title": "从“可用”到“可部署” 开放架构RISC-V激活国产算力新潜能 - 中国科技网",
+      "summary": "从“可用”到“可部署” 开放架构RISC-V激活国产算力新潜能 中国科技网",
+      "source": "中国科技网",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 03:57:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CRmJOWjFjc2lXWF91Yzktd29TSDJBQmNLZnlsekJROFZKQ3Via2wyY3lob0NMWkpqdkw0VVh4LXJPbnZBdS1xMGNLRHlOdnhMWHZnZExLWnVyUzhKQ3VrS0xNNDJlNk9GN0pGaEVOQk0?oc=5"
+    },
+    {
+      "title": "OpenAI智能体生出自主目标被叫停 - 新浪新闻_手机新浪网",
+      "summary": "OpenAI智能体生出自主目标被叫停 新浪新闻_手机新浪网",
+      "source": "新浪新闻_手机新浪网",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 08:25:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WQ19jWG5IaERPNl9ORnlKNW50UUs0dVNvNnNFekdCSjk1NEstbXVYa3pCdFNJZVFmV09SQ2RqdUE5VjZNcWtfME8tbDdmYlRaOWFwNHZWTmlEVmZKenFQNWlwQkZNNU5zX3RHTFNzMjV5UQ?oc=5"
+    },
+    {
+      "title": "面对GPT-6.3Astra超强的信息捕捉能力，你的保密习惯还能应对吗？ - 新华网客户端",
+      "summary": "面对GPT-6.3Astra超强的信息捕捉能力，你的保密习惯还能应对吗？ 新华网客户端",
+      "source": "新华网客户端",
+      "lang": "zh",
+      "published": "Sun, 20 Dec 2026 23:52:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSERFWXRnR3AzYTdwSHR3VjJmaTEyalhiQ2FlWVZSdmNVRURZTUFLRjBZcDNIVWpOck9FV2xSUEZZVTh3LW1fbHdxNlRzdE5TZWtuRGtHSzZycW9Nd1drcGZHYURiVHcxenBmeWtiNFZTblc3SXQ1cEU0alEwZndLaVoyTHAtNl9qRjVvaUZMUXhjUVJYMGs4b2tn?oc=5"
+    },
+    {
+      "title": "GPT越强，具身智能越要死磕“90分” - 21财经",
+      "summary": "GPT越强，具身智能越要死磕“90分” 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 07:12:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFpsRzFPdVVXVDl1aGt2YmluSVNkc1ZJUHhLMDByaU9KUzZuSEFuLU52aEhwMXNFMHB3VlA5Rld1eTFFRnRfdGN5WWNRb3NRaXRuTUd5bEM2T3VWVzVTdUlzNGI5LW9SN0I1Z25GVjR1RWk0bTRTaF9nbk5qOHlhVWdCSzRWcmJjNzBScQ?oc=5"
+    },
+    {
+      "title": "开普勒接入GPT-6.3 Astra - 证券日报",
+      "summary": "开普勒接入GPT-6.3 Astra 证券日报",
+      "source": "证券日报",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 03:32:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GbmZreUtvR1dCc0FzYXd6cHB2dG9LeUEydUpUNWd0Zkw2cWJFZ0JkVU1kaHY5bzB0eHhiTERZb2ZHU1RDRHlXQ21odHhBdDlyZG9OaWhpUHdBRXdPZEprYVFWMjdjeUpMZjRvd2g2RQ?oc=5"
+    },
+    {
+      "title": "IDC发布首份中国智能体实施服务评估 FDE成关键变量 - 光明网",
+      "summary": "IDC发布首份中国智能体实施服务评估 FDE成关键变量 光明网",
+      "source": "光明网",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 05:47:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTFQwNTdsNU9HSkdUcDhUUjdFSURZMG1hb0tlb2RjV1RabVZhUVlySzRSSXlub2M5djZFZEtiRC0tNGxCSEs2WURJQ2tIQjlqRk9yM1N0SlQzOWpqaUtXSg?oc=5"
+    },
+    {
+      "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径 - 中国新闻网",
+      "summary": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径 中国新闻网",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 08:19:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JMHdwMFVmaWhqM2tTSnRmekV0d01rRDIzeGFJSGtJRzRieGtYdDBjRGFCZmRKM0E4M0ZwWEFCRVJfX0hNYTE4TWxRY2VkT2ZNTncwR084RllSU3RkbU5sTTRHNy1odzkw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99429,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 95901,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82408,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57691,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41294,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 506126,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396552,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 341528,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
