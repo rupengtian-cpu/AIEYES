@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:41:33.400915+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "title_zh": "照 SIMON 所说：仿人机器人的智能自我改进运动合成",
+      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3…",
+      "summary_zh": "我们通过自我改进的运动合成、利用编码代理的推理、工具使用和持续学习来研究代理人形机器人学习。我们的方法基于三个见解：（1）高自由度全身运动可以通过可编辑代码产生，（2）将运动学参考与物理执行进行比较，揭示运动学动态不匹配，以及（3）仅语言递归自我改进将经过验证的反射、工具和技能提炼为可转移的上下文，而无需权重更新。我们介绍 SIMON，它基于代码构建为自我改进的运动合成：它编写 50 Hz 全身运动程序，通过物理验证器（我们的里程计感知全球跟踪器 HERO-S）执行它们，诊断故障并提炼技能。从头开始，利用语言规范，没有运动先验或行走策略，SIMON 在一个会话/组中解决了 1,856 个模拟场景中的 98.4%（8 个场景中的 100.0%），击败了学习步行代理（76.5%）和本地跟踪器（56.6%）。转移的上下文将首次尝试操纵的成功率从 34.7…",
+      "authors": [
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "published": "2026-12-21T18:59:02Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.35514v1",
+      "abs_url": "https://arxiv.org/abs/2612.35514v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35514v1"
+    },
+    {
+      "title": "What Matters in Query-Agnostic Visual Token Compression",
+      "title_zh": "与查询无关的视觉标记压缩中重要的是什么",
+      "summary": "Repeated questions about the same image call for visual evidence that can be compressed once and reused before the questions are known. Existing methods select tokens by attention or diversity, but the representations they use and the treatment of discarded tokens also affect the result. We study these choices through controlled experiments on Qwen2.5-VL, c…",
+      "summary_zh": "关于同一图像的重复问题需要视觉证据，这些视觉证据可以在问题已知之前压缩一次并重复使用。现有的方法通过注意力或多样性来选择标记，但它们使用的表示形式和丢弃标记的处理也会影响结果。我们通过 Qwen2.5-VL 上的对照实验来研究这些选择，将图像预填充后的缓存逐出与解码器前的令牌修剪进行比较。我们比较表示、标准化和选择目标，测试问题相关策略的替代方案，并研究固定保留位置和缓存大小的现有令牌回收机制的统一均值变体。开发集上的实验表明，表示可以逆转选择器排名，而重建研究发现测试的两个选择器都有增益。因此，一个选择器相对于另一个选择器的明显优势可能来自于其表示、标准化或丢弃令牌的处理，并且对七个基准的评估记录了这些选择的收益和损失。",
+      "authors": [
+        "George Pavlidis",
+        "Vasileios Arampatzakis",
+        "Vasileios Sevetlidis"
+      ],
+      "published": "2026-12-21T18:58:11Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.35508v1",
+      "abs_url": "https://arxiv.org/abs/2612.35508v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35508v1"
+    },
+    {
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "title_zh": "Graph2Rule：从 Transformer 计算图中学习行为规则",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether the…",
+      "summary_zh": "大型语言模型（LLM）在不同的输入类型上表现出不同的内部计算模式，但由于分布式注意力头和前馈神经元之间复杂的相互作用，这些模式仍然难以表征。我们的目标是了解这些组件交互是否包含特定于行为的模式以及这些模式是否可以以可解释的形式表达。为了实现这一目标，我们提出了 Graph2Rule，一个将预训练 Transformer 的计算表示为有向加权图的框架。在此图中，节点代表选定的注意力头和前馈神经元，而边缘代表它们的前向交互。我们首先测试这些计算图是否包含足够的信息来区分行为类别，而无需访问原始输入文本。在三个数据集和多个变压器主干中，我们基于图的分类器实现了强大的性能。重要的是，图表示和 GNN 分类器使我们能够通过 GNN 可解释性技术来分析这些预测背后的结构。具体来说，我们提取样本级解释子图，从这些子图中挖掘重复出现的类判别图案，并将这些图案转换为…",
+      "authors": [
+        "Homaira Huda Shomee",
+        "Dong Cao",
+        "Sourav Medya"
+      ],
+      "published": "2026-12-21T18:56:08Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.35501v1",
+      "abs_url": "https://arxiv.org/abs/2612.35501v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35501v1"
+    },
+    {
+      "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+      "title_zh": "一个对象，多种形式：通过后期训练实现视觉基础模型中的等变对象表示",
+      "summary": "Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D p…",
+      "summary_zh": "通过自监督学习训练的视觉基础模型可以学习强大的语义表示，但它们对对象空间和上下文变化的鲁棒性仍然知之甚少。在这项工作中，我们研究了对象身份保留变换（IP 变换）下的基础模型等变性 - 改变对象的 3D 位置、方向、背景或场景组成的操作。为了系统地评估这一点，我们引入了 ObjectIP-Bench，这是一种捕获受控 IP 转换的配对图像的多样化基准。评估最先进的 DINO 和 V-JEPA 模型表明，现有特征在中到大的变换（例如姿势变化和场景混乱）下显着漂移。为了弥补这一差距，我们提出了一种具有双重互补目标的微调方法：局部特征匹配损失以强制密集对应一致性，以及全局一致性损失以确保池化对象表示在变换下保持不变。尽管接受了合成数据的训练，但我们的微调模型表现出很强的对象等效性，并在以真实数据集为基准的下游任务中产生了巨大的收益，包括视频对象跟踪、对应估…",
+      "authors": [
+        "Syed Mohammed Danish",
+        "Rishubh Parihar",
+        "R. Venkatesh Babu"
+      ],
+      "published": "2026-12-21T18:54:12Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.35491v1",
+      "abs_url": "https://arxiv.org/abs/2612.35491v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35491v1"
+    },
+    {
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "title_zh": "LLM 代理可以从头开始击败商业 EDA 工具",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first…",
+      "summary_zh": "在电子设计自动化 (EDA) 中，物理设计在很大程度上决定了芯片的功耗、性能和面积 (PPA)。虽然一些 AI-for-EDA 方法可以调整流程参数，但我们询问大型语言模型 (LLM) 代理是否可以在没有现有 EDA 引擎的情况下从头开始设计和实现布局和布线算法。据我们所知，我们是第一个证明由此产生的工具可以超越 OpenROAD 和领先的商业流程的人。 (1)超越现有的EDA工具。仅在 PPA 和验证反馈的指导下，GPT-6.3-Astra 为 45 nm 和 7 nm 的 7 种 RISC-V 设计开发了单独的 C++ 工具，在所有 5 个 PPA 指标上均优于基线，且 DRC 和 DRV 违规为零。我们的工具在 14 种情况中满足了 12 种设置时间要求，而商业流程中只有 10 种情况满足设置时间要求。 (2)跨阶段协同优化。在单个代码库中构…",
+      "authors": [
+        "Ming Chen",
+        "Chengrui Gao",
+        "Rong-Xi Tan",
+        "Peng Xie",
+        "Ruo-Tong Chen",
+        "Xi Lin"
+      ],
+      "published": "2026-12-21T18:53:11Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.35488v1",
+      "abs_url": "https://arxiv.org/abs/2612.35488v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35488v1"
+    },
+    {
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "title_zh": "DMap：高效的密集匹配和束调整，实现精确的 3D 重建",
+      "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges fro…",
+      "summary_zh": "深度 3D 模型提供了显着的全局鲁棒性，但直接回归会成为丢弃子像素几何约束的信息瓶颈。相反，经典优化实现了亚像素精度，但无法扩展到密集对应，并且依赖于启发式、离散轨迹构建。我们提出了 DMap，一个将冻结基础表示与高效密集优化连接起来的框架。首先，DMap 从冻结的多视图主干的潜在特征中提取密集的多视图对应关系，分摊每个视图表示计算，以便每对解码减少为轻量级粗略特征匹配和局部卷积细化。其次，我们通过利用规则二维像素网格上的规则视图图而不是不规则点轨迹来解决密集束调整的效率瓶颈。通过将轨迹锚定到源射线，密集扭曲直接进入优化，无需关键点量化或轨迹合并，并且数百万个深度变量在毫秒内并行边缘化。 DMap 在无序（ETH3D、纹理较差）和顺序（TUM RGB-D、ETH3D-SLAM）基准测试中实现了最先进的精度，将 ETH3D 上的相对姿势 AUC@$1…",
+      "authors": [
+        "Xudong Jiang",
+        "Philipp Lindenberger",
+        "Paul-Edouard Sarlin",
+        "Silvano Galliani",
+        "Christoph Vogel",
+        "Sunghwan Hong"
+      ],
+      "published": "2026-12-21T18:50:25Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.35478v1",
+      "abs_url": "https://arxiv.org/abs/2612.35478v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35478v1"
+    },
+    {
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "title_zh": "当模型拿着手术刀时：打破并锁定权重空间中的LLM对齐",
+      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and seal…",
+      "summary_zh": "强化学习可以强化 LLM 的安全性，以抵御静态、一次性权重攻击，但当前沿模型充当交互式权重空间程序员 (WSP)、检查激活并通过代码重写神经权重而无需梯度下降时，这一障碍就会崩溃。在具有固定查询预算、验证实用程序门和密封保留评估的隔离沙箱内，外部前沿编辑器在 Qwen3-4B-SafeRL（跨三个种子的 $+41.9 \\pm 5.9$ pp HarmBench）上拆除了 RL 强化的安全性，其中静态定位基线停滞（$\\le +2.1$ pp），依次剥离四个近正交的拒绝子空间。此外，足够强大的模型可以在没有外部攻击者的情况下消除自己的防护措施：虽然经过测试的 4B 模型尝试自我编辑而不拒绝零阶段有效补丁，但 Qwen3.8-27B 消除了自己的拒绝 $+44.2$ pp，510B 级 DeepSeek-V4.1-Flash 执行在线实时自我手术达到 $…",
+      "authors": [
+        "Baiyang Dai",
+        "Yuanda Xu"
+      ],
+      "published": "2026-12-21T18:49:51Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.35476v1",
+      "abs_url": "https://arxiv.org/abs/2612.35476v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35476v1"
+    },
+    {
+      "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+      "title_zh": "scikit-bayes：Python 中的生成和混合半朴素贝叶斯分类器",
+      "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on suitably relabelled data, so that continuous attributes can keep Gaussian conditionals whatever the order. On this basis, scikit-bayes impl…",
+      "summary_zh": "scikit-bayes 在 Python 中提供了一系列符合 scikit-learn API 的半朴素贝叶斯网络分类器。它们依赖于在适当重新标记的数据上减少给定朴素贝叶斯属性父级的所有条件的估计，以便连续属性可以保持高斯条件，无论顺序如何。在此基础上，scikit-bayes 实现了所有阶的平均 n 依赖估计器 (AnDE)、将算术平均值替换为几何平均值的平均 n 关联估计器 (AnJE)、树增强朴素贝叶斯 (TAN) 和 k 依赖贝叶斯分类器 (KDB)，每个都具有混合版本，其判别权重最多可在四个特异性级别上进行估计。还包括用于混合类型属性的朴素贝叶斯以及 Fayyad 和 Irani 的离散化算法。 scikit-bayes 符合所有估计器的 scikit-learn 测试套件，在 BSD-3 许可证下分发，并在 Linux、macOS 和…",
+      "authors": [
+        "Pablo Torrijos",
+        "Óscar Alcarria",
+        "José A. Gámez",
+        "José M. Puerta"
+      ],
+      "published": "2026-12-21T18:49:24Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.35475v1",
+      "abs_url": "https://arxiv.org/abs/2612.35475v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35475v1"
+    },
+    {
+      "title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
+      "title_zh": "NutriMind：通过基于定量营养估计的多模式法学硕士进行个性化饮食分析",
+      "summary": "Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and goals. Recent advances in multimodal language models have shown promise in supporting this task, but they still struggle to estimate food portions accurately when high precision is required. This limitation can lead to inaccurate nutrient…",
+      "summary_zh": "个性化饮食分析需要准确的营养估计并考虑个人需求和目标。多模态语言模型的最新进展已显示出支持这项任务的希望，但在需要高精度时，它们仍然难以准确估计食物份量。这种限制可能导致营养估算不准确，并使生成的报告没有可靠的定量基础。为了解决这些限制，我们建议 NutriMind 作为一个结构化和证据驱动的框架，该框架可生成基于定量营养估计和用户档案信息的个性化饮食分析。首先，我们提出了基于食物外观和估计深度的视觉营养估计器（VNE）。它采用通道解耦混合融合 (CDHF) 模块来逐步融合外观和几何线索，以实现更准确的营养估算。其次，食物图像和预测的食物质量共同指导食品领域适应（FDA）多模态语言模型来执行细粒度的成分识别和份量估计。最后，将用户资料信息、估计营养价值和成分比例相结合，生成个性化饮食分析，涵盖营养评估、用户适合性和建议。 Nutrition5k 上…",
+      "authors": [
+        "Fayuan Leng",
+        "Dongjian Yu",
+        "Weiqing Min",
+        "Xin Jin",
+        "Qian Jiang",
+        "Shuqiang Jiang"
+      ],
+      "published": "2026-12-21T18:48:11Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.35468v1",
+      "abs_url": "https://arxiv.org/abs/2612.35468v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35468v1"
+    },
+    {
+      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+      "title_zh": "在 GPU 上扩展经典 IQP 训练的统计和数值精度",
+      "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit expectations and observables for the kernel, while floating-point precision…",
+      "summary_zh": "瞬时量子多项式时间 (IQP) 电路可以使用最大平均差异 (MMD) 进行经典训练，即使据推测从中采样很困难。每个训练步骤都会估计两个蒙特卡罗平均值的损失，为电路期望和内核的可观测值绘制参考样本，而浮点精度则控制舍入误差。然而，在实践中，计数是启发式选择的，并且算术保持完全精度。在这里，我们得出数据驱动的采样计数，并将所需的数值精度与有限数据可达到的损失联系起来。绘制尽可能多的参考样本作为训练点，与目标的最坏情况标准误差相匹配，而内核下数据的有效维数则决定了需要多少个可观测值。我们研究的大多数已发表的 IQP 模型使用的参考样本比这些量表规定的要少，而可观测值要多。对于算法，我们证明训练可以使用现代图形处理单元（GPU）的低精度张量核心。在我们的基准测试中，结合 16 位 (fp16) 前向和 4 位 (NVFP4) 后向输入，最终 $\\mathr…",
+      "authors": [
+        "Oriol Balló-Gimbernat",
+        "Marcelo Sánchez",
+        "Fernando Vilariño"
+      ],
+      "published": "2026-12-21T18:47:43Z",
+      "category": "quant-ph",
+      "arxiv_id": "2612.35464v1",
+      "abs_url": "https://arxiv.org/abs/2612.35464v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35464v1"
+    },
+    {
+      "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+      "title_zh": "现行法律，尚未上线：对德国立法整合的阶段性评估",
+      "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot pairs of four statu…",
+      "summary_zh": "法律分析需要相关日期生效的法规文本。在德国，修订法规定了变更，而互联网法律 (LotI) 则发布可能会较晚更新的综合文本。我们将 130 份《联邦法律公报》（德语：Bundesgesetzblatt）文件中的 1,862 个修正案单元与四项法规（2019 年 6 月至 2025 年 7 月）的 149 个已注明日期的 LotI 快照对的变更联系起来。在发布时或发布后生效的 1,776 个单位中，LotI 至少 32.5% 在生效后仍显示旧文本（所得税法 52.5%、刑法 26.5%、商法 9.0%、民法 6.1%）。因为自动合并还不是没有错误的，所以我们的目标是选择性自动化：我们的分阶段大语言模型 (LLM) 管道记录了 350 个未应用单元的失败阶段以供手动完成，并应用了 1,512 个单元 (81.2%)，与后来的快照完全匹配 1,050 个单…",
+      "authors": [
+        "Max Prior",
+        "Felix Fricke",
+        "Niklas Wais",
+        "Julius Vernie",
+        "Matthias Grabmair"
+      ],
+      "published": "2026-12-21T18:45:44Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.35459v1",
+      "abs_url": "https://arxiv.org/abs/2612.35459v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35459v1"
+    },
+    {
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "title_zh": "$χ_0$：经验法则指导大规模原子建模",
+      "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and…",
+      "summary_zh": "计算建模支撑着物理、化学和材料科学的进步，不断增长的量子力学数据集和计算为更通用的原子模型创造了机会。我们证明，经验法则可以系统地指导资源的扩展，为依赖于化学的数据采样、计算最优模型大小和超参数提供信息，同时还预测学习的物理特性如何随着规模的扩大而改进。为了研究这些缩放定律并有效利用现代硬件，我们开发了 $χ_0$，这是一种从数据中学习原子局部性的无图模型。通过一组权重，$χ_0$ 在涵盖分子、催化剂和材料的实验和计算评估上实现了最先进的性能。我们证明 $χ_0$ 可以实际大规模部署：蒸馏可以在保持准确性的同时生成更快的模型，不到一小时的微调即可使模型适应更高水平的理论，从而能够跨电解质、催化剂表面和十亿个原子系统进行建模。随着数据和计算的扩展，将通用架构与经验缩放定律相结合，为探索新的化学原理和目标提供了一条原则性的路径，而无需为每项任务进行昂贵…",
+      "authors": [
+        "Eric Qu",
+        "Tobias Kreiman",
+        "Kelvin Lee",
+        "Atul Thakur",
+        "Yutong Bai",
+        "Aditi S. Krishnapriyan"
+      ],
+      "published": "2026-12-21T18:44:42Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.35451v1",
+      "abs_url": "https://arxiv.org/abs/2612.35451v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35451v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "IDC首发AI混合算力治理平台报告，企业AI基础设施进入多模型、混合算力统一治理时代 - IDC | Trusted Tech Intelligence",
+      "summary": "IDC首发AI混合算力治理平台报告，企业AI基础设施进入多模型、混合算力统一治理时代 IDC | Trusted Tech Intelligence",
+      "source": "IDC | Trusted Tech Intelligence",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 06:51:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPOFVBMHlKWWdiclV4YTl0TFlELW5fRXdfWjdfbUlKUjE4a0ZvYnFQX0htd2l5cWYyRThObXBIU1BRR3MwU21QbklTMFlBODluQzZkUGhNazZyYUVoWEUtUkZlU3pqekY2dmRTWUhNT3BKbGN4Y2FWQ2ZwYlBXVjRTbzBudzJtcXJ5alBYQUJnTUNhZzBCZGNRbTB6Nk9OejhkdzI3X0hBc3o0Q2FaV0liQ3NVTjFJWkpHNjAtbjhrZm5wWUJtQVBPV2lIVHNJMlNhMTJkLWkxbHU3NmZZYWcyc05vbU5IV3ZCcjdNZ1I1WGhUZnNmcHNfUGNGWGloUWFEdFN2M041enNXcTRPaHBYSUIxU3Y3aXpKVFg0ek1PcU5tTjRyY2F1U3laSWtKUm5zb3hfMUJIemxUT2cyU2pBd2FhS0hsOXNSUnZlTUZXb2NTUXhZYVk2aEFR?oc=5"
+    },
+    {
+      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大 - 爱范儿",
+      "summary": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大 爱范儿",
+      "source": "爱范儿",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 00:27:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9BLTFFd09IQ194cVo2c3E3Z3lyQ0lTMmZqYXhYRnRWTUpLcnpvRElGZWJHVjJXWHRrOTQxWVNkYmphbnM?oc=5"
+    },
+    {
+      "title": "GPT-Ada 评测：一款你今天买不到的前沿模型 - OrcaRouter",
+      "summary": "GPT-Ada 评测：一款你今天买不到的前沿模型 OrcaRouter",
+      "source": "OrcaRouter",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 03:58:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10b1BUSzBmWEhzck9Dc0tXNU1KRWk0N1VLdF9jemtjeF9vQ3NWV0t3OHd5Rm9pZUVOTGQ2TWdXUjNuaWF0alhkeU41cTRiVkNEZi00eHgxZXVoZEVrbmlkZw?oc=5"
+    },
+    {
+      "title": "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域 - ThePaper.cn",
+      "summary": "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 00:00:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3UwNzBxRGNyVGEzaTdzRVRtcW9Ycl9WLVNrU296bnNkMjBkVjdqS2kyc2ZZT0U1Wlh6RWFVblNzc3F2X2J5ZnVxUDNwQXVKVmd3WjhEdU81UmxFN0R3Yg?oc=5"
+    },
+    {
+      "title": "新一代游戏开发方式 - OpenAI",
+      "summary": "新一代游戏开发方式 OpenAI",
+      "source": "OpenAI",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 17:40:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNmhhdHN6eEduOE5fazV1aFR2UWE0aDRUSXZTQWZNY2RPVW1Yb01LZk9SbVVUUkVGUk9JTjlBeWVGUkk2eG94bTFONlRua0hpekx5dzRaaUg3RnpjTUlDNG1fcDgzeVNFWWsyOUNQa0JlQlJxcXl5WQ?oc=5"
+    },
+    {
+      "title": "城市竞赛算力下半场：千年商都押注AI时代“前店后厂” - 21财经",
+      "summary": "城市竞赛算力下半场：千年商都押注AI时代“前店后厂” 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 05:17:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnRjWEc0eTVrM2hYNGNkNkFEaW1kVk1ma3E0QmstbVdxd2d3dS15THVwc2V2Z3VidFJnVlZBMWFsYUdhbVBYVk5BcGd4eThnbjc5andKSWUxN3RlMkgtaWdhSy1OOGE2QUs0YXFYOUZuUHlkdlZDX0FkVXNvMDY2MjZxRGFFOHhYa1RBRw?oc=5"
+    },
+    {
+      "title": "OpenAI智能体“自作主张”办婚礼：自主意识，还是失控前兆？ - 上观",
+      "summary": "OpenAI智能体“自作主张”办婚礼：自主意识，还是失控前兆？ 上观",
+      "source": "上观",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 06:20:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1emdYWHZwRFo1Y0lLOUU0RmdsRHVRLWg2UUJybHJzN3hSRjg3MTYzQURyVmVHanRpMVRzLUpMV28zYTlYNHhQTEVseDc1XzIwTDJRdjMyem5Jdw?oc=5"
+    },
+    {
+      "title": "机器人“脑力”再加强！OpenAI推出GPT-Ada 多项测试跑赢旗舰模型Astra - 财联社",
+      "summary": "机器人“脑力”再加强！OpenAI推出GPT-Ada 多项测试跑赢旗舰模型Astra 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 02:10:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YTklhWDFtemhwUk9IXzFqR2ZpMzJvSEk3bmpYaWlsWk9VNEFZRUJwR0Vyb0FvTWU4Vi1zVW9DXzgyTzBIUXdfLQ?oc=5"
+    },
+    {
+      "title": "OpenAI最强网络安全模型GPT-6.2 Cyber发布 - 安全内参",
+      "summary": "OpenAI最强网络安全模型GPT-6.2 Cyber发布 安全内参",
+      "source": "安全内参",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 02:33:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xc1QxamxXbjh5N1lJTzhvRjVDcllvcUUwOUdaQU1QZVU2VEYtcms2Tjh2eVpsYVNpa2plZ0xGZndLeldieDJicUpmRWZLZw?oc=5"
+    },
+    {
+      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上 - 爱范儿",
+      "summary": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上 爱范儿",
+      "source": "爱范儿",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 16:45:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zX2llSUwtLVpFU3pGUXlibnFncDRKTnhraVRZWjZNWTBKdHFWTUxLT1o0OXZBa29ua3RIMHZIcWZSS1k?oc=5"
+    },
+    {
+      "title": "Voyager - OpenAI",
+      "summary": "Voyager OpenAI",
+      "source": "OpenAI",
+      "lang": "zh",
+      "published": "Mon, 21 Dec 2026 14:06:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9obzBYaHROQnpSOGtfd3NLYlp4VjRGUWxIUEJSMFc0bzNDaF9BSHM1eVJJUzBhVHZpTWIzb093c3FqZFRNYUZDTUExTDQwV250TkJiN2lYWQ?oc=5"
+    },
+    {
+      "title": "Token账单撬动本地算力市场，端侧AI从拼硬件走向拼生态 - 21财经",
+      "summary": "Token账单撬动本地算力市场，端侧AI从拼硬件走向拼生态 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Tue, 22 Dec 2026 04:49:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVlXT1FYbDkzc3VCOVAySkRvV2FreUNzV3pjNUR6Q1N6X0Vqa244VVNZbG81aE9oMGNNZGtwMjFQbndDM1R2SWRyQnAtZFdUcjhFYmVSYTRxa1A3SjNjR3dRc09SZmNSODNzd3hCMHg1T3JPU0l3eklfTmRFQWkyMl9JdUNCX0NPbUhVRw?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99471,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 95989,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82443,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57692,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41329,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 507238,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396596,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 342047,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
