@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:23:14.213918+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+      "title_zh": "",
+      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same l…",
+      "summary_zh": "",
+      "authors": [
+        "Chaohao Yang",
+        "Jin Hong Moon",
+        "Anand Bhattad"
+      ],
+      "published": "2026-12-22T18:59:59Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37755v1",
+      "abs_url": "https://arxiv.org/abs/2612.37755v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37755v1"
+    },
+    {
+      "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+      "title_zh": "",
+      "summary": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to restore the local context that sparse tr…",
+      "summary_zh": "",
+      "authors": [
+        "Zihang Lai",
+        "Tom Monnier",
+        "Andrea Vedaldi"
+      ],
+      "published": "2026-12-22T18:59:56Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37752v1",
+      "abs_url": "https://arxiv.org/abs/2612.37752v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37752v1"
+    },
+    {
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "title_zh": "",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillat…",
+      "summary_zh": "",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou"
+      ],
+      "published": "2026-12-22T18:59:11Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.37744v1",
+      "abs_url": "https://arxiv.org/abs/2612.37744v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37744v1"
+    },
+    {
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "title_zh": "",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined de…",
+      "summary_zh": "",
+      "authors": [
+        "Adnan Faisal",
+        "Shiti Chowdhury",
+        "Ajwad Abrar"
+      ],
+      "published": "2026-12-22T18:57:35Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37735v1",
+      "abs_url": "https://arxiv.org/abs/2612.37735v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37735v1"
+    },
+    {
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "title_zh": "",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 20…",
+      "summary_zh": "",
+      "authors": [
+        "Mona Schirmer",
+        "Edward Eichhorn",
+        "Metod Jazbec",
+        "Eric Nalisnick",
+        "Michael Muthukrishna"
+      ],
+      "published": "2026-12-22T18:55:53Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.37726v1",
+      "abs_url": "https://arxiv.org/abs/2612.37726v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37726v1"
+    },
+    {
+      "title": "CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps",
+      "title_zh": "",
+      "summary": "Video compositing aims to seamlessly integrate foreground (FG) and background (BG) footage captured under different conditions. Achieving realistic composites requires modeling bidirectional FG-BG photometric interactions: the BG lighting determines how different parts of the FG appear, while the FG induces effects such as shadows and reflections on the BG.…",
+      "summary_zh": "",
+      "authors": [
+        "Peiqing Yang",
+        "Yijun Li",
+        "Qing Liu",
+        "Soo Ye Kim",
+        "Tianyu Wang",
+        "Yuqian Zhou"
+      ],
+      "published": "2026-12-22T18:55:27Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37723v1",
+      "abs_url": "https://arxiv.org/abs/2612.37723v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37723v1"
+    },
+    {
+      "title": "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
+      "title_zh": "",
+      "summary": "We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six atte…",
+      "summary_zh": "",
+      "authors": [
+        "Alejandro O. Chara",
+        "Sara E. Purdue",
+        "Elizabeth R. Lucas",
+        "Robert J. Webster",
+        "Lara F. Harvey"
+      ],
+      "published": "2026-12-22T18:55:08Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.37721v1",
+      "abs_url": "https://arxiv.org/abs/2612.37721v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37721v1"
+    },
+    {
+      "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
+      "title_zh": "",
+      "summary": "Recent advances in video world models enable realistic and controllable simulation, yet long-horizon dynamic memory remains challenging when evolving entities leave the field of view and later return. Existing memory metrics can assign similar scores to distinct recovery failures. We introduce a phase-aware evaluation protocol that separately measures entit…",
+      "summary_zh": "",
+      "authors": [
+        "Yansong Zhu",
+        "Shaohao Rui",
+        "Xiaofeng Mao",
+        "Chaoyang Zhang",
+        "Weijie Ma"
+      ],
+      "published": "2026-12-22T18:50:28Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37707v1",
+      "abs_url": "https://arxiv.org/abs/2612.37707v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37707v1"
+    },
+    {
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "title_zh": "",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbound…",
+      "summary_zh": "",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "published": "2026-12-22T18:44:22Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.37697v1",
+      "abs_url": "https://arxiv.org/abs/2612.37697v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37697v1"
+    },
+    {
+      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+      "title_zh": "",
+      "summary": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which…",
+      "summary_zh": "",
+      "authors": [
+        "Hojune Kim",
+        "Vishal Subbiah",
+        "Kota Kondo",
+        "Evonne Johnson",
+        "Timothy Chen",
+        "Mac Schwager"
+      ],
+      "published": "2026-12-22T18:41:48Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.37691v1",
+      "abs_url": "https://arxiv.org/abs/2612.37691v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37691v1"
+    },
+    {
+      "title": "Frontier Models are Strong Closed-Loop Drivers",
+      "title_zh": "",
+      "summary": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific f…",
+      "summary_zh": "",
+      "authors": [
+        "Liangyu Zhong",
+        "Joachim Sicking",
+        "Yi Wang",
+        "Fabian Hueger",
+        "Hanno Gottschalk"
+      ],
+      "published": "2026-12-22T18:39:32Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.37685v1",
+      "abs_url": "https://arxiv.org/abs/2612.37685v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37685v1"
+    },
+    {
+      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "title_zh": "",
+      "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We s…",
+      "summary_zh": "",
+      "authors": [
+        "Çağkan Yapar"
+      ],
+      "published": "2026-12-22T18:38:49Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.37681v1",
+      "abs_url": "https://arxiv.org/abs/2612.37681v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37681v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "浦发银行以全链条金融服务陪伴算力产业成长 - 人民日报",
+      "summary": "浦发银行以全链条金融服务陪伴算力产业成长 人民日报",
+      "source": "人民日报",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 06:40:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55TXBDNmQycWRYNjVkODZqQ2QtSlU1TW5EeU5PbWZlQk96b3dFaHk3UFFuTjczNHRSVGotS0NOSjZteXphdG45MldYajI2dkpYdWZtWGdTZ3oxZF9nS1M0NTR1SUR6LVdVdU9heFZBTGg1WmZqdlF0M1dibVdVTUU?oc=5"
+    },
+    {
+      "title": "中国农业大学农经AI智能体1.0正式发布 探索人工智能赋能农林经济管理学科建设新路径 - 中国农业大学新闻网",
+      "summary": "中国农业大学农经AI智能体1.0正式发布 探索人工智能赋能农林经济管理学科建设新路径 中国农业大学新闻网",
+      "source": "中国农业大学新闻网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 08:49:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zZlVtSHZwWUR6WGlBSU1Uc1VpMDBBQ08wREJkb2toQnNGd0ZobDc0enBFOHRIcXUzMzI0LVNXRXdHSGNMMmc0THp0MGRRZjkwWWRjRzhGdWNoYU1WZk5tRkFTQTF1ek01aHd3bE9XR1RLaVd0YTFZ?oc=5"
+    },
+    {
+      "title": "Long Lake 借助 Agents API，仅用一天就能上线专用智能体 - OpenAI",
+      "summary": "Long Lake 借助 Agents API，仅用一天就能上线专用智能体 OpenAI",
+      "source": "OpenAI",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 05:14:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbU9oWTNrdjJsY0l2T09IOF9VZnprdzU0Nl8tbGUxZmkzc0JpMHhSa2lSZi13MEs2UzZPdEt3dE1PUmtqcmdhclhLR3MyNGNfbno0emVFVnJ4WkRNaFNxZmtFWVloeEdJX0R3SVpkRGM0SDF4MnhId3g4Vk9jZHVlVkNjbw?oc=5"
+    },
+    {
+      "title": "广州构建 “4+4+N” 算力设施体系，2030年智算规模将达70—100万P丨广州为AI立法 - 21财经",
+      "summary": "广州构建 “4+4+N” 算力设施体系，2030年智算规模将达70—100万P丨广州为AI立法 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 07:24:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXBVTDVFNUwzc1k0QWEyN3BybTN6M3pTUlZ1NGJFY0JVYmpiaXlOaHdZb3dpVUY3MDRDcVRjcVN5YkdYYW1GSGxERm5KSHpFcnpQU2E2Y19rN3U5cllVRTVtSWhMRHJ4aWJlQW1hQ3dtLWg1NldPRU5QcGhzcFRHV2Ywd2V3d2JORmRxcQ?oc=5"
+    },
+    {
+      "title": "大模型奔向10万亿参数，“极度紧张”的国产算力顶得住吗？ - 观察者网",
+      "summary": "大模型奔向10万亿参数，“极度紧张”的国产算力顶得住吗？ 观察者网",
+      "source": "观察者网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 02:56:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EUDhYbUZ3RmxoeFFkNHpnN2JEcjBGbjZsYTN0V3dSXzhydGdjMWRUdVNnT1UxTEE5QlF3ZUlYdDRGU0hDQkpqQi1rdUJGWTA5Z040bklMMzcyck56U1JYamlFdEc?oc=5"
+    },
+    {
+      "title": "兰州大学联合南京农业大学发布首个紫花苜蓿智能体“问苜” - 兰州大学新闻网",
+      "summary": "兰州大学联合南京农业大学发布首个紫花苜蓿智能体“问苜” 兰州大学新闻网",
+      "source": "兰州大学新闻网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 04:22:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SYmgxNS01emNTUm9nZnBmaE1jZVJMUzRNck9lUTJXWTF0Y1pkWjIzZnphclNRT2J5UFlGbUwwVktXWVViRTFrNlpMZnJ6NUpqWm5jQ2lyRkU?oc=5"
+    },
+    {
+      "title": "智能体越能干，越需管得好 - 中国新闻网",
+      "summary": "智能体越能干，越需管得好 中国新闻网",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 02:48:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STUpOQmtRM1NudWR1dHVDQ1Y3dVdqeVVPbnJDTXF3bnRyU2lDZm5PWlo1LTdneldPV1lMSHVDSlhxcE5TUHJPNzhDRHl4cC1tSDhQRThGWjhoNFFBZlVVTVlTb2tNUXFf?oc=5"
+    },
+    {
+      "title": "河北电力算力产业向新提质 - 瞭望周刊",
+      "summary": "河北电力算力产业向新提质 瞭望周刊",
+      "source": "瞭望周刊",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 01:40:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1S3hQOU5NbjNOYzhjY0cxNy1WcGU2MGpIS2RlTlR0U3U2WHVES2cwSmlQbmFveXdrbThCN0YwMTlUSlB2UDZkT0V5ZGNjTzRleDYxM0prSFRsNzV5WF9ac3BkRlNHMW1ITjU2cDNuWUk0Z2llRW02Qm96TTQ?oc=5"
+    },
+    {
+      "title": "GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看 - 36Kr",
+      "summary": "GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看 36Kr",
+      "source": "36Kr",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 08:58:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kX1lKa180QXpBYVNTUUl1TERXMW5mZHRhT2NmOFo1ZnQ1ZEpIVGlPNlg2U09tRktQLUdoV1hwbmRsdUpBOGRMOElzaHA2emVP?oc=5"
+    },
+    {
+      "title": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” - 武汉市人民政府",
+      "summary": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” 武汉市人民政府",
+      "source": "武汉市人民政府",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 00:49:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aM2xnTkJrazRCRWxiY2txZWhQakJRR0w4d1I4TGhteV9mSk1wcElFY1NveHdBT0NnRDFoSUd2eVJtVFJHeDlDR3RGR2t5UGxnME9ZcmpqNjFvZ2xnREJ6bjFjUXYzZjBVQW8zTTZkVWw?oc=5"
+    },
+    {
+      "title": "“智能体元年”叠加“终端AI原生”，中国互联网进入“智能经济”新周期_中国经济网——国家经济门户 - 中国经济网",
+      "summary": "“智能体元年”叠加“终端AI原生”，中国互联网进入“智能经济”新周期_中国经济网——国家经济门户 中国经济网",
+      "source": "中国经济网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 03:21:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94UnJPdkZZMFBDeUNoekVYb20zb05yZnFncjNHUVlFOUJQb0pRWjR0cGY5eGNDWHNRdFRWTDlwbmhOZFkyN2dvdUZ4WnVmLTdFNXFDU1BnWmdzY09OLTNsMng4STR5VHJZaURrTzVGdUJZRVJKbG9v?oc=5"
+    },
+    {
+      "title": "一体两翼，多智协同：广州市规划智能体的应用探索 - 21财经",
+      "summary": "一体两翼，多智协同：广州市规划智能体的应用探索 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 04:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0trQlpwS1Z5QzZsSUVaQlBXNkt0TmVDN3NWb2ZTQVdHeHVDb0ZSb3lZeFlNNlJhREUwZUNiUGhHUW5LREhoSEd4VU1RZHF0NE9VeENwMmR5UUJnSU9LNk5fdnhzVjBQUU5jMEt5UEdPZmpaTUFIX0NIdXdpM3k4cHBuRER4UEh5VGN4cg?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99511,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 96065,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82495,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57692,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41361,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 508330,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396646,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 342584,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
