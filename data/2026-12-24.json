@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:39:19.610059+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "title_zh": "",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still f…",
+      "summary_zh": "",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "published": "2026-12-23T18:59:52Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.39768v1",
+      "abs_url": "https://arxiv.org/abs/2612.39768v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39768v1"
+    },
+    {
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "title_zh": "",
+      "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips,…",
+      "summary_zh": "",
+      "authors": [
+        "Junchao Huang",
+        "Shengju Qian",
+        "Zixin Zhang",
+        "Zhuoran Zhao",
+        "Guian Fang",
+        "Dongyue Lu"
+      ],
+      "published": "2026-12-23T18:59:41Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.39765v1",
+      "abs_url": "https://arxiv.org/abs/2612.39765v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39765v1"
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "title_zh": "",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website…",
+      "summary_zh": "",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song"
+      ],
+      "published": "2026-12-23T18:59:41Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.39766v1",
+      "abs_url": "https://arxiv.org/abs/2612.39766v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766v1"
+    },
+    {
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "title_zh": "",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We c…",
+      "summary_zh": "",
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "published": "2026-12-23T18:58:02Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.39754v1",
+      "abs_url": "https://arxiv.org/abs/2612.39754v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39754v1"
+    },
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "title_zh": "",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provide…",
+      "summary_zh": "",
+      "authors": [
+        "Kamrul Hasan"
+      ],
+      "published": "2026-12-23T18:54:28Z",
+      "category": "cs.CR",
+      "arxiv_id": "2612.39747v1",
+      "abs_url": "https://arxiv.org/abs/2612.39747v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39747v1"
+    },
+    {
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "title_zh": "",
+      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layo…",
+      "summary_zh": "",
+      "authors": [
+        "Huachen Gao",
+        "Xin Zhang",
+        "Youjia Zhang",
+        "Sibo Wu",
+        "Wending Zhou",
+        "Binbin Liu"
+      ],
+      "published": "2026-12-23T18:52:55Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.39740v1",
+      "abs_url": "https://arxiv.org/abs/2612.39740v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39740v1"
+    },
+    {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "title_zh": "",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every…",
+      "summary_zh": "",
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin",
+        "Yuwei Niu"
+      ],
+      "published": "2026-12-23T18:52:51Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.39739v1",
+      "abs_url": "https://arxiv.org/abs/2612.39739v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39739v1"
+    },
+    {
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "title_zh": "",
+      "summary": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets acro…",
+      "summary_zh": "",
+      "authors": [
+        "Qinfeng Xiao",
+        "Chenhan Jiang",
+        "Wenyi Li",
+        "Xinyuan Zhang",
+        "Bo Yang",
+        "Kit-lun Yick"
+      ],
+      "published": "2026-12-23T18:50:51Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.39734v1",
+      "abs_url": "https://arxiv.org/abs/2612.39734v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39734v1"
+    },
+    {
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "title_zh": "",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundari…",
+      "summary_zh": "",
+      "authors": [
+        "Chihan Cui",
+        "Yang Zhou",
+        "Ming Liu"
+      ],
+      "published": "2026-12-23T18:48:25Z",
+      "category": "cs.DC",
+      "arxiv_id": "2612.39729v1",
+      "abs_url": "https://arxiv.org/abs/2612.39729v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39729v1"
+    },
+    {
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "title_zh": "",
+      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerf…",
+      "summary_zh": "",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "published": "2026-12-23T18:47:43Z",
+      "category": "cs.CE",
+      "arxiv_id": "2612.39727v1",
+      "abs_url": "https://arxiv.org/abs/2612.39727v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39727v1"
+    },
+    {
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "title_zh": "",
+      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candi…",
+      "summary_zh": "",
+      "authors": [
+        "Yosef Sokol"
+      ],
+      "published": "2026-12-23T18:37:52Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.39708v1",
+      "abs_url": "https://arxiv.org/abs/2612.39708v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39708v1"
+    },
+    {
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "title_zh": "",
+      "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target…",
+      "summary_zh": "",
+      "authors": [
+        "Muhammad Fazlur Rahman",
+        "Kemas Zakaria",
+        "Joost Ellerbroek",
+        "Jacco Hoekstra"
+      ],
+      "published": "2026-12-23T18:37:43Z",
+      "category": "eess.SY",
+      "arxiv_id": "2612.39707v1",
+      "abs_url": "https://arxiv.org/abs/2612.39707v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39707v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "太空算力产业图谱在京发布 - 国际科技创新中心",
+      "summary": "太空算力产业图谱在京发布 国际科技创新中心",
+      "source": "国际科技创新中心",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 06:23:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KVm91UmJ6d3JOdkkzWnRwQ2pGU1BFQ1BoY2pSSlJzZ2s5aXhIZVdPbVFhLWNsdVZYd1pTUVVaTHNJOEdOM3YtSlE2a1o0MGFoNFlwSkZ0MmtDRm1qcU5fLUdmWmdzUWVoSlpwQ0RjNnIzbjRHOFhv?oc=5"
+    },
+    {
+      "title": "筑牢人工智能时代的算力底座（议政·委员说AI④） - 人民网",
+      "summary": "筑牢人工智能时代的算力底座（议政·委员说AI④） 人民网",
+      "source": "人民网",
+      "lang": "zh",
+      "published": "Wed, 23 Dec 2026 22:10:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4X3FaTUh2LU9GOV9hYkJsWkdwdjBGMkQ2WGNaSUgwM0Q0M0lxcHNnX2hPTnAyYmlSWnNVZmxrUGhWb1lRNmZzTGxYY3dPTTBOdVhMd3RrUDUzTHoxRkR4MTVFRzJwMXZqa1VJYlFuWHZKQQ?oc=5"
+    },
+    {
+      "title": "智能体落地加速，百度沈抖：2027年一半企业跨过“流程闭环” - 21财经",
+      "summary": "智能体落地加速，百度沈抖：2027年一半企业跨过“流程闭环” 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 08:31:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFowOGNhMUtfY1VJS1NVNXozYW55M1JpU24yRllLdFZVVzR5eGlhR2tJZWZjZG9uVFpBc1hmN3gwUGVXUVhmc2JmZzNZRExZeUZKQkNkaDdXZHUzUjdLRXlGZ0xJZDVPSlliZEJDcHoxM1BMOFRhQmJnNXlGUVI4aHhIOHN0VlFSdGtSZg?oc=5"
+    },
+    {
+      "title": "从芯片流向到算力使用： 美国实体清单新动向与海外IDC合规应对 - Lexology",
+      "summary": "从芯片流向到算力使用： 美国实体清单新动向与海外IDC合规应对 Lexology",
+      "source": "Lexology",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 07:08:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc1hsZS1qaWdWM0VMcTdUYzNoMURvWVVNTXl1dUYyMEtlVU1RRlRiX0lpMkZ5NXNvWTNWS0dBWF85U3hzWS1nMGljWHlRV1JVNUJFdjlLbnUwRy1FV0hBRGRrbWNCWjJnWWVCd3g5cXl6aXZ4cTdQTGtkUFd2Q1NhZGR6c29MdmlBUG04?oc=5"
+    },
+    {
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？ - 爱范儿",
+      "summary": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？ 爱范儿",
+      "source": "爱范儿",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 05:37:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1IVG1aMjRya0NQVnhmRlcyWHZXSFBUdmNnTnc5OWFvblJyWDJXNHdnYy1Fa1Z5bG5ZSTBHNmZKZ2lTSDQ?oc=5"
+    },
+    {
+      "title": "别神化也别矮化，国产算力终归要织自己的网 - 北京日报",
+      "summary": "别神化也别矮化，国产算力终归要织自己的网 北京日报",
+      "source": "北京日报",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 02:04:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlJVTnJDT2FwbHpITm5zZENoNEhyWWpkMUlMenl6NEQwdHJJSEozdkhMd1FONGhhQzlBMGFkOTNxbVZveHA1OWlZTmNrQVRSano1SWJmbXE5R2FPNnNmTkFJNG9nZkRtSEdzMTh4a0txMGc1SUJMRFlyWlhwNFJ1WA?oc=5"
+    },
+    {
+      "title": "致远互联参与华为云北京智能体联合解决方案发布 - 证券日报",
+      "summary": "致远互联参与华为云北京智能体联合解决方案发布 证券日报",
+      "source": "证券日报",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 05:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41S2JEbGZ0NlFYUXpVbUJrTV93MFRNeTk3djNvYXQ5WXFSR0d5QkFidVBNSmpvTmxPemNNaE15eDBuZEhXTTJVZUh0S19hU1E3YXItaWplaVdqZkxQU0g4bnVYTUhCVG9sS3Q4UTdTcw?oc=5"
+    },
+    {
+      "title": "致远互联参与华为云北京智能体联合解决方案发布 以组织AI治理护航智能体落地 - 同花顺财经",
+      "summary": "致远互联参与华为云北京智能体联合解决方案发布 以组织AI治理护航智能体落地 同花顺财经",
+      "source": "同花顺财经",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 04:42:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MLUYyaWU5eUJqYTJnd1JpVGhCMVhUUE1SUHhVdGs5bmIwLVhqQ1UxSFhDMHpEb3hmZ2dpS0FXTjZLUkhLTzBrMGZjNjdUamFyZUY0bXh0VUozaExZNHN6LUZB?oc=5"
+    },
+    {
+      "title": "超级智能的安全持续引发关切 - 美国之音",
+      "summary": "超级智能的安全持续引发关切 美国之音",
+      "source": "美国之音",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hTjFvQ2tTY3d0Vy1qUTd6cXlqSnZxZElBWldlNUZQVzNORVZET08tM2RCVjZfNXFOc2FZcUc0aC10T1JQOW9Nelc0bUdZWEtEanJ4c0ZsOFA1MFRPVjMwTmZtMmptVkhpZEp2WlhBdXdxMmJra3lnY9IBeEFVX3lxTE5hTjFvQ2tTY3d0Vy1qUTd6cXlqSnZxZElBWldlNUZQVzNORVZET08tM2RCVjZfNXFOc2FZcUc0aC10T1JQOW9Nelc0bUdZWEtEanJ4c0ZsOFA1MFRPVjMwTmZtMmptVkhpZEp2WlhBdXdxMmJra3lnYw?oc=5"
+    },
+    {
+      "title": "智能体驶入产业深水区：流程闭环成2027分水岭，组织力决定生产力 - 上观",
+      "summary": "智能体驶入产业深水区：流程闭环成2027分水岭，组织力决定生产力 上观",
+      "source": "上观",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 01:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teUEzZV9ManI2VWVfRXBhS2hIcy1fV1NLM1dQNVF2dTNWN2RDSGxLc0thN1N1cUp5d2NZR19oYzctR0R5d3htSkJ2blBWX0JwaXNHTmM5dlhrdw?oc=5"
+    },
+    {
+      "title": "为AI立法！《广州市人工智能发展促进条例》明年施行 - 广州市人民政府",
+      "summary": "为AI立法！《广州市人工智能发展促进条例》明年施行 广州市人民政府",
+      "source": "广州市人民政府",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 02:09:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ia0ZjT0ZZekFJRVNjd0pZVUI2SGtIUm5WeHBkNmJSZ0h1VWFvR1RqMk9SS01rOUZpV1dvYmJ1eGEzMHZtMjVKdGgtdHdFTUF6alVDSUUyRGFhbmRGUktJNTFCVmExbjZBZlhtUm1rcmFMaHNw?oc=5"
+    },
+    {
+      "title": "从端侧算力到民生场景，国科微AI芯片产业化提速 - 华声在线",
+      "summary": "从端侧算力到民生场景，国科微AI芯片产业化提速 华声在线",
+      "source": "华声在线",
+      "lang": "zh",
+      "published": "Thu, 24 Dec 2026 01:31:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBySHJXYXhvRFlOOGhsWVFUOUlUd2VsTzZRaU02Q3RpOVhnS1g4ZktTS3EwQmRuSGRGUkpweTRnU0pzNXYwRlNuMG00MGNOd19sVVVkNzdfb3ZLdlp0bjUtd09XOA?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99542,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 96118,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82534,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57692,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "Playwright MCP server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41407,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 509356,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 396699,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 343082,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
