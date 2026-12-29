@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:14:18.895685+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "title_zh": "Evo4D：用于视频生成的可见和不可见 4D 世界的代理进化",
+      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progres…",
+      "summary_zh": "摄像机控制的视频生成器仅模拟摄像机所看到的内容。一旦物体或正在进行的动作离开视野，屏幕外的动态就会停止，打破时间和摄像机之间的一致性。我们将这种失败追溯到状态表示：这些模型被动地缓存过去的观察结果，而不是对底层世界进行建模，因此看不见的动态无法连贯地进展。我们提出了 Evo4D，一个代理框架，它明确地将世界表示为 Blender 中可执行的 4D 场景程序。给定第一帧和提示，编码代理会重建可见的 3D 场景，将其扩展到看不见的区域，并通过脚本化的运动和物理模拟随着时间的推移演变其动态。独立的评论代理根据从输入中导出的规则审核构建的场景和运动程序，将失败的路由返回以进行闭环修订。然后，虚拟摄像机将经过验证的 4D 场景沿着目标轨迹渲染为代理视频，现成的视频模型将其转换为具有忠实摄像机控制的逼真镜头。由于每台摄像机都观察一个共享的 4D 世界，因此屏幕…",
+      "authors": [
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen",
+        "Andrew Zisserman",
+        "Chuhan Zhang"
+      ],
+      "published": "2026-12-28T18:59:52Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.45392v1",
+      "abs_url": "https://arxiv.org/abs/2612.45392v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45392v1"
+    },
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "title_zh": "Reelvolve：递归自我进化代码视频代理",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's…",
+      "summary_zh": "代码视频代理使用 3D 程序来舞台场景并渲染指导视频基础模型的代理视频。然而，代码和视频模型之间的协作仍然面临着跟随不足和过度跟随的双重挑战。生成的视频可能会偏离代码中指定的交互时序，同时忠实地再现代理视频的原始外观。这使得手工制定通用策略来决定哪些代码应该显式控制、控制到什么程度以及如何将这些约束传递给视频模型变得困难。因此，我们提出了 Reelvolve，一个递归自进化代码视频代理的框架。 Reelvolve 将代码的作用从表达单个场景的创意意图扩展到支持视频生成和编码跨任务共享的可进化生产策略的受控实验。这使得代码和视频模型之间的控制划分能够随着经验而发展。在分层程序演化空间中，代理使用来自其自身实验的证据来选择其修订的粒度。它可以细化行为指令、开发可重复使用的工具或重组工作流程，以共同改进场景构建和视频调节。通过程序和知识的双重继承，Ree…",
+      "authors": [
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji",
+        "Kaifei Wang",
+        "Xiaodi Li",
+        "Le Wang"
+      ],
+      "published": "2026-12-28T18:59:43Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.45391v1",
+      "abs_url": "https://arxiv.org/abs/2612.45391v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45391v1"
+    },
+    {
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "title_zh": "超越不变性：学习类型化多视图表示",
+      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invari…",
+      "summary_zh": "视觉基础模型为各种视觉任务提供了强大的表示。最近的多视图方法通过强制跨视点的特征不变性来提高其跨视图一致性。然而，这抑制了依赖于视图的几何信息。在这项工作中，我们提出了明确区分不变特征和等变特征的类型化多视图表示。在 DINOv3 的基础上，我们学习根据 $\\mathrm{SO}(3)$ 的不同表示进行变换的标量、向量和张量特征。我们的训练结合了不变特征的密集对应监督和等变特征的基于 Procrustes 的旋转监督。我们评估点对应、语义分割、表面法线预测和主曲率各向异性估计。实验表明，显式建模几何变换属性可以提高 3D 理解，同时保持多视图一致性。",
+      "authors": [
+        "Ashley Leung",
+        "Jerred Chen",
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "published": "2026-12-28T18:59:09Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.45388v1",
+      "abs_url": "https://arxiv.org/abs/2612.45388v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45388v1"
+    },
+    {
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "title_zh": "CodePlot-CoT-R1：通过代码驱动图像思考强化数学视觉推理",
+      "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plo…",
+      "summary_zh": "数学推理通常需要视觉结构，例如辅助线或函数图。纯文本推理无法直接检查这些结构，而在像素空间中生成图像对几何关系的控制有限。我们提出了 CodePlot-CoT-R1，一个将数学推理与可执行绘图代码交织在一起的框架。该模型在继续推导之前会观察每个渲染的图形。我们构建了 Math-VR，这是一个包含 89,075 个不同问题的双语数据集和基准测试，并开发了 MatplotCode 将图表转换为绘图脚本以进行监督微调。监督模型倾向于重现训练示例的绘图习惯，即使图表是不必要的。为了鼓励探索而不影响代码可靠性，我们引入了解耦组相对策略优化。它将单独的梯度权重和正则化强度分配给推理和代码，并使用图形质量和数学正确性来指导代码生成。在 Math-VR 上，总体答案准确率从监督模型的 22.1% 上升到 CodePlot-CoT-R1 的 26.3%。在纯文本子集…",
+      "authors": [
+        "Chengqi Duan",
+        "Kaiyue Sun",
+        "Rongyao Fang",
+        "Ke Wang",
+        "Zhekai Chen",
+        "Ruichuan An"
+      ],
+      "published": "2026-12-28T18:59:05Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.45386v1",
+      "abs_url": "https://arxiv.org/abs/2612.45386v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45386v1"
+    },
+    {
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "title_zh": "LexA：将语言模型适应扩展到 GPU 内存之外",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical pat…",
+      "summary_zh": "参数高效微调 (PEFT) 可以适应预训练的语言模型，但扩展可训练容量通常会增加 GPU 内存成本。我们推出了 LexA，这是一种 CPU 支持的词法适配器，它通过 CPU 驻留嵌入库与紧凑的 GPU 驻留模块相结合来扩展训练后容量。 LexA 从适应语料库中选择信息丰富的词汇模式，并通过上下文相关的门控将其嵌入集成到冻结的主干中。可预测的词法寻址可实现早期预取和细粒度 CPU-GPU 传输，而稀疏访问和延迟优化器更新可通过驻留在 CPU 内存中的嵌入库实现高效训练。在综合传记基准测试中，将词汇库从 4K 条目扩展到 128K 条目可将 QA 准确度从 26.65% 提高到 88.76%，同时将 GPU 驻留适配器参数固定在 1010 万个，优于 BoRA 的 4359 万个参数的 71.81%。 LexA 还改进了 WikiDYK 上的知识获取（…",
+      "authors": [
+        "Woomin Song",
+        "JB Kim",
+        "Daewon Choi",
+        "Saket Dingliwal",
+        "Jinwoo Shin",
+        "Aram Galstyan"
+      ],
+      "published": "2026-12-28T18:59:05Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.45385v1",
+      "abs_url": "https://arxiv.org/abs/2612.45385v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45385v1"
+    },
+    {
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "title_zh": "超越基准分数：微调小语言模型后接受度和正确性的配对审核",
+      "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-…",
+      "summary_zh": "微调可以提高基准分数，同时降低答案准确性：在 GSM8K 上，Gemma 2 2B 的监督微调 (SFT) 将联合成功率（评估者接受并标记为正确的答案的比例）提高了 9.11 个百分点，但将相同问题的提取答案准确性降低了 10.89 个百分点。我们引入了配对接受-正确性审核 (PACA)，它将 SFT 之前和之后的响应配对，并分别跟踪接受和正确性。对三个英语基准测试的 15 个检查点 (270M-8B) 进行审核，其中包含 300 个问题，其中五个检查点包含 600 个问题，我们发现大部分测得的增益是接受度，准确度为 7.84 点，提高了 38.37 点。由于新接受的输出中有部分是错误的，接受的错误增加了23.17个点。净收益还隐藏了以前正确的答案，这些答案变得不正确，并且度量的选择可以改变对 SFT 的判断。当在两个基准上以更长的生成限制重新运行…",
+      "authors": [
+        "Kinga Tshering",
+        "Sumon Das",
+        "Shahriyar Zaman Ridoy",
+        "Md. Samiul Alim",
+        "Azmine Toushik Wasi",
+        "Dong-Kyu Chae"
+      ],
+      "published": "2026-12-28T18:58:01Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.45380v1",
+      "abs_url": "https://arxiv.org/abs/2612.45380v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45380v1"
+    },
+    {
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "title_zh": "跨化学空间的分子动力学与通用哈密顿流图",
+      "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator…",
+      "summary_zh": "机器学习力场（MLFF）大大降低了预测量子力学力的成本，但分子动力学仍然受到连续飞秒积分步骤的需要的限制。在这里，我们表明，用于训练通用 MLFF 的相同静态数据集足以训练可转移的大时间步长分子传播器，而无需生成参考轨迹。我们的方法通过将瞬时力匹配与跨积分时间步长的时间自一致性相结合来学习通用哈密顿流图（UHFM）。经过近四百万个静态结构和量子力学力标签的训练，单个 UHFM 可以泛化分子系统、构象和连续范围的积分时间步长，无需针对每个系统进行微调。在 25fs 的时间步长下，我们的模型紧密再现了传统 MLFF 模拟的构象种群和跃迁统计数据，并且对于 192,000 个原子的系统，其吞吐量比最先进的 MLFF 高 27 倍。相同的 UHFM 模型可以捕获复杂的生物分子过程，包括蛋白质-配体解离。通过改变时间步长，模拟可以自动快进通过亚稳态并减慢速度…",
+      "authors": [
+        "Winfried Ripken",
+        "Michael Plainer",
+        "Gregor Lied",
+        "J. Thorben Frank",
+        "Max Eissler",
+        "Oliver T. Unke"
+      ],
+      "published": "2026-12-28T18:50:34Z",
+      "category": "physics.chem-ph",
+      "arxiv_id": "2612.45361v1",
+      "abs_url": "https://arxiv.org/abs/2612.45361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45361v1"
+    },
+    {
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "title_zh": "MimicDuo：共同设计的可微分物理和策略学习，可在几分钟内实现一般人形运动跟踪",
+      "summary": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the librar…",
+      "summary_zh": "对十万个动作训练一个全身人形跟踪策略涉及两个时间尺度：姿势错误是局部的并且可以纠正，而跌倒通常源于几秒钟前开始的偏航或步态相位漂移。短窗可微分模拟可以提供准确的梯度，但无法看到这种漂移，因此现有方法使用学习的世界模型来筛选库。发现漂移只需要全剪辑前向推出，并且仅纠正短窗口梯度：策略达到的状态，而不是梯度，应该跨越长视野。模拟器必须在相同的动态条件下重复扫描库并通过小内存中的短窗口进行反向传播，因此算法和引擎必须共同设计。我们展示了 MimicDuo，它与 MotrixGrad 共同设计策略优化，MotrixGrad 是一种用于固定刚体拓扑的可微分求解器，并且在没有世界模型的情况下在一个物理模拟中在两个视野上进行训练。在单个 RTX 5090 上，在独立 MuJoCo-Warp 中对所有 129,514 个 BONES-SEED 运动的自碰撞力进行评…",
+      "authors": [
+        "Yufei Jia",
+        "Zhanxiang Cao",
+        "Simiao Wang",
+        "Zifan Wang",
+        "Meng Li",
+        "Heng Zhang"
+      ],
+      "published": "2026-12-28T18:49:14Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.45358v1",
+      "abs_url": "https://arxiv.org/abs/2612.45358v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45358v1"
+    },
+    {
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "title_zh": "RISTO 和日内背景：用于预测限价订单簿中间价格方向的分解订单簿标记化和会话内存",
+      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and…",
+      "summary_zh": "我们研究从限价订单簿 (LOB) 事件预测中间价格方向的两个方面：输入表示和时间建模。我们使用 AAPL、TSLA 和 NVDA 的 94 天 LOBSTER 数据来评估歧视、置信度歧视、校准和推理延迟。为了隔离表示，我们修复了 LSTM 和 Transformer 分类器，并且仅改变输入。我们介绍了 RISTO（订单簿的相对不变结构化标记化），这是一种将离散嵌入与连续残差相结合的分解标记器，并将其与 LOBERT 风格的联合词汇编码和 DeepLOB 风格的原始订单张量进行比较。为了隔离记忆，我们修复了 RISTO 并比较了八种模型，从无状态注意和循环到跨窗口状态循环、基于注意的检索和四种测试时训练神经记忆。 RISTO 是两种模型下最好的校准表示。它优于原始书，并且在 LSTM 上，当原始书被赋予相同的事件字段时，它保留了优势。与 LOBERT…",
+      "authors": [
+        "Jeremias Shadbolt",
+        "Henri Hansen",
+        "Juho Kanniainen"
+      ],
+      "published": "2026-12-28T18:49:10Z",
+      "category": "cs.CE",
+      "arxiv_id": "2612.45357v1",
+      "abs_url": "https://arxiv.org/abs/2612.45357v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45357v1"
+    },
+    {
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "title_zh": "DSparse：用于并行推测解码的长上下文 KV 检索",
+      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation.…",
+      "summary_zh": "并行推测起草者以目标隐藏状态为条件，在单个前向传递中提出多个标记。随着序列变得越来越长，缓存和处理隐藏状态的完整历史变得越来越昂贵。将起草者限制在本地窗口限制了两种成本，但可以排除在生成后期重复出现的早期段落。我们表明，一小部分目标注意力头优先关注后续标记与即将到来的延续相匹配的位置。该信号在起草开始之前可用。在此观察的基础上，我们引入了 DSparse，这是一个并行推测性绘图器，它通过从目标模型的现有键值 (KV) 缓存中进行稀疏检索来增强局部隐藏状态条件。离线选择的四个注意力头定位连续的 KV 跨度。 DSparse 将检索到的键的旋转位置与即将到来的草稿槽对齐，允许每个草稿层共同关注其本地上下文以及每轮最多 32 个检索条目。在三个目标模型中，DSparse 将贪婪平均接受长度比 DFlash 2 提高了 14.9%-21.2%，将单请求解码…",
+      "authors": [
+        "Jiakun Fan",
+        "Min Xiao",
+        "Jiahao Liu",
+        "Zhichao Liu",
+        "Neiwen Ling",
+        "Zhihao Jia"
+      ],
+      "published": "2026-12-28T18:48:13Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.45354v1",
+      "abs_url": "https://arxiv.org/abs/2612.45354v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45354v1"
+    },
+    {
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "title_zh": "逐块：未放置图像块的自动多模态配准",
+      "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawin…",
+      "summary_zh": "我们解决了将红外图像图块配准到高分辨率彩色图像的问题，而无需已知图块位置或镜头失真。红外反射成像广泛应用于文化遗产成像，通过减少近波和短波红外中颜料的吸收和散射来揭示艺术家的准备草图。将底绘与涂漆表面进行比较需要精确对准，这是具有挑战性的，因为跨模式对比度差异使得传统特征匹配不可靠。此外，数百个重叠的小型红外图像（图块）必须以亚像素精度与彩色图像对齐。我们提出了一个全自动、从粗到细的配准框架，具有三个贡献。首先，我们研究了预训练视觉基础模型 DINOv2 的表示，发现中间层特征在跨模式定位方面明显优于最终层特征；与现成的密集匹配器 (eLoFTR) 相结合，它们无需特定领域的训练即可定位和对齐图块。其次，我们引入了一种镜头畸变校准，它不需要校准目标，并从跨模式匹配中恢复所有图块共享的一个镜头畸变模型，以及一种全局优化，可以从这些匹配和图块重叠中联合…",
+      "authors": [
+        "Alex Saraev",
+        "John K. Delaney",
+        "Martin C. Fischer",
+        "Shira Faigenbaum-Golovin"
+      ],
+      "published": "2026-12-28T18:47:21Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.45350v1",
+      "abs_url": "https://arxiv.org/abs/2612.45350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45350v1"
+    },
+    {
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "title_zh": "CodeWorld-Bench：评估从场景构建到视频合成的代码到视频管道",
+      "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable…",
+      "summary_zh": "在代码到视频的生成中，编码代理编写场景程序，其渲染指导视频合成。提供参考动画可以让我们测试生成器遵循计划的情况，但创建该计划本身就是任务的一部分。为了评估整个流程，我们引入了 CodeWorld-Bench，它将预期镜头的录音与六个任务系列中的可编辑参考程序配对。每个程序都会提供一个通用指南，用于比较同一镜头上的生成器。重播显示发生了哪些请求的操作以及相机在采样时间捕获的内容。我们分别评估最终视频的任务满意度和对指南的忠诚度。我们的评估涵盖 12 种编码代理配置和 10 种视频生成器。对于支持直接生成的六个生成器，具有无纹理代理构建指南的管道将平均任务得分提高了 25.17 分（满分 100 分），约为参考指南增益的三分之二。生成器还会在其遵循的计划中重现错误。我们在十个参考程序中每一个更改一个事件，同时保持请求固定。在四个生成器中，我们在编辑指南…",
+      "authors": [
+        "Yunqiao Yang",
+        "Yuhao Liu",
+        "Jiale Yuan",
+        "Rongjin Guo",
+        "Dong Liang",
+        "Yanghao Wang"
+      ],
+      "published": "2026-12-28T18:46:40Z",
+      "category": "cs.CL",
+      "arxiv_id": "2612.45348v1",
+      "abs_url": "https://arxiv.org/abs/2612.45348v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45348v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "英监管机构警告勿向AI智能体透露银行账户信息 - 新华网",
+      "summary": "英监管机构警告勿向AI智能体透露银行账户信息 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 08:23:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MZ2hTZHdLcFpuelBpeFBtWGJjeC1qQ0ZndmpaOUdpcUlsS1NZXy1PdWFnZ1VRYnpwVGJXWFpRVnN6WXlELS1aYkNYMjVNV2dNdnU1QVNodXh3T0U1RnlubVJWaWlycWFhZGJ6M2tnMV85Q291QlFyR2hxRXRNcDQ?oc=5"
+    },
+    {
+      "title": "大模型进入芯片设计，国产EDA机会来了？ - 财新",
+      "summary": "大模型进入芯片设计，国产EDA机会来了？ 财新",
+      "source": "财新",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 04:45:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZjZweEc1SHlva1EybU9UVjEtcmxRZ1hJeFgwZktiNXJvMVhfQ3hEbGRLZVFHYlgzZjFBWmdOblBzZndJYnVGVmxOVnl3dWZNZkRaRVgtcFlqenRqR2xOakZR?oc=5"
+    },
+    {
+      "title": "算力“下一站”，开进制造车间 - 东方财富",
+      "summary": "算力“下一站”，开进制造车间 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 06:48:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ZTFzdHByd0JaQUdDOUVLbmp1SVdwVVVDM3k5Y0NCdFRFc1dJZWlKbWdIcUN5ZHdmX0h2aldobUh1WGJmdVRUTDJYSFJvQmVGQTFyY2UydFd6ZzA0N3h6dk4tMDl6UQ?oc=5"
+    },
+    {
+      "title": "“做世界的太初”：太初元碁CEO杨晋喆谈国产算力的下一程 - 财联社",
+      "summary": "“做世界的太初”：太初元碁CEO杨晋喆谈国产算力的下一程 财联社",
+      "source": "财联社",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 08:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ueUVkalBhdktDTkc5M3l6SWprTGl6Sms3NTRDdk1zNlNUMlJ6Vm9LN1JYWFRxNkNRTnlSMXF3UE40SzJsbXJEXw?oc=5"
+    },
+    {
+      "title": "面向县域园区普惠算力供给，降低中小企业上 - 湖南省人民政府",
+      "summary": "面向县域园区普惠算力供给，降低中小企业上 湖南省人民政府",
+      "source": "湖南省人民政府",
+      "lang": "zh",
+      "published": "Mon, 28 Dec 2026 17:15:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDdHdVVDZFhVd3dPNUdFZkFnRXdnRHZNQThaRUR5bHdTSzFmVXljbEppTENJUFNMZ01ENC1sSTZ3TzNTWGtDeHFZLWZfcXFjSHd3QzRfMjVobmpQOEs5MWw4T21qMWt6bEJjVDloQUgtMEZVbjNsOC14WEJaaFk2TDVn?oc=5"
+    },
+    {
+      "title": "焕新升级！MAVAS解锁智能体安全风险评估能力 - 同花顺财经",
+      "summary": "焕新升级！MAVAS解锁智能体安全风险评估能力 同花顺财经",
+      "source": "同花顺财经",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 09:51:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82TzlOZG1UOWtnNGxqbENLZlozSjdmdWZwVV85QXRITU02cThxYnY5anBDRkoxWFU4SHYySmlNRW1zNDhENmRFaTd0azF5YTRPbHZNeTlNUVpwNE94N2QzbA?oc=5"
+    },
+    {
+      "title": "美众议院通过加强对华先进AI芯片出口管制法案 - 中国日报网",
+      "summary": "美众议院通过加强对华先进AI芯片出口管制法案 中国日报网",
+      "source": "中国日报网",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 00:42:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43UXpHcjcxSW0teHR2YUcxMmZTU0VGdEVzY2FvRzlJZGtjaERGTUREV1ZzeUJoWndoYzRWZUZMWU1nMU8xNjZzYnp5ZTZJdmlucW93VTYyT3JEZGRoM1VtbTNwTmxHenZvVEp5dzg0ZW5JSWwtLUhNTlFDTmc?oc=5"
+    },
+    {
+      "title": "上海：建设面向智能体的词元（Token）工厂 - ThePaper.cn",
+      "summary": "上海：建设面向智能体的词元（Token）工厂 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 02:54:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sbUJqYXdlS2tvM2tPaUZnUVhWOHp2bWl5VWtsN1F2dGVFVWhhcEdvZW5UTUpHalZ4c3Zocy1JT0pTZS12dXN0dUd5R1Q1MUNfSEd0SVdUaklwaGpIOHgxNg?oc=5"
+    },
+    {
+      "title": "金融大模型从工具到内生应用的蝶变 - 21财经",
+      "summary": "金融大模型从工具到内生应用的蝶变 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 03:36:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUJTSVBkZHNLNzgyYk40WlVJNXFzQm1BNVg1VnRXa3pONVRGMXMzekVoZF9acG9fWmNKVTFOby0yRkljall0TWpOdHRqRmZlS1M4aWpXSWZTUGlpT1haWVpabzVJSXloVG9KRENBZE81N1JMQXo0M0lQZm1NRzJNS253X3V3T0stQkVYcg?oc=5"
+    },
+    {
+      "title": "LLaDA3.0-Live 对比 Gemini 4 Argon：一个已退场，一个能对话 - OrcaRouter",
+      "summary": "LLaDA3.0-Live 对比 Gemini 4 Argon：一个已退场，一个能对话 OrcaRouter",
+      "source": "OrcaRouter",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 09:46:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwam1KX2xHajAzaUlKUkpKUEdNd3J3TlpsSnpUbk4ybFZDWWhCXzZBVEd3Yjg4NmdjM0ZucDIxLVJDbHZfeGtmSzdHNV9qT1BGOUFmemZWUnhHNUFOakIyMFl4ajVkU25BQzRYOEhnUmxIdzAwTkRQaw?oc=5"
+    },
+    {
+      "title": "最新财新周刊｜为智能体腾出工位 - 财新周刊",
+      "summary": "最新财新周刊｜为智能体腾出工位 财新周刊",
+      "source": "财新周刊",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 08:06:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xLVFqVzIwbmZxSDl2cXFqcm9RSVFDQjg0NmlDYjZwTEFLNlVOUkF2T3REb3hPQVZCWkllTjVya1BUellmbnpCX1JrYW9LTzlnN1RfY0p1SXVFQ3h1LUdCRQ?oc=5"
+    },
+    {
+      "title": "山东垂域大模型发展观察 - 新华网",
+      "summary": "山东垂域大模型发展观察 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Mon, 28 Dec 2026 15:49:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc19ncWdXTVVudHBIZG85VkpWN2l5TmxNZFJ1aVpNTDNmUWRON3dmOGdsMHZ6d21yQmFNUEhodDU3XzNyTHZ0WkNuZk8xc05FcG80Z0dIX1ZtYWl6Y25DWEFhSUtkMXhMT0JYMEpDVTJJNGg5aGs1QWMySFNZbnNaSmFoQQ?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99707,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 96406,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82726,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57703,
+      "language": "Python"
+    },
+    {
+      "title": "playwright-mcp",
+      "type": "GitHub",
+      "summary_en": "Playwright MCP server",
+      "summary": "剧作家 MCP 服务器",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "author": "microsoft",
+      "stars": 41636,
+      "language": "TypeScript"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 514845,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 397014,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 345293,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
