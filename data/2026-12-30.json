@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:05:40.801580+00:00",
+  "paper_count": 12,
+  "news_count": 12,
+  "tool_count": 20,
+  "papers": [
+    {
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "title_zh": "PreciseGen：在统一多模态模型中实现精确的图像生成和编辑",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer…",
+      "summary_zh": "现有的统一多模态模型 (UMM) 难以处理细粒度图像生成和编辑，例如多对象合成和精确的空间操作。这种限制主要源于内部能力脱节：虽然理解塔表现出强大的视觉基础和规划，但 UMM 缺乏有效的机制将这些先验转移到生成塔进行精确合成。为了弥补这一差距，我们提出了 PreciseGen，这是一个计划和执行框架，其中理解塔构建了边界框坐标和标题的明确对象级计划，以指导视觉标记生成。由于生成塔很难直接解释和遵循文本坐标，因此我们引入了两种从粗到细的设计来忠实地执行该计划。首先，区域感知路由注意在联合注意期间将每个对象标题仅路由到其计划框中的视觉标记，从而实现标记级本地化。其次，由于视觉标记是下采样的补丁，因此边界标记混合内部和外部像素，从而在标记级路由下留下精确的框边缘不明确。因此，边界对齐的 RoPE 在处理相应的对象标题时将这些边界标记的 RoPE 位置索引…",
+      "authors": [
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng",
+        "Krishna Kumar Singh"
+      ],
+      "published": "2026-12-29T18:59:57Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.47191v1",
+      "abs_url": "https://arxiv.org/abs/2612.47191v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47191v1"
+    },
+    {
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "title_zh": "WorldBind：用于持久世界生成的 Surfel 锚定内存",
+      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across nov…",
+      "summary_zh": "在视频世界模型中跨视点变化生成持久场景需要能够可靠地整合生成的观察结果的内存。现有的显式 3D 记忆通过嘈杂的 3D 邻近度来关联表面，并且会遭受错误分割/合并和就地覆盖的困扰，而基于检索的记忆在新视图中缺乏一致的 3D 表面对齐，并积累了漂移的重访观察结果，从而影响了未来的推出。我们推出了 WorldBind，这是一种视频世界模型，配备了混合面元锚定内存，可将显式 3D 面元几何形状与历史关键帧纹理相结合。我们的方法不依赖度量 3D 对齐，而是跟踪 2D 空间中的表面对应关系，仅在多视图光线一致时更新 3D 面元几何形状，并将外观锚定到可信的早期关键帧，这些关键帧通过面元深度向后扭曲以合成几何对齐的条件视图。在受控内存损坏、多周期重访和长范围漫游基准测试中，WorldBind 抑制闭环漂移，保持紧凑的内存占用，并优于现有的显式 3D 和基于检索的…",
+      "authors": [
+        "Zijie Wu",
+        "Wenbo Hu",
+        "Wangbo Yu",
+        "Kunhao Liu",
+        "Menghan Xia",
+        "Ying Shan"
+      ],
+      "published": "2026-12-29T18:59:33Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.47186v1",
+      "abs_url": "https://arxiv.org/abs/2612.47186v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47186v1"
+    },
+    {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "title_zh": "选择遗憾：验证机器人策略的自动评估器",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much wor…",
+      "summary_zh": "自动评估器选择要部署的机器人策略，并通过与真实机器人在三到八个策略上的成功的排名相关性来验证它们。排名相关性并不能说明评估者的首选策略是否是最佳策略，或者错误选择的成本。我们引入决策级审计。它报告选择、选择遗憾（选择比人类参考下的最佳策略差多少）以及遗憾和参考的不确定性。我们将其应用于两个真实机器人基准测试的八个开放权重评估器配置。在 ArmnetBench 上，两个排名相关区间重叠（+0.52 和 +0.43）的评估者选出获胜者和差 12.5 个成功点的策略。在精确的排列测试下，这两种相关性都不显着，并且将次优推出计算为成功，会交换它们并保留两个选择。喜欢较短剪辑的记分员比每个评估员都能更好地发现成功，但其选择成本为 18.2 分。在 RoboArena 上，我们对 7 项政策的 5,106 集进行了双盲人类比较。每个具有正相关排名的评估者在看到…",
+      "authors": [
+        "Dongda Li",
+        "Senem Velipasalar"
+      ],
+      "published": "2026-12-29T18:53:44Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.47170v1",
+      "abs_url": "https://arxiv.org/abs/2612.47170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47170v1"
+    },
+    {
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "title_zh": "迈向通用序列嵌入：自监督方法的多领域、多任务基准",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential…",
+      "summary_zh": "自监督学习（SSL）旨在学习可重用的表示。然而，现有的基准，特别是对于事件序列数据，提供的证据有限，无法证明同一预训练编码器如何有效地服务多个下游任务。对各个域的关注也限制了不同类型的顺序数据之间 SSL 目标的比较。我们引入了一个涵盖 12 个数据集、四个领域和 42 个数据集任务设置的基准测试。使用此基准，我们评估了七种 SSL 方法以及两种类型的非预训练基线，每种 SSL 方法和数据集使用一个多目标超参数搜索。这种全面的评估可以详细分析学习到的表示如何跨任务传输以及如何选择 SSL 模型。我们发现 SSL 损失和评估的无标签指标都无法沿着预训练轨迹可靠地选择最佳检查点。为一项下游任务选择的编码器在其他任务上的表现并不总是最佳。因此，我们研究组合为不同任务选择的表示是否可以提高其跨任务效用。对于某些编码器对，单个融合过程在所有四个任务上比两个编…",
+      "authors": [
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii",
+        "Konstantin Sozykin",
+        "Dmitry Osin",
+        "Albert Bogdanov"
+      ],
+      "published": "2026-12-29T18:53:31Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.47169v1",
+      "abs_url": "https://arxiv.org/abs/2612.47169v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47169v1"
+    },
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "title_zh": "WoRV-0：通过模拟演示进行记忆和推理的本机机器人控制",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason…",
+      "summary_zh": "前沿视觉语言模型 (VLM) 可以通过其本机文本界面控制机器人，甚至可以执行需要记忆和推理的任务。在 RoboMME 上，GPT-6 Astra 的零射击成功率达到 92.1%，但我们评估的三个开放重量机器人控制 VLM 的成功率仅为 2.6-18.5%。我们推出了 WoRV-0，这是一款经过模拟训练的紧凑型 9B VLM，可进行记忆、推理和行动。它会记住不再可见的证据，从其动作结果推断规则，并通过自适应按键控制机器人，自适应按键是一种基于文本的动作表示，指定如何移动以及何时请求反馈。我们的数据引擎通过记录专家在每次演示过程中观察、记住和决定的内容，为所有三种能力提供监督。在 26K 模拟演示中仅进行 401 个 H200 GPU 小时的监督机器人训练后，单个检查点在 RoboMME 上取得了 93.1% 的成功率，在 Mind2Act World…",
+      "authors": [
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "Woojin Cheong",
+        "MinSeo Kim",
+        "Tongmin Kim"
+      ],
+      "published": "2026-12-29T18:51:40Z",
+      "category": "cs.RO",
+      "arxiv_id": "2612.47164v1",
+      "abs_url": "https://arxiv.org/abs/2612.47164v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47164v1"
+    },
+    {
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "title_zh": "使用 LLaVA-Med 进行多标签胸部疾病分类的联合多模态学习",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIM…",
+      "summary_zh": "自动化多标签胸部疾病分类具有巨大的临床价值，但多模态数据和患者隐私限制使人工智能部署变得复杂。我们提出了一个联合多模式学习框架，用于使用胸部 X 光、自由文本放射学报告以及来自 MIMIC-CXR-JPG、MIMIC-CXR 和 MIMIC-IV 的结构化患者元数据对 14 种胸部疾病进行分类。我们系统地对七种联合聚合策略（FedAvg、SCAFFOLD、FedProx、FedNova、FedAdam、FedYogi 和 FedAdagrad）中的两个嵌入管道进行基准测试：结合独立单峰编码器（DenseNet-121 和 BioBERT）和用于联合图像文本编码的医学视觉语言模型（LLaVA-Med）的基线。两条管道都使用冻结编码器和轻量级分类头的联合训练，将患者数据保留在本地。在主题客户端分区下的实验表明，联合视觉语言表示在联合设置中始终优于独立的…",
+      "authors": [
+        "Deepti Gupta",
+        "Lulu Xie",
+        "Akshay Mhatre",
+        "Noujoud Nader",
+        "Lavanya Elluria",
+        "Jia Zou"
+      ],
+      "published": "2026-12-29T18:48:09Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.47157v1",
+      "abs_url": "https://arxiv.org/abs/2612.47157v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47157v1"
+    },
+    {
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "title_zh": "去中心化 LLM 推理中的特洛伊木马工作者",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assu…",
+      "summary_zh": "Akvan 等去中心化人工智能蠕虫将开放式大型语言模型 (LLM) 跨受感染的边缘和物联网设备进行分片，以在没有中央服务器或终止开关的情况下生成漏洞利用。由于权重是公开的，防御者可以通过托管一个内部层的蜜罐（特洛伊木马）工作人员加入群体，以悄悄地破坏生成的代码。之前的工作假设点对点激活监视器很容易捕获假工人。我们测试特洛伊木马工作者是否可以逃避这些监视器并仍然实现防御中断。我们在两个开放权重模型（Ministral-3-8B 和 Qwen3-4B）上运行层分片推理的精确本地模拟，并在隔离的单元测试沙箱中评估生成的 Python 程序。我们的隐秘特洛伊木马工作人员仅根据单层的隐藏状态估计下一个标记，然后严格沿着正常运行的典型方向并在正常幅度范围内推动激活。我们的单层特洛伊木马策略成功地避开了统计异常监视器并更改了生成的代码。将编辑与正常激活方向对齐，…",
+      "authors": [
+        "Niccolò Ronchetti"
+      ],
+      "published": "2026-12-29T18:47:22Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.47153v1",
+      "abs_url": "https://arxiv.org/abs/2612.47153v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47153v1"
+    },
+    {
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "title_zh": "PixelWorld：通过像素编程生成物理一致的视频",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code no…",
+      "summary_zh": "视频生成器可以生成视觉上逼真的视频，但仍然难以实现物理一致性。为了更好地建模物理，最近的混合方法将 3D 模拟与扩散渲染分离，但 3D 场景构建可能会扭曲几何形状或材质，而下游扩散仍然可以改变指定的运动。我们观察到法学硕士不仅可以编写代码来建模场景及其物理动力学，还可以直接输出生成的 RGB 帧。基于这一观察，我们引入了 PixelWorld，这是一个简单的、免培训的像素编程框架，其中法学硕士编写并执行 Python 代码来计算场景动态并直接输出原始 RGB 帧，无需外部物理引擎、3D 渲染器或扩散模型。在涵盖物理视频、具体视频和图像任务的 9 个基准测试中，采用 GPT-6.3-Astra 的 PixelWorld 在主要指标上优于所有比较的扩散和混合基准。对物理视频任务上的 14 个 LLM 进行评估进一步表明，多个 LLM 主干大大超过了现有…",
+      "authors": [
+        "Siyuan Ma",
+        "Ruotian Peng",
+        "Yuntian Wang",
+        "YuAn Wang",
+        "Yu Qi",
+        "Wenqian Zhang"
+      ],
+      "published": "2026-12-29T18:44:12Z",
+      "category": "cs.AI",
+      "arxiv_id": "2612.47147v1",
+      "abs_url": "https://arxiv.org/abs/2612.47147v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47147v1"
+    },
+    {
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "title_zh": "uFedProto：用于非独立同分布负载预测的基于无监督原型的联合学习",
+      "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training ra…",
+      "summary_zh": "准确的能源负荷预测对于现代电力系统的可靠且经济高效的运行至关重要。来自分布式来源（例如智能电表和物联网设备）的能源消耗数据的可用性不断增加，为提高预测准确性提供了机会。然而，聚合敏感数据以进行集中模型训练会引起隐私问题。联邦学习 (FL) 通过在分布式客户端之间进行模型训练而无需共享原始数据来解决这一挑战。然而，客户端数据分布的异构性通常会导致收敛缓慢和泛化能力下降。最近的联合原型学习方法通​​过交换类级原型而不是完整的模型更新，在非独立同分布数据分布下展示了强大的预测性能和提高的通信效率。然而，这些方法依赖于离散类标签，阻碍了它们应用于能源负荷预测（具有连续输出的回归问题）。本文提出了 uFedProto，一种在非 IID 数据分布下具有无监督原型学习的联合监督能源负荷预测方法。 uFedProto 在不预测目标的情况下学习全局原型，并通过对比正…",
+      "authors": [
+        "Yohannis Kifle Telila",
+        "Dumindu Tissera",
+        "Katarina Grolinger"
+      ],
+      "published": "2026-12-29T18:35:46Z",
+      "category": "cs.LG",
+      "arxiv_id": "2612.47137v1",
+      "abs_url": "https://arxiv.org/abs/2612.47137v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47137v1"
+    },
+    {
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "title_zh": "将视频理解融入 4D 运动证据",
+      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds vi…",
+      "summary_zh": "尽管视频理解方面最近取得了进展，但视觉语言模型 (VLM) 仍然难以理解和推理运动。一个关键的挑战是确定场景如何跨帧变化，并将这些动态与问题引用的对象和事件联系起来。为了应对这一挑战，我们提出了一个免训练框架，将视频理解基于来自冻结 4D 感知模型的运动证据。我们的查询基础随着时间的推移定位相关对象，而对象初始化点跟踪则建立跨帧的对应关系。这些对应关系支持测量这些对象的运动及其在视频中的变化。我们进一步整合相机运动并将这些补充观察结果组织成基于查询的运动证据。通过将几何测量与问题中的对象和事件联系起来，该证据为 VLM 提供了运动推理以及视频视觉上下文的明确基础。五个视频基准和五个 VLM 的实验表明，运动理解和推理方面取得了显着进展，平均优于视觉提示和监督微调。对这些模型进行平均，TOMATO 上的准确率从 31.27% 增加到 40.15%，C…",
+      "authors": [
+        "Xuejun Zhang",
+        "Jiateng Liu",
+        "Jeonghwan Kim",
+        "Cheng Qian",
+        "Jiarui Yao",
+        "Hui Ren"
+      ],
+      "published": "2026-12-29T18:35:23Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.47136v1",
+      "abs_url": "https://arxiv.org/abs/2612.47136v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47136v1"
+    },
+    {
+      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "title_zh": "通过飞行过程中最低点无人机图像进行单目高度估计的概括：使用激光测距仪标签进行评估",
+      "summary": "A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder and tested a vision transformer on sessions excluded from training. At n…",
+      "summary_zh": "一张最低点图像可以为无人机提供距地面的高度，但公布的精度主要来自用于训练的飞行。我们在土耳其卡帕多西亚上空的 18 次飞行中收集了 20,640 张图像，用机载激光测距仪对它们进行了标记，并在训练之外的课程中测试了视觉转换器。在熟悉的会话中的新位置，其平均绝对百分比误差为 7.4%，而训练中值常数集的平均绝对百分比误差为 47.8%。在 300 m 附近的 8 个看不见的会话中，误差为 9.5-11.1%，常数更好 (7.5-8.0%)；将其中三个添加到训练中可以将其他五个的误差降低到 8.1%，仍然高于常量。在跨越 66-569 m 的两个时段中，​​该模型达到 10.0% 和 16.4%，恒定为 43.3% 和 51.8%。图像向新航班传达了粗略的高度，但航班之间不同的比例误差阻碍了更精细的估计。",
+      "authors": [
+        "Ahmet Ertuğrul Arık"
+      ],
+      "published": "2026-12-29T18:28:28Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.47123v1",
+      "abs_url": "https://arxiv.org/abs/2612.47123v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47123v1"
+    },
+    {
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "title_zh": "PanoExchange：具有共享全景状态的一致多智能体世界建模",
+      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as…",
+      "summary_zh": "多智能体世界模型旨在从不同的角度对共享的、不断发展的环境产生一致的观察。然而，个体观点的覆盖范围有限，即使个体预测是合理的，也很难保持代理之间的全局一致性。我们的主要见解是将多智能体生成重新表述为对显式共享场景状态和智能体观察的联合预测。我们使用全景视频，因为它提供所有观看方向的上下文，同时保留预训练视频生成器使用的 2D 帧结构。基于这一见解，我们提出了 PanoExchange，这是一个用于联合全景和透视视频生成的两阶段框架。我们首先使用深度引导的场景对齐将初始观察投影到稀疏全景图中，并完成它以初始化共享全景状态。在联合生成过程中，我们提出了基于几何引导标记对应的双向特征交换的 PanoExchange Attention，允许透视流贡献本地证据并检索不断变化的全景上下文。我们通过代理管道进一步构建 PanoXAgent 数据集，将同步透视和全…",
+      "authors": [
+        "Haowen Sun",
+        "Yiwei Zhang",
+        "Ruian Zeng",
+        "Yanran Zhang",
+        "Wenzhao Zheng",
+        "Jie Zhou"
+      ],
+      "published": "2026-12-29T18:26:53Z",
+      "category": "cs.CV",
+      "arxiv_id": "2612.47118v1",
+      "abs_url": "https://arxiv.org/abs/2612.47118v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47118v1"
+    }
+  ],
+  "news": [
+    {
+      "title": "怀柔科学城将建“科学词元工厂”，5000P算力专供科研 - 北京日报",
+      "summary": "怀柔科学城将建“科学词元工厂”，5000P算力专供科研 北京日报",
+      "source": "北京日报",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 09:09:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2l5cnRwZ3cyblBrNjVUMmY5QTJzY3ppQ3pzUUZqZmN6WjYyWGV0dkk0N3NGcllhdFpCdlZISHRfUG1kYXBRX3pEM21HS3pkdnNhNlZmb1Q4RC03WW1kcUtDYXB1RFJhQ0xRd09tZEFrNlJTWnVVMEVDSWdvbkhBVXBXdmdYQV9mVnpOSnhLZXZIRnVMXzRXNW1FRkFBQzg5cWpPRm9zRm9rYzFoaHc?oc=5"
+    },
+    {
+      "title": "看懂垂域大模型：AI不是只有聊天这一种打开方式 - 新华网",
+      "summary": "看懂垂域大模型：AI不是只有聊天这一种打开方式 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 01:12:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTUlLYU5TTnFxOUU5aHdEV0Z1TFB6MzFmd0VyYXVITDBnR3oxNUV6UERvRXk5dWhOZHQ3bjJSdHI1Zl9IS1JNaFZ0ZzRvbHJvNFg4TWxRLWl4TzYtT004SjBsZHVOOVFLdlE0bmRFLU9kV3hfN3JuZlNCTmE?oc=5"
+    },
+    {
+      "title": "华为昇腾芯片获多家头部大模型接入 算力份额逼近英伟达 - 东方财富",
+      "summary": "华为昇腾芯片获多家头部大模型接入 算力份额逼近英伟达 东方财富",
+      "source": "东方财富",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 06:33:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VLVJJOHFqT3FERzVYR00xOHhaWkowb1JKQWROQ0VaVlBWZ2pZUDUwbWg2T0pweDI2Q2hMMTlQZ0MzQUMyRHBESENYdzJDYnB6d3B2b3hDdzEtdUVjYnJxUDlqc29XUQ?oc=5"
+    },
+    {
+      "title": "谷歌两款Gemini 4模型代码被窃取 大模型哪些数据被偷最危险？ - 财新",
+      "summary": "谷歌两款Gemini 4模型代码被窃取 大模型哪些数据被偷最危险？ 财新",
+      "source": "财新",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 05:44:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQTMtLXVPSDlaYUU0RENHVUFDODB5NFl0dXhPZjdKNUU0M21neWZKa1NkRVkzT284NnhqT05ZMEoyTy1NMEtSN3Vrd3NfTnJaTmdweWZ6eFBrWTYyVFBFM1NTdEpaQ3c?oc=5"
+    },
+    {
+      "title": "AI在烟火气里“上岗”：大模型落地民生经济 - 21财经",
+      "summary": "AI在烟火气里“上岗”：大模型落地民生经济 21财经",
+      "source": "21财经",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 09:37:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUp0ZGh2ajl4VmYzaG5xdFQ1QnlPMzdHc084Qm1ReWRsRGxob2FtaGo1Sm9vRUlIZVFQS2dHVWR2Z0lMVXQ0cGJTMXg5QkJ3bnpOSUVMS2lMeDVYSVI3TWFBMG1UWE82UWtIeTZRSFB2VzZlUENVd21Vd3cwYWR1anp2U2xISkp2QWl4RQ?oc=5"
+    },
+    {
+      "title": "谷歌称黑客窃取了两款Gemini模型的代码 - 华尔街日报中文网",
+      "summary": "谷歌称黑客窃取了两款Gemini模型的代码 华尔街日报中文网",
+      "source": "华尔街日报中文网",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 23:33:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBaOXo0a0tjZVBEc3d6VGc2UUZLNmNEaW1xQmh4eVNJRzBrdjZXWW5iNDJBb2gtY3lPYU9OaDRyemRvVVk1dTZIcEp4RzloMzdUdF9LVWZiZ0FjQ2QtVUtPeW93SF9ESVhleGJyXzgyUENJX1dUV203Z1BDTXg1dXpoTWZCNVpnd3VnTnJSRGZlQzF5?oc=5"
+    },
+    {
+      "title": "字节跳动某智能体项目严重漏洞已遭真实利用 - 安全内参",
+      "summary": "字节跳动某智能体项目严重漏洞已遭真实利用 安全内参",
+      "source": "安全内参",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 08:01:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52Vll6U1FDSl9EUXB1TkNhWUptc2prbzkzLWV3eTVOZW9walNsV2JENWxkcFo2TzFoOFBzZnBVN2hlRUY2UzlVaWlzNnVRQQ?oc=5"
+    },
+    {
+      "title": "共筑算力普惠服务平台，天河算力超市启航 - 广州市人民政府",
+      "summary": "共筑算力普惠服务平台，天河算力超市启航 广州市人民政府",
+      "source": "广州市人民政府",
+      "lang": "zh",
+      "published": "Tue, 29 Dec 2026 15:23:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vNXM0cGJRQW1sNkJYZW1raUxLY1M5N0JMbkZiR01obFI4cUVacTJWdXFYUW80MGd3R0xyY2llMGN6ZWpRbWM1TWNGSk1vNGVGSlpuUm5VQkIwcGpvbXlRaVNlbTNCNnNMdzZRdmFQQQ?oc=5"
+    },
+    {
+      "title": "谷歌确认两款Gemini模型代码遭窃 - 新京报",
+      "summary": "谷歌确认两款Gemini模型代码遭窃 新京报",
+      "source": "新京报",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 07:28:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Eem1vSFhhWUZ4OVlkVHdVdExRejFnckRqRmNCY0NDYzhSbVlRWi1jWnc2YVRvSzFoRVZkSEowdjR3ZXh3U2libG5jVjNrWVBnSjdLYXEwMkJ3VzFOdkhOZFllVWc?oc=5"
+    },
+    {
+      "title": "上海：到2030年，全市智能算力规模力争突破500 EFlops（FP16） - 证券之星",
+      "summary": "上海：到2030年，全市智能算力规模力争突破500 EFlops（FP16） 证券之星",
+      "source": "证券之星",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 08:06:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yYW5PWEpHYVlZR281cUxxSWtOLXlJbkM4Uy1ES2RCajhIYnVEMTZKZDFiNUtCRFZyVHV6R3dLd25NQk5JWVA3cC1RUXBFT0NoRTg4Zzhvam9BLUhmMk5qUFZB?oc=5"
+    },
+    {
+      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾 - 爱范儿",
+      "summary": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾 爱范儿",
+      "source": "爱范儿",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 01:04:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5wM3NuaVlHZXVIVF92azFnSFNLQURTZXhvVkZBbTJJX3JiVlNBMEsxYTFQT2gzM0ZsSEhEWDJKWU5zRTQ?oc=5"
+    },
+    {
+      "title": "龙蜥操作系统大会：操作系统迈向智能体原生新阶段 - 新华网",
+      "summary": "龙蜥操作系统大会：操作系统迈向智能体原生新阶段 新华网",
+      "source": "新华网",
+      "lang": "zh",
+      "published": "Wed, 30 Dec 2026 03:31:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQc2lhemFJSnZxb2djdWFRWTNjRl9pY3R1Z2toTDZSUG5qR2YwNE5waXRseG01UGNxbVVpeFRua0lZZmFXdUFoTjNWTU1zZFRrQmJ1SDZIdlFPMWlrb0RHa1F5Y3JQeERvVWZmR1ZFdUpyUjZnNXRzdTltMjE?oc=5"
+    }
+  ],
+  "tools": [
+    {
+      "title": "awesome-mcp-servers",
+      "type": "GitHub",
+      "summary_en": "A collection of MCP servers.",
+      "summary": "MCP 服务器的集合。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": 99738,
+      "language": ""
+    },
+    {
+      "title": "worldmonitor",
+      "type": "GitHub",
+      "summary_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "author": "koala73",
+      "stars": 96512,
+      "language": "TypeScript"
+    },
+    {
+      "title": "headroom",
+      "type": "GitHub",
+      "summary_en": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "summary": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai",
+      "stars": 82785,
+      "language": "Python"
+    },
+    {
+      "title": "private-gpt",
+      "type": "GitHub",
+      "summary_en": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "summary": "本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "author": "zylon-ai",
+      "stars": 57705,
+      "language": "Python"
+    },
+    {
+      "title": "sculta",
+      "type": "GitHub",
+      "summary_en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "author": "wrong-nebula",
+      "stars": 42182,
+      "language": "Rust"
+    },
+    {
+      "title": "rea",
+      "type": "GitHub",
+      "summary_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "stars": 516369,
+      "language": "TypeScript"
+    },
+    {
+      "title": "openclaw",
+      "type": "GitHub",
+      "summary_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "summary": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "stars": 397079,
+      "language": "TypeScript"
+    },
+    {
+      "title": "superpowers",
+      "type": "GitHub",
+      "summary_en": "An agentic skills framework & software development methodology that works.",
+      "summary": "有效的代理技能框架和软件开发方法。",
+      "url": "https://github.com/obra/superpowers",
+      "author": "obra",
+      "stars": 345765,
+      "language": "Shell"
+    },
+    {
+      "title": "Two Minute Papers (YouTube)",
+      "type": "视频",
+      "summary": "每期用精美可视化解读最新 AI 论文与工具效果，点赞量极高的科普标杆频道，适合快速 get 前沿成果。",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Matt Wolfe (YouTube)",
+      "type": "视频",
+      "summary": "每周盘点最新最热门的 AI 工具并实测演示，高赞高收藏，是跟进 AI 工具生态的高效频道。",
+      "url": "https://www.youtube.com/@mreflow",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Fireship (YouTube)",
+      "type": "视频",
+      "summary": "高能短视频讲解 AI 与编程工具，节奏快、点赞量爆表，适合碎片时间快速了解新工具。",
+      "url": "https://www.youtube.com/@Fireship",
+      "author": "YouTube",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "抖音 ·「AI工具」高赞合集",
+      "type": "社媒",
+      "summary": "抖音「AI工具」搜索入口，直达高点赞的 AI 工具实测、教程与避坑短视频内容流。",
+      "url": "https://www.douyin.com/search/AI%E5%B7%A5%E5%85%B7",
+      "author": "抖音",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "小红书 ·「AI工具」高藏笔记",
+      "type": "社媒",
+      "summary": "小红书「AI工具」搜索入口，汇集高收藏的 AI 工具种草笔记、效率玩法与实用清单。",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "小红书",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "哔哩哔哩 ·「AI工具」高播教程",
+      "type": "视频",
+      "summary": "B 站「AI工具」搜索入口，覆盖高播放、高三连的 AI 工具深度教程与测评长视频。",
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%B7%A5%E5%85%B7",
+      "author": "哔哩哔哩",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "type": "MCP",
+      "summary": "Anthropic 提出的开放协议，标准化大模型与外部工具/数据源的连接，是构建 Agent 工具调用能力的基础规范。",
+      "url": "https://modelcontextprotocol.io",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "type": "MCP",
+      "summary": "社区整理的 MCP Server 大全，涵盖文件、数据库、浏览器、搜索、IDE 等可直接接入 Agent 的工具服务。",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "author": "punkpeye",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "经验",
+      "summary": "OpenAI 官方实战示例库，包含函数调用、RAG、Agent、评测等大量可复用的代码与最佳实践。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "author": "OpenAI",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Cursor Directory",
+      "type": "Skill",
+      "summary": "汇集各类 Cursor Rules / MCP / 技能配置，可直接复用到 AI 编程工作流，提升 Agent 编码效率。",
+      "url": "https://cursor.directory",
+      "author": "Cursor",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Anthropic Agents & Tools 文档",
+      "type": "Skill",
+      "summary": "Claude 工具调用、Agent 与 Skills 官方指南，讲解如何编排多步骤工具调用、构建可靠 Agent。",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/overview",
+      "author": "Anthropic",
+      "stars": null,
+      "language": ""
+    },
+    {
+      "title": "Hugging Face Daily Papers & Spaces",
+      "type": "社媒",
+      "summary": "每日热门论文与可在线体验的模型 Demo（Spaces），是发现新工具、快速复现前沿成果的高效入口。",
+      "url": "https://huggingface.co/papers",
+      "author": "Hugging Face",
+      "stars": null,
+      "language": ""
+    }
+  ]
+}
